@@ -28,5 +28,7 @@ Datei `praesentationen/<id>.json` mit `{"titel","fach","folien":[…]}` und Eint
 | `abst` | 📲 `frage`, `optionen` (bis 6), `richtig` (ab 0, optional), `bild`. Weiter-Klick löst auf. |
 | `zuord` | 📲 `frage`, `kategorien` [["Sozial","Untertitel","pink"],…], `karten` [["Text",0],…]. Schüler sortieren Karte für Karte; Auflösung zeigt je Karte % richtig. |
 | `waage` | 📲 `frage`, `links`/`rechts` ["Dafür","Untertitel"], `args` [gemischte Begriffe], `eigene:true` (eigene Argumente nach Freigabe). Jeder Schüler wählt pro Begriff 👍 dafür / 👎 dagegen und Gewicht 1–3. Weiter-Klick: Begriffe wandern auf die Seite der Mehrheit, Waage kippt. |
+| `tipp` | 📲 Karte antippen: `frage`, `bild` (stumme Karte, z. B. img/welt_stumm.svg), `ratio` (Breite/Höhe des Bildes), `ziel` [x %, y %], `radius` (Toleranz in % der Breite), `name`, `info`. Während der Eingabe sieht man nur die Anzahl, Weiter-Klick zeigt alle Punkte + Lösung. |
+| `exit` | 📲 Exit-Ticket: `frage`, `satz`. Schüler wählen Ampel (verstanden/teilweise/noch nicht) + ein Satz. Beamer zeigt nur die Ampel-Balken (nach Klick), die Sätze mit Namen nur Handy/Referentenansicht. |
 
 Bilder liegen in `img/`. Lokal testen: `python3 -m http.server` und ein MQTT-Broker mit WebSocket auf `ws://localhost:8888` (bei localhost wird der automatisch genutzt).

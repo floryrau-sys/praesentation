@@ -120,6 +120,18 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* Zuordnung */
 .zq{position:absolute;left:60px;right:60px;top:100px}
 .zq .tt{font-size:58px}
+.tmap{position:absolute;left:60px;top:200px;border:5px solid var(--yel);box-shadow:10px 10px 0 var(--pink);background:#bfdbee}
+.tmap img{width:100%;height:100%;display:block}
+.tmap i{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--yel);border:3px solid var(--ink);opacity:.9;animation:pop .4s both}
+.tmap .tz{position:absolute;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;border:8px solid var(--pink);box-shadow:0 0 0 4px #fff;animation:pop .5s .4s both}
+.tmap .tzl{position:absolute;margin:-32px 0 0 46px;background:var(--pink);color:#fff;font-family:Anton,sans-serif;font-size:40px;padding:2px 16px;white-space:nowrap;animation:pop .5s .5s both}
+.tstat{position:absolute;right:40px;top:220px;width:230px;text-align:center;font-size:32px;font-weight:800;background:var(--ink);border:5px solid var(--yel);padding:16px}
+.tstat b{display:block;font-family:Anton,sans-serif;font-size:90px;color:var(--yel);line-height:1}
+.exb{position:absolute;left:160px;right:420px;top:250px;bottom:130px;display:grid;grid-template-columns:repeat(3,1fr);gap:60px}
+.exb>div{display:flex;flex-direction:column;align-items:center;gap:10px}
+.exb .bar{flex:1;width:100%;background:rgba(255,255,255,.08);border:4px solid var(--line);display:flex;align-items:flex-end}
+.exb .bar div{width:100%;transition:height 1s}
+.exb b{font-family:Anton,sans-serif;font-size:64px;line-height:1}.exb span{font-size:36px;font-weight:800}
 .zc{position:absolute;left:60px;right:60px;top:250px;bottom:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 .zc.op0{right:300px}
 .zc>div{background:rgba(18,14,31,.9);border:5px solid var(--c);display:flex;flex-direction:column}
@@ -277,7 +289,7 @@ const send=(c,t,m)=>c&&c.connected&&c.publish(t,JSON.stringify(m),{qos:0});
 function connect(i){const b=BROKERS[i];const [url,o]=Array.isArray(b)?b:[b,{}];
   return mqtt.connect(url,Object.assign({clientId:'np'+rid(),clean:true,connectTimeout:6000,reconnectPeriod:2000,keepalive:30},o))}
 const PAGE=location.href.split('#')[0];
-const INTER=['wolke','abst','zuord','waage'];
+const INTER=['wolke','abst','zuord','waage','tipp','exit'];
 const isInt=s=>!!s&&INTER.includes(s.typ);
 const LT=['A','B','C','D','E','F'];
 const OPC=['pink','teal','ora','yel','pink','teal'];
@@ -309,6 +321,10 @@ function agg(s,ans,own,ok){ans=ans||{};const A=Object.values(ans);
     for(const a of A){(a.g||[]).forEach((g,i)=>{if(!g||i>=G.length)return;if(g>0){it[i][0]+=g;it[i][2]++}else{it[i][1]-=g;it[i][3]++}})}
     const out=it.map(([sl,sr,nl,nr])=>{const n=nl+nr;if(!n)return[-1,0,0,0];const sd=sl>=sr?0:1;return[sd,Math.round((sd?sr:sl)/n*10)/10,nl,nr]});
     return{n:A.length,a:out,own:(own&&own.ok||[]).map(o=>[o.x,o.s,o.w]),pend:(own&&own.pend||[]).length}}
+  if(s.typ==='tipp'){const Z=s.ziel||[50,50],R=s.radius||6,q=s.ratio||1.6;let near=0;const P=[];
+    for(const a of A){if(!Array.isArray(a.p))continue;const [x,y]=a.p;P.push([x,y]);if(Math.hypot(x-Z[0],(y-Z[1])/q)<=R)near++}
+    return{n:P.length,p:P.slice(0,80),near}}
+  if(s.typ==='exit'){const c=[0,0,0],t=[];for(const [id,a] of Object.entries(ans)){if(a.c>=0&&a.c<3)c[a.c]++;if(a.x)t.push([id,a.x,a.c])}return{n:A.length,c,t}}
   return{n:A.length}}
 
 // ================= Folien zeichnen =================
@@ -346,6 +362,14 @@ const R={
    const cl=p=>p==null?'m':p>=75?'g':p>=50?'m':'r';
    return `${bgHTML(s)}${hud(s,st)}<div class="zq"><h1 class="tt">${esc(s.frage)}</h1></div><div class="zc${rv?'':' op0'}">${C.map((c,ci)=>`<div class="c-${c[2]||OPC[ci]}"><h3>${esc(c[0])}<small>${esc(c[1]||'')}</small></h3>${rv?K.map((k,i)=>k[1]===ci?`<div class="zk" style="animation-delay:${(i%6)*.08}s"><span>${esc(k[0])}</span><b class="${cl(r.pc[i])}">${r.pc[i]==null?'–':r.pc[i]+' %'}</b></div>`:'').join(''):'<div class="q">?</div>'}</div>`).join('')}</div>
    ${rv?`<div class="foot" style="bottom:4px;right:60px;left:auto;font-size:30px">Ø ${r.avg==null?'–':r.avg+' %'} richtig · ${r.n} Schüler</div>`:`<div class="zstat" style="left:680px"><b>${r.done} / ${st.on||0}</b>fertig sortiert${r.n>r.done?` · ${r.n-r.done} dabei`:''}</div>${joinBox(st)}`}`},
+ tipp(s,st){const r=st.res||{n:0,p:[],near:0},rv=st.step>=1,q=s.ratio||1.6,h=600,w=Math.round(h*q),Z=s.ziel||[50,50];
+   return `${hud(s,st)}<div class="grain"></div><div class="wq" style="top:92px"><h1 class="tt">${esc(s.frage)}</h1></div>
+   <div class="tmap" style="width:${w}px;height:${h}px"><img src="${esc(s.bild)}" alt="">${rv?r.p.map(p=>`<i style="left:${p[0]}%;top:${p[1]}%"></i>`).join('')+`<b class="tz" style="left:${Z[0]}%;top:${Z[1]}%"></b><span class="tzl" style="left:${Z[0]}%;top:${Z[1]}%">${esc(s.name||'')}</span>`:''}</div>
+   ${rv?`<div class="tstat"><b>${r.near}</b> von ${r.n}<br>nah dran 🎯</div>${s.info?`<div class="fbar" style="left:${60+w+30}px;right:40px;bottom:40px;font-size:32px">${esc(s.info)}</div>`:''}`:`<div class="tstat" style="top:330px"><b>${r.n}</b> von ${st.on||0}<br>haben getippt 📍</div>${joinBox(st,1)}`}`},
+ exit(s,st){const r=st.res||{n:0,c:[0,0,0]},rv=st.step>=1,tot=Math.max(1,r.n);const L=[['Verstanden','var(--teal)','🟢'],['Teilweise','var(--yel)','🟡'],['Noch nicht','var(--pink)','🔴']];
+   return `${bgHTML(s,.75)}${hud(s,st)}<div class="wq"><h1 class="tt">${esc(s.frage||'Wie gut hast du es verstanden?')}</h1></div>
+   <div class="exb">${L.map((l,i)=>{const p=Math.round((r.c[i]||0)/tot*100);return `<div><div class="bar"><div style="background:${l[1]};height:${rv?p:0}%"></div></div><b>${rv?p+' %':'?'}</b><span>${l[2]} ${l[0]}</span></div>`}).join('')}</div>
+   <div class="foot">${rv?`✋ ${r.n} Antworten · eure Sätze sieht nur der Lehrer`:`✋ ${r.n} von ${st.on||0} haben abgegeben`}</div>${rv?'':joinBox(st)}`},
  waage(s,st){const r=st.res||{n:0,a:[],own:[]},rv=st.step>=1,G=s.args||[],R0=r.a||[];
    const own=(r.own||[]);let sl=0,sr=0;G.forEach((g,i)=>{const x=R0[i];if(x&&x[0]===0)sl+=x[1];if(x&&x[0]===1)sr+=x[1]});own.forEach(o=>{if(o[1])sr+=o[2];else sl+=o[2]});
    const ang=rv?Math.max(-16,Math.min(16,(sr-sl)/Math.max(sl+sr,1)*45)):0;
@@ -398,7 +422,7 @@ async function beamer(id){document.body.className='bm';
   const step=i=>B.st[i]!=null?B.st[i]:0;
   const on=()=>{const t=Date.now()-60000;return Object.values(B.seen).filter(x=>x>t).length};
   const wk=i=>B.wk[i]||(B.wk[i]={yes:new Set(),no:new Set()});
-  const res=i=>isInt(F[i])?agg(F[i],B.ans[i],B.own[i],wk(i)):null;
+  const res=i=>{if(!isInt(F[i]))return null;const r=agg(F[i],B.ans[i],B.own[i],wk(i));if(r.t)r.t=r.t.map(([id,x,c])=>[B.names[id]||'?',x,c]);return r};
   function pend(i){const s=F[i],out=[];if(s.typ==='wolke'&&s.freigabe!==false){const W=wk(i),seen=new Set();for(const [pid,a] of Object.entries(B.ans[i]||{}))for(const w of (a.w||[])){const k=pid+'|'+norm(w);if(!norm(w)||seen.has(k)||W.yes.has(k)||W.no.has(k))continue;seen.add(k);out.push({k,x:w,n:B.names[pid]||'?'})}}
     if(s.typ==='waage'&&B.own[i])for(const p of B.own[i].pend)out.push({k:p.k,x:(p.s?'👎 ':'👍 ')+p.x+' ('+p.w+')',n:B.names[p.id]||'?'});return out.slice(0,40)}
   const openNow=()=>isInt(F[B.i])&&step(B.i)<1;
@@ -428,6 +452,8 @@ async function beamer(id){document.body.className='bm';
     if(fresh)drawSoon()}
   function clean(s,a){if(s.typ==='wolke')return{w:(Array.isArray(a.w)?a.w:[]).slice(0,s.max||3).map(x=>String(x).slice(0,30))};
     if(s.typ==='abst')return{a:a.a|0};if(s.typ==='zuord')return{z:(Array.isArray(a.z)?a.z:[]).slice(0,(s.karten||[]).length).map(x=>x==null?null:x|0)};
+    if(s.typ==='tipp')return Array.isArray(a.p)?{p:[Math.max(0,Math.min(100,+a.p[0]||0)),Math.max(0,Math.min(100,+a.p[1]||0))]}:{};
+    if(s.typ==='exit')return{c:a.c>=0&&a.c<3?a.c|0:-1,x:String(a.x||'').replace(/\s+/g,' ').trim().slice(0,120)};
     if(s.typ==='waage')return{g:(Array.isArray(a.g)?a.g:[]).slice(0,40).map(x=>x==null?null:Math.max(-3,Math.min(3,x|0)))};return{}}
   (async()=>{for(let i=0;i<BROKERS.length;i++){const c=connect(i);const ok=await new Promise(r=>{const to=setTimeout(()=>r(false),7000);c.once('connect',()=>{clearTimeout(to);r(true)})});
     if(ok){B.c=c;B.pin=String(i+1)+String(Math.floor(10000+Math.random()*89999));c.subscribe(topic(B.pin)+'/p');c.on('connect',()=>c.subscribe(topic(B.pin)+'/p'));
@@ -502,6 +528,8 @@ function ctrl(mode,pin,key){document.body.className='';const me=ss.get('pr-rid')
     if(isInt(s)&&st.res){const r=st.res;I.style.display='';let h=`<h4>📲 Mitmachen · PIN ${st.pin||'–'}</h4><div class="rci"><span class="big">${r.n}</span> Antworten <span class="dim">· ${st.on} dabei · ${st.step<1?'läuft':'beendet'}</span></div>`;
       if(s.typ==='zuord'&&st.step<1)h+=`<div class="dim">${r.done} fertig sortiert</div>`;
       if(s.typ==='abst'&&st.step<1)h+=`<div class="dim">${(s.optionen||[]).map((o,i)=>`${LT[i]}: ${r.c[i]||0}`).join(' · ')}${s.richtig!=null?` · richtig ${LT[s.richtig]}`:''}</div>`;
+      if(s.typ==='tipp')h+=`<div class="dim">${st.step<1?'Punkte erscheinen beim Weiter-Klick.':r.near+' nah dran'}</div>`;
+      if(s.typ==='exit'){h+=`<div class="dim">🟢 ${r.c[0]} · 🟡 ${r.c[1]} · 🔴 ${r.c[2]}</div>`+(r.t||[]).map(t=>`<div class="pend"><span>${['🟢','🟡','🔴'][t[2]]||'⚪'} ${esc(t[1])} <small class="dim">· ${esc(t[0])}</small></span></div>`).join('')}
       if(st.pend&&st.pend.length)h+=`<div style="margin-top:8px;font-weight:800;display:flex;gap:8px;align-items:center"><span style="flex:1">📥 Freigeben (${st.pend.length}):</span>${st.pend.length>1?'<button class="ghost" data-okall style="padding:6px 10px">✓ Alle</button>':''}</div>`+st.pend.map(p=>`<div class="pend"><span>${esc(p.x)} <small class="dim">· ${esc(p.n)}</small></span><button class="ok" data-ok="${esc(p.k)}">✓</button><button class="no" data-no="${esc(p.k)}">✕</button></div>`).join('');
       else if(s.typ==='wolke'&&s.freigabe!==false&&st.step<1)h+='<div class="dim">Neue Wörter erscheinen hier zum Freigeben.</div>';
       I.innerHTML=h}else I.style.display='none'}
@@ -546,7 +574,7 @@ function student(pin){document.body.className='';
   const put=a=>{P.a[P.k]=a;sv();send(c,topic(pin)+'/p',{t:'pr',id:P.id,k:P.k.split(':')[1],a})};
   function ui(){const s=P.s;if(!s)return;
     if(!INTER.includes(s.typ))return look('👀','Schau nach vorne',s.t||'');
-    if(s.typ==='wolke')return uWolke(s);if(s.typ==='abst')return uAbst(s);if(s.typ==='zuord')return uZuord(s);if(s.typ==='waage')return uWaage(s)}
+    if(s.typ==='wolke')return uWolke(s);if(s.typ==='abst')return uAbst(s);if(s.typ==='zuord')return uZuord(s);if(s.typ==='waage')return uWaage(s);if(s.typ==='tipp')return uTipp(s);if(s.typ==='exit')return uExit(s)}
   function uWolke(s){const a=A(),w=a.w||[];if(!P.open)return look('☁️','Eingabe beendet','Schau nach vorne auf die Wortwolke.');
     const mx=s.max||3;
     app.innerHTML=`<div class="stu">${hd()}<div class="dim">☁️ Wortwolke</div><h2>${esc(s.frage)}</h2><form id="wf" class="sb">${[...Array(mx).keys()].map(i=>`<input class="f" maxlength="30" autocomplete="off" placeholder="Begriff ${i+1}${i?' (freiwillig)':''}" value="${esc(w[i]||'')}">`).join('')}<button class="btn">${w.length?'Ändern':'Abschicken'} ☁️</button></form>${w.length?`<div class="msg">✓ Angekommen: ${w.map(esc).join(', ')}${s.freigabe!==false?'<br><span class="dim">Deine Wörter erscheinen vorne, sobald der Lehrer sie freigibt.</span>':''}</div>`:''}</div>`;
@@ -568,6 +596,23 @@ function student(pin){document.body.className='';
       const zb=document.getElementById('zb');if(zb)zb.addEventListener('click',()=>{a.cur=null;uZuord(s)});return}
     app.innerHTML=`<div class="stu">${hd()}<h2>✓ Fertig sortiert!</h2><p class="dim">Wenn du etwas ändern willst, tippe die Karte an. Dann schau nach vorne.</p><div class="zl">${ord.map(i=>`<button class="c-${C[z[i]][2]||OPC[z[i]]}" data-e="${i}"><span>${esc(K[i][0])}</span><b>${esc(C[z[i]][0])}</b></button>`).join('')}</div></div>`;
     app.querySelectorAll('[data-e]').forEach(b=>b.addEventListener('click',()=>{a.cur=+b.dataset.e;uZuord(s)}))}
+  function uTipp(s){const a=A(),Z=s.ziel||[50,50],rv=P.rv;
+    if(!P.open&&!rv)return look('📍','Schau nach vorne','');
+    app.innerHTML=`<div class="stu">${hd()}<div class="dim">📍 Tippe auf die Karte</div><h2>${esc(s.frage)}</h2>
+    <div id="tm" style="position:relative;border:3px solid var(--yel);touch-action:manipulation;cursor:crosshair"><img src="${esc(s.bild)}" alt="" style="width:100%;display:block;pointer-events:none">
+    ${a.p?`<i style="position:absolute;left:${a.p[0]}%;top:${a.p[1]}%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:var(--yel);border:3px solid var(--ink)"></i>`:''}
+    ${rv?`<b style="position:absolute;left:${Z[0]}%;top:${Z[1]}%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:5px solid var(--pink);box-shadow:0 0 0 2px #fff"></b>`:''}</div>
+    <p class="dim" style="margin-top:8px">Tipp: Du kannst mit zwei Fingern ranzoomen.</p>
+    <div class="msg">${rv?(a.p?(Math.hypot(a.p[0]-Z[0],(a.p[1]-Z[1])/(s.ratio||1.6))<=(s.radius||6)?'🎯 Super, nah dran!':'Der pinke Kreis zeigt, wo '+esc(s.name||'es')+' liegt.'):'Der pinke Kreis zeigt die Lösung.'):a.p?'✓ Getippt. Du kannst noch ändern.':'Tippe die Stelle auf der Karte an.'}</div></div>`;
+    if(P.open&&!rv)document.getElementById('tm').addEventListener('click',e=>{const b=e.currentTarget.getBoundingClientRect();const x=Math.round((e.clientX-b.left)/b.width*1000)/10,y=Math.round((e.clientY-b.top)/b.height*1000)/10;put({p:[x,y]});uTipp(s)})}
+  function uExit(s){const a=A();if(!P.open)return look('👋','Danke!','Schau nach vorne.');
+    const L=[['🟢','Verstanden','teal'],['🟡','Teilweise','yel'],['🔴','Noch nicht','pink']];
+    app.innerHTML=`<div class="stu">${hd()}<div class="dim">🎫 Exit-Ticket</div><h2>${esc(s.frage||'Wie gut hast du es verstanden?')}</h2>
+    <div class="sb">${L.map((l,i)=>`<button class="o c-${l[2]}" data-c="${i}" aria-pressed="${a.c===i}">${l[0]} ${l[1]}</button>`).join('')}</div>
+    <form id="xf" class="sb" style="margin-top:14px"><label class="dim">${esc(s.satz||'Das nehme ich heute mit:')} (ein Satz)</label><input class="f" id="xv" maxlength="120" autocomplete="off" value="${esc(a.x||'')}"><button class="btn">${a.x?'Ändern':'Abschicken'} 🎫</button></form>
+    <div class="msg">${a.c!=null&&a.c>=0?'✓ Angekommen. Deinen Satz sieht nur der Lehrer.':'Tippe an, wie gut du es verstanden hast.'}</div></div>`;
+    app.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',()=>{const n=Object.assign({},a,{c:+b.dataset.c,x:document.getElementById('xv').value.trim()});put(n);uExit(s)}));
+    document.getElementById('xf').addEventListener('submit',e=>{e.preventDefault();const n=Object.assign({c:-1},a,{x:document.getElementById('xv').value.replace(/\s+/g,' ').trim()});put(n);uExit(s)})}
   function uWaage(s){const a=A(),G=s.args||[];if(!a.g){a.g=G.map(()=>null);a.ord=shuffle(G.map((g,i)=>i));sv()}
     if(!P.open)return look('⚖️','Schau nach vorne','Wie kippt die Waage?');
     const W=['','etwas','wichtig','sehr wichtig'];

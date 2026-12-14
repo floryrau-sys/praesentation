@@ -211,6 +211,21 @@
    "notiz": "Kein Timer nötig: kurzer Zuruf in der Klasse (1 Minute). Die Schüler rufen rein, was dann los wäre. Mit einem Klick erscheinen die vier Kärtchen als Sammlung. Überleitung: „Genau das passiert in Mumbai, nur mit der ganzen Stadt.“ Weiter zur nächsten Folie."
   },
   {
+   "typ": "tipp",
+   "kicker": "Probleme in Großstädten · Beispiel Mumbai",
+   "frage": "Wo liegt Mumbai überhaupt?",
+   "bild": "img/welt_stumm.svg",
+   "ratio": 1.881,
+   "ziel": [
+    51.32,
+    52.29
+   ],
+   "radius": 5,
+   "name": "Mumbai",
+   "info": "Mumbai liegt in Indien, an der Westküste am Arabischen Meer. Über 20 Millionen Menschen leben im Großraum.",
+   "notiz": "Jeder tippt auf dem iPad, wo Mumbai liegt (ca. 1 Minute). Am Beamer sieht man nur, wie viele getippt haben. Klick = alle Punkte erscheinen und der pinke Kreis zeigt Mumbai. Kurz fragen: In welchem Land? (Indien) Am Meer? (ja, Arabisches Meer). Ravi aus dem Dorf in Indien ist genau hierhin gezogen."
+  },
+  {
    "typ": "vergleich",
    "kicker": "Probleme in Großstädten · Warum?",
    "bild": "img/mumbai.jpg",
@@ -315,6 +330,14 @@
     "So entstehen soziale Probleme (z. B. Slums), wirtschaftliche Probleme (z. B. Arbeitslosigkeit) und Umweltprobleme (z. B. Smog, Müll)."
    ],
    "notiz": "Merksätze ins Heft."
+  },
+  {
+   "typ": "exit",
+   "kicker": "Probleme in Großstädten · Exit-Ticket",
+   "bild": "img/mumbai.jpg",
+   "frage": "Wie gut hast du das Thema verstanden?",
+   "satz": "Das nehme ich heute mit:",
+   "notiz": "Zum Schluss (2 Min.): Jeder tippt Ampel an und schreibt einen Satz. Am Beamer siehst du nur die Ampel-Verteilung. Die Sätze mit Namen siehst du nur auf deinem Handy bzw. in der Referentenansicht. Klick = Balken erscheinen."
   },
   {
    "typ": "ende",
