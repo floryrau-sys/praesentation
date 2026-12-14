@@ -198,18 +198,49 @@
    "typ": "text",
    "kicker": "Probleme in Großstädten · Warum?",
    "bild": "img/mumbai.jpg",
-   "dim": 0.66,
+   "dim": 0.7,
    "titel": "Stell dir vor: Morgen kommen doppelt so viele Schüler!",
    "kasten": "Unsere Schule hat über Nacht doppelt so viele Schüler. Gebaut wird nichts. Was passiert?",
+   "chips": [
+    "Klassen zu voll",
+    "Schlange vorm Klo",
+    "zu wenig Lehrer",
+    "Bus zu voll"
+   ],
    "nacheinander": true,
-   "fuss": "So geht es Mumbai jeden Tag: Die Stadt wächst schneller, als sie bauen kann.",
-   "notiz": "Ganz einfacher Einstieg über die eigene Schule: Frage vorlesen, Schüler antworten frei (da kommen sie drauf: zu voll, Toiletten, Lehrer, Bus). Dann klicken: Jede Zeile zeigt das Schul-Beispiel und daneben, was in der Stadt passiert. Zum Schluss der Satz unten: Die Stadt wächst schneller, als sie bauen kann. Das ist die Ursache für alle Probleme aus dem Tafelbild.",
-   "punkte": [
-    "Schule: Klassenräume zu voll  →  Stadt: zu wenig Wohnungen → Slums",
-    "Schule: Schlange vor der Toilette  →  Stadt: zu wenig Toiletten und Wasser → Krankheiten",
-    "Schule: zu wenig Lehrer  →  Stadt: zu wenig Ärzte und Schulen",
-    "Schule: Gedränge im Bus  →  Stadt: Stau und Smog"
-   ]
+   "notiz": "Kein Timer nötig: kurzer Zuruf in der Klasse (1 Minute). Die Schüler rufen rein, was dann los wäre. Mit einem Klick erscheinen die vier Kärtchen als Sammlung. Überleitung: „Genau das passiert in Mumbai, nur mit der ganzen Stadt.“ Weiter zur nächsten Folie."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Probleme in Großstädten · Warum?",
+   "bild": "img/mumbai.jpg",
+   "dim": 0.7,
+   "titel": "Und in Mumbai? Genau das!",
+   "unter": "Jeden Tag ziehen Tausende Menschen in die Stadt. Gebaut wird zu wenig.",
+   "spalten": [
+    [
+     "In unserer Schule",
+     [
+      "Klassen zu voll",
+      "Schlange vorm Klo",
+      "zu wenig Lehrer",
+      "Bus zu voll"
+     ],
+     "teal"
+    ],
+    [
+     "In Mumbai",
+     [
+      "zu wenig Wohnungen → Slums",
+      "kaum Toiletten → Krankheiten",
+      "zu wenig Ärzte und Schulen",
+      "Stau und Smog"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Die Stadt wächst schneller, als sie Wohnungen, Leitungen, Schulen und Arbeit schaffen kann.",
+   "notiz": "Links steht, was die Schüler eben gesagt haben, rechts das Gleiche für die Stadt. Zeile für Zeile vergleichen lassen: „Was ist in Mumbai die volle Klasse?“ Der Satz unten ist die Ursache für alle Probleme aus dem Tafelbild."
   },
   {
    "typ": "vergleich",
