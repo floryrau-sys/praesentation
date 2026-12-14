@@ -1,0 +1,337 @@
+{
+ "titel": "Fortbewegung und Mobilität: Was ist der Unterschied?",
+ "fach": "Natur und Technik · Klasse 7",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/m7_titel.jpg",
+   "dim": 0.4,
+   "ober": "Neues Thema",
+   "kicker": "Natur und Technik · Stunde 1",
+   "titel": "Fortbewegung und Mobilität",
+   "unter": "Wie kommen Menschen und Güter von A nach B?",
+   "heft": "Überschrift ins Heft!",
+   "notiz": "„In den nächsten Wochen beschäftigen wir uns mit einem Thema, das jeden von euch jeden Tag betrifft. Ihr seid heute Morgen zur Schule gekommen. Ihr bewegt euch in eurer Freizeit. Auch Waren müssen von einem Ort zum anderen gelangen.“ Dann: „Unser neues Thema lautet: Fortbewegung und Mobilität.“ Überschrift „1. Fortbewegung und Mobilität“ ins Heft."
+  },
+  {
+   "typ": "beitritt",
+   "bild": "img/m7_titel.jpg",
+   "dim": 0.78,
+   "kicker": "Fortbewegung und Mobilität",
+   "titel": "iPads raus!",
+   "unter": "QR-Code scannen und deinen Vornamen eingeben. Gleich bist du gefragt.",
+   "notiz": "Alle scannen den QR-Code und geben ihren Vornamen ein. Auf der Folie steht, wie viele drin sind. Nicht auf alle warten, Nachzügler kommen später noch rein."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Einstieg · Umfrage",
+   "frage": "Wie bist du heute zur Schule gekommen?",
+   "optionen": [
+    "Zu Fuß",
+    "Fahrrad oder Roller",
+    "Bus",
+    "Auto (gebracht)",
+    "Zug",
+    "Anders"
+   ],
+   "notiz": "Umfrage ohne richtige Antwort, Klick zeigt das Ergebnis. Nachfragen: Wer ist zu Fuß gekommen? Wer wurde gebracht? Wer kommt von am weitesten her? Dann: „Was haben diese verschiedenen Möglichkeiten gemeinsam?“ Noch keine Definition vorgeben. Erwartet: Wir bewegen uns, wir kommen von einem Ort zum anderen, wir legen einen Weg zurück, wir benutzen verschiedene Verkehrsmittel."
+  },
+  {
+   "typ": "bild",
+   "bild": "img/m7_vier.jpg",
+   "fit": "contain",
+   "titel": "Was haben diese vier Bilder gemeinsam?",
+   "notiz": "Bild erst wirken lassen. Antworten zunächst nur mündlich sammeln, ohne zu bewerten (gleich tippen alle ihre Idee ein). Vertiefende Fragen: Bewegt sich der Vogel genauso wie der ICE? Braucht der Vogel ein Fahrzeug? Was braucht das Fahrrad, damit es sich bewegt? Was braucht ein Containerschiff?"
+  },
+  {
+   "typ": "wolke",
+   "kicker": "Fortbewegung · Eure Ideen",
+   "bild": "img/m7_vier.jpg",
+   "frage": "Vogel, Fahrrad, ICE, Containerschiff: Was haben alle vier gemeinsam?",
+   "max": 2,
+   "freigabe": true,
+   "notiz": "Jeder schickt bis zu 2 kurze Ideen (max. 30 Zeichen). Die Wörter erscheinen erst nach deiner Freigabe am Handy. Typisch: bewegen sich, von A nach B, unterwegs, schnell, Verkehrsmittel. Klick = Eingabe beenden. Überleitung: „Bewegung ist das Stichwort. Aber was genau verändert sich dabei?“"
+  },
+  {
+   "typ": "abst",
+   "kicker": "Fortbewegung · Denk mal!",
+   "frage": "Was verändert sich, wenn sich ein Vogel, ein Fahrrad oder ein Zug fortbewegt?",
+   "optionen": [
+    "Die Farbe",
+    "Der Ort",
+    "Das Gewicht",
+    "Die Größe"
+   ],
+   "richtig": 1,
+   "notiz": "Klick = Auflösung: der Ort. Kurz nachfragen: „Ist Bewegung immer gleich Fortbewegung?“ (Nein: Wer mit dem Arm winkt, bewegt sich, bleibt aber am selben Ort.) Dann gemeinsam formulieren: Fortbewegung bedeutet, dass ein Lebewesen oder ein Fahrzeug seinen Ort verändert."
+  },
+  {
+   "typ": "text",
+   "kicker": "Hefteintrag · Teil 1",
+   "bild": "img/m7_fortb.jpg",
+   "dim": 0.72,
+   "heft": true,
+   "titel": "Fortbewegung",
+   "kasten": "Fortbewegung = Ortsveränderung eines Lebewesens oder eines Fahrzeugs",
+   "chips": [
+    "gehen",
+    "laufen",
+    "schwimmen",
+    "Fahrrad fahren",
+    "Auto fahren",
+    "Zug fahren"
+   ],
+   "notiz": "Definition und Beispiele ins Heft. Die Beispiele kommen mit dem nächsten Klick: vorher die Klasse selbst Beispiele nennen lassen (Lebewesen und Fahrzeuge)."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Mobilität · Denkimpuls",
+   "frage": "Lisa sitzt gerade auf dem Sofa. Jeden Tag fährt sie mit dem Bus zur Schule, zum Training und zu ihrer Oma. Ist Lisa mobil?",
+   "optionen": [
+    "Nein, sie bewegt sich ja gerade nicht",
+    "Ja, weil sie im Alltag viel unterwegs ist",
+    "Nur, wenn sie ein eigenes Auto hat"
+   ],
+   "richtig": 1,
+   "notiz": "Kern der Stunde: Erst abstimmen lassen, dann Begründungen hören, erst danach Klick = Auflösung. Ergebnis: Mobil ist man nicht nur in dem Moment, in dem man sich bewegt. Mobilität beschreibt, wie jemand insgesamt unterwegs ist. Nachfrage: „Ist ein Mensch automatisch mobil, nur weil er sich einmal bewegt?“ (Nein, Mobilität beschreibt das gesamte Unterwegssein.) „Wer ist im Alltag besonders mobil?“ (Pendler, Schüler, Berufskraftfahrer, Lieferanten, Menschen mit vielen Terminen)."
+  },
+  {
+   "typ": "text",
+   "kicker": "Hefteintrag · Teil 2",
+   "bild": "img/m7_mobil.jpg",
+   "dim": 0.72,
+   "heft": true,
+   "titel": "Mobilität",
+   "kasten": "Mobilität = die Beweglichkeit von Menschen und Gütern im Raum: wie oft, wie weit und wozu wir uns bewegen",
+   "chips": [
+    "Wie oft?",
+    "Wie weit?",
+    "Wozu?"
+   ],
+   "notiz": "Definition ins Heft. Die drei Fragen mit dem Beispiel Lisa durchgehen: Wie oft? (jeden Tag) Wie weit? (Schule 5 km, Oma 20 km) Wozu? (Schule, Sport, Familie)."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Mobilität · Denk mal!",
+   "frage": "Wer oder was kann außer Menschen noch mobil sein?",
+   "optionen": [
+    "Häuser",
+    "Güter und Waren",
+    "Berge",
+    "Straßen"
+   ],
+   "richtig": 1,
+   "notiz": "Klick = Auflösung: Güter und Waren. Beispiele sammeln: Pakete, Lebensmittel, Autos, Rohstoffe, Container. Darum steht in der Definition „Menschen und Güter“."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Hefteintrag · Vergleich",
+   "heft": true,
+   "titel": "Fortbewegung oder Mobilität?",
+   "spalten": [
+    [
+     "Fortbewegung",
+     [
+      "Bewegung von A nach B",
+      "Ortsveränderung",
+      "eine einzelne Bewegung",
+      "gehen, Fahrrad fahren, Zug fahren"
+     ],
+     "teal"
+    ],
+    [
+     "Mobilität",
+     [
+      "gesamtes Wegeverhalten",
+      "wie oft, wie weit, wozu",
+      "viele Wege",
+      "Schulweg, Freizeitwege, Arbeitsweg"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Merke: Jede Mobilität setzt Fortbewegung voraus. Aber Mobilität ist mehr: Sie beschreibt unser gesamtes Wegeverhalten.",
+   "notiz": "Fragen: „Ich gehe vom Klassenzimmer zum Sekretariat. Ist das Fortbewegung?“ (Ja.) „Ich fahre jeden Tag mit dem Bus zur Schule und wieder nach Hause. Was beschreibt besser mein gesamtes Verhalten?“ (Mobilität.) „Was ist also der Unterschied?“ Erwartet: Fortbewegung ist die einzelne Ortsveränderung, Mobilität beschreibt, wie wir insgesamt unterwegs sind. Tabelle und Merksatz ins Heft."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Üben · Beispiele sortieren",
+   "frage": "Fortbewegung oder Mobilität? Sortiere!",
+   "kategorien": [
+    [
+     "Fortbewegung",
+     "ein einzelner Weg",
+     "teal"
+    ],
+    [
+     "Mobilität",
+     "wie oft, wie weit, wozu",
+     "pink"
+    ]
+   ],
+   "karten": [
+    [
+     "Ein Vogel fliegt zum Nest.",
+     0
+    ],
+    [
+     "Ein Zug fährt von Schleiz nach Saalfeld.",
+     0
+    ],
+    [
+     "Ich gehe vom Klassenzimmer zum Sekretariat.",
+     0
+    ],
+    [
+     "Ein Fisch schwimmt durch den Teich.",
+     0
+    ],
+    [
+     "Eine Familie fährt jeden Samstag zum Einkaufen.",
+     1
+    ],
+    [
+     "Eine Schülerin fährt morgens mit dem Bus und nachmittags mit dem Fahrrad.",
+     1
+    ],
+    [
+     "Herr Rau fährt jeden Tag 25 km zur Arbeit.",
+     1
+    ],
+    [
+     "Ein Paketdienst bringt jeden Tag Pakete in viele Orte.",
+     1
+    ]
+   ],
+   "notiz": "Jeder sortiert am iPad 8 Kärtchen (ca. 3 Min.). Oben steht, wie viele fertig sind. Klick = Auflösung mit Prozent richtig je Kärtchen. Faustregel für die Schüler: Ein einzelner Weg = Fortbewegung. Wörter wie „jeden Tag“, „jeden Samstag“, „morgens und nachmittags“ = Mobilität. Bei einem einzelnen Beispiel fragen: „Was bräuchte man, um die Mobilität dieser Person über eine ganze Woche zu beschreiben?“"
+  },
+  {
+   "typ": "wolke",
+   "kicker": "Meine Mobilität · Sammeln",
+   "bild": "img/m7_mobil.jpg",
+   "frage": "Wohin warst du letzte Woche unterwegs? Nenne deine Ziele!",
+   "max": 5,
+   "freigabe": true,
+   "notiz": "Vorbereitung für die Mindmap: Jeder schickt bis zu 5 Ziele (Schule, Training, Oma, Supermarkt, Freunde …). Nach Freigabe erscheinen sie groß in der Wolke: Was häufig genannt wird, ist groß. Kurz deuten: „Welche Wege haben fast alle? Welche sind selten?“ Klick = Eingabe beenden."
+  },
+  {
+   "typ": "text",
+   "kicker": "Partnerarbeit · 5 Minuten",
+   "bild": "img/m7_mobil.jpg",
+   "dim": 0.8,
+   "titel": "Mindmap: Meine Mobilität",
+   "kasten": "In die Mitte: Meine Mobilität. Notiere mindestens 5 Wege aus der letzten Woche.",
+   "punkte": [
+    "Wohin bist du gegangen oder gefahren?",
+    "Welches Verkehrsmittel hast du benutzt?",
+    "Wie oft hast du diesen Weg zurückgelegt?"
+   ],
+   "fuss": "Tipp: Die Wortwolke von eben hilft dir!",
+   "notiz": "Mindmap ins Heft, Partnerarbeit, iPads weg (ca. 5 Min.). Herumgehen und fragen: Warum hast du diesen Weg ausgewählt? Wie bist du dorthin gekommen? Wie weit ist der Weg ungefähr? Gehst du diesen Weg regelmäßig? Was sagt dieser Weg über deine Mobilität aus? Danach stellen 2 bis 3 Schüler vor; die nächste Folie ist ein Beispiel zum Vergleichen."
+  },
+  {
+   "typ": "mindmap",
+   "kicker": "Meine Mobilität · Beispiel",
+   "titel": "Meine Mobilität",
+   "mitte": "Meine Mobilität",
+   "nacheinander": true,
+   "aeste": [
+    [
+     "Schule",
+     "jeden Tag · Bus · 6 km",
+     "teal"
+    ],
+    [
+     "Training",
+     "2× pro Woche · Fahrrad · 3 km",
+     "ora"
+    ],
+    [
+     "Oma",
+     "jeden Sonntag · Auto · 20 km",
+     "pink"
+    ],
+    [
+     "Einkaufen",
+     "Samstag · zu Fuß · 1 km",
+     "yel"
+    ]
+   ],
+   "notiz": "Beispiel-Mindmap zum Vergleichen, Äste einzeln per Klick. Auswertung mit den Mindmaps der Schüler: Welchen Weg legst du am häufigsten zurück? Welches Verkehrsmittel benutzt du dabei? Welche Wege könntest du auch ohne Verkehrsmittel zurücklegen? Welche Wege sind besonders lang? Zentrale Sicherungsfrage: „Was ist der Unterschied zwischen Fortbewegung und Mobilität?“"
+  },
+  {
+   "typ": "abst",
+   "kicker": "Blitz-Quiz · 1/3",
+   "frage": "Was bedeutet Fortbewegung?",
+   "optionen": [
+    "Alle Wege, die man in einer Woche macht",
+    "Die Ortsveränderung eines Lebewesens oder Fahrzeugs",
+    "Wenn man mit dem Arm winkt",
+    "Ein Auto besitzen"
+   ],
+   "richtig": 1,
+   "notiz": "Blitz-Quiz zur Sicherung, je ca. 30 Sekunden. Klick = Auflösung. Wenn die Zeit knapp ist, nur Frage 1 und dann Exit-Ticket."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Blitz-Quiz · 2/3",
+   "frage": "Welche drei Fragen gehören zur Mobilität?",
+   "optionen": [
+    "Wie schnell, wie laut, wie teuer?",
+    "Wer, wann, warum?",
+    "Wie oft, wie weit, wozu?",
+    "Wie groß, wie schwer, wie alt?"
+   ],
+   "richtig": 2,
+   "notiz": "Klick = Auflösung. Die drei Fragen stehen im Hefteintrag."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Blitz-Quiz · 3/3",
+   "frage": "Welcher Satz stimmt?",
+   "optionen": [
+    "Fortbewegung und Mobilität sind dasselbe",
+    "Jede Mobilität setzt Fortbewegung voraus",
+    "Nur Menschen können mobil sein",
+    "Mobil ist man nur, wenn man sich gerade bewegt"
+   ],
+   "richtig": 1,
+   "notiz": "Klick = Auflösung. Das ist der Merksatz der Stunde. Danach Exit-Ticket."
+  },
+  {
+   "typ": "exit",
+   "kicker": "Fortbewegung und Mobilität · Exit-Ticket",
+   "bild": "img/m7_titel.jpg",
+   "frage": "Wie gut hast du den Unterschied verstanden?",
+   "satz": "Fortbewegung und Mobilität unterscheiden sich so:",
+   "notiz": "Zum Schluss (2 Min.): Jeder tippt die Ampel an und schreibt einen Satz. Am Beamer nur die Ampel-Balken, die Sätze mit Namen siehst nur du am Handy bzw. in der Referentenansicht. Klick = Balken erscheinen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Hausaufgabe",
+   "bild": "img/m7_strasse.jpg",
+   "dim": 0.8,
+   "heft": true,
+   "titel": "Mein Mobilitätstagebuch",
+   "kasten": "Notiere für einen Tag alle deine Wege in einer Tabelle.",
+   "chips": [
+    "Uhrzeit",
+    "Ziel",
+    "Grund",
+    "Verkehrsmittel",
+    "Weglänge (ungefähr)"
+   ],
+   "fuss": "Beispiel: 7:00 Uhr · Schule · Unterricht · Bus · 6 km",
+   "notiz": "Hausaufgabe ins Hausaufgabenheft. Tabellenkopf an die Tafel bzw. ins Heft. Die Tagebücher werden nächste Stunde kurz verglichen."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/m7_welten.jpg",
+   "dim": 0.35,
+   "titel": "Mission geschafft!",
+   "unter": "+ Fortbewegung  + Mobilität  + Meine Mobilität",
+   "naechste": "Straßen: Wie heißen sie und wer baut sie?",
+   "notiz": "Ausblick: Nächste Stunde geht es um Straßen und ihre Namen (A, B, L, K)."
+  }
+ ]
+}
