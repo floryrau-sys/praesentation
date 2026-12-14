@@ -1,0 +1,384 @@
+{
+ "titel": "Oasen in Gefahr: Versalzung + Oasen früher und heute",
+ "fach": "Geographie · Klasse 7a",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/o7_salz.jpg",
+   "dim": 0.4,
+   "ober": "Neue Überschrift",
+   "kicker": "Amastan · Kapitel 5",
+   "titel": "Oasen in Gefahr",
+   "unter": "Warum stirbt Issas Garten?",
+   "heft": "Überschrift ins Heft!",
+   "notiz": "Überschrift in den Hefter: „Oasen in Gefahr“. Bild erst einmal wirken lassen, nichts erklären. Anknüpfung an die letzte Stunde: Amastan ist bei Mahamadou in der Oase Bilma, der Garten im Stockwerkbau war grün und voll. Jetzt steht Amastan mit Mahamadou auf Issas Feld."
+  },
+  {
+   "typ": "text",
+   "bild": "img/o7_salz.jpg",
+   "dim": 0.55,
+   "kicker": "Was bisher geschah",
+   "titel": "Der Boden ist weiß. Nichts wächst mehr.",
+   "kasten": "„Komm mit“, sagt Mahamadou und führt Amastan zum Garten seines Nachbarn Issa. Der Boden ist weiß und hart. Die Pflanzen sind vertrocknet. „Zu viel Wasser“, sagt Mahamadou leise.",
+   "fuss": "Zu viel Wasser? Mitten in der Wüste?!",
+   "nacheinander": true,
+   "notiz": "Vorlesen. Kurzer Zuruf (1 Min.): Was seht ihr auf dem Bild? (weißer Boden, Risse, tote Pflanzen). Dann Klick: Der Widerspruch erscheint. Nicht auflösen! Überleitung: „Das klären wir heute. Erst einmal: Was ist das Weiße?“"
+  },
+  {
+   "typ": "beitritt",
+   "bild": "img/o7_salz.jpg",
+   "dim": 0.78,
+   "kicker": "Oasen in Gefahr",
+   "titel": "iPads raus!",
+   "unter": "QR-Code scannen und deinen Vornamen eingeben. Gleich musst du raten.",
+   "notiz": "Alle scannen den QR-Code und geben ihren Vornamen ein. Auf der Folie steht, wie viele drin sind. Nicht auf alle warten, Nachzügler können auch später noch rein."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Oasen in Gefahr · Einstieg",
+   "frage": "Was ist das Weiße auf Issas Feld?",
+   "optionen": [
+    "Sand",
+    "Salz",
+    "Schnee",
+    "Kalk von Muscheln"
+   ],
+   "richtig": 1,
+   "notiz": "Jeder tippt am iPad. Klick = Auflösung: Es ist Salz. Kurz nachfragen: Woher könnte das Salz kommen? Es ist ja kein Meer in der Nähe. Vermutungen kommen auf der nächsten Folie."
+  },
+  {
+   "typ": "wolke",
+   "kicker": "Oasen in Gefahr · Vermutungen",
+   "bild": "img/o7_salz.jpg",
+   "frage": "Mahamadou sagt: „Zu viel Wasser.“ Was hat das Wasser mit dem Salz zu tun?",
+   "max": 2,
+   "freigabe": true,
+   "notiz": "Jeder schickt bis zu 2 kurze Vermutungen (Wörter oder ganz kurze Sätze, max. 30 Zeichen). Die Wörter erscheinen erst, wenn du sie am Handy freigibst. Nichts bewerten, nur sammeln: „Am Ende der Stunde schauen wir, wer recht hatte.“ Typische Ideen: verdunsten, Salz im Wasser, Brunnen, Sonne. Klick = Eingabe beenden."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Oasen in Gefahr · Unser Versuch",
+   "bild": "img/o7_wueste.jpg",
+   "dim": 0.72,
+   "titel": "Was ist übrig geblieben?",
+   "unter": "Zwei Untertassen, je ein Teelöffel Wasser, ab auf die Heizung.",
+   "spalten": [
+    [
+     "A: Leitungswasser",
+     [
+      "fast nichts zu sehen",
+      "die Untertasse ist sauber"
+     ],
+     "teal"
+    ],
+    [
+     "B: Salzwasser",
+     [
+      "weißer Rand",
+      "das Salz bleibt liegen"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Das Wasser verdunstet. Das Salz bleibt zurück.",
+   "heft": true,
+   "notiz": "Den Salzversuch auswerten (falls ihr ihn in der 7a nicht angesetzt habt: jetzt zu Beginn der Stunde zwei Untertassen ansetzen und am Ende mit dem Föhn trocknen, oder kurz beschreiben). Ganz wichtig für den Transfer: Auch Brunnen- und Quellwasser enthält ein kleines bisschen Salz, man schmeckt es nur nicht. Der Satz unten kommt ins Heft. Frage an die Klasse: „Was passiert also auf Issas Feld?“"
+  },
+  {
+   "typ": "abst",
+   "kicker": "Oasen in Gefahr · Denk mal!",
+   "frage": "Issa gießt jeden Tag sehr viel Wasser auf sein Feld. Was passiert mit dem Salz im Wasser?",
+   "optionen": [
+    "Es versickert und ist weg",
+    "Es verdunstet mit dem Wasser",
+    "Es bleibt im Boden, jedes Jahr mehr",
+    "Die Pflanzen fressen es auf"
+   ],
+   "richtig": 2,
+   "notiz": "Transferfrage zum Versuch. Klick = Auflösung. Wer B gewählt hat: Erinnert euch an die Untertasse, das Salz verdunstet NICHT. Ergänzen: In der Wüste regnet es fast nie, also wird das Salz auch nicht ausgewaschen. Überleitung zum Arbeitsblatt."
+  },
+  {
+   "typ": "text",
+   "kicker": "Oasen in Gefahr · Arbeitsphase",
+   "bild": "img/o7_salz.jpg",
+   "dim": 0.8,
+   "titel": "Arbeitsblatt: Der Teufelskreis der Versalzung",
+   "kasten": "Partnerarbeit · 10 Minuten · iPads weg",
+   "punkte": [
+    "Aufgabe 1: Ordne die Satzkärtchen in den Kreislauf ein.",
+    "Aufgabe 2: Erkläre mit unserem Versuch, warum das Salz im Boden bleibt.",
+    "Aufgabe 3: Was kann Issa tun? Kreuze an.",
+    "Knobelaufgabe: Warum gießt Issa immer mehr, obwohl es alles schlimmer macht?"
+   ],
+   "notiz": "AB „Der Teufelskreis der Versalzung“ austeilen (Papier). Partnerarbeit, ca. 10 Minuten. Wer fertig ist: Knobelaufgabe, danach als Bonus das Level „Versalzung“ im Oasengarten-Spiel. Die Lösung zeigt die nächste Folie Schritt für Schritt."
+  },
+  {
+   "typ": "kreislauf",
+   "kicker": "Oasen in Gefahr · Tafelbild",
+   "heft": true,
+   "nacheinander": true,
+   "mitte": "Teufelskreis Versalzung",
+   "schritte": [
+    [
+     "Der Bauer gießt sehr viel Wasser auf das Feld.",
+     "teal"
+    ],
+    [
+     "Im Wasser ist ein wenig Salz gelöst.",
+     "teal"
+    ],
+    [
+     "Die Sonne lässt das Wasser schnell verdunsten.",
+     "ora"
+    ],
+    [
+     "Das Salz bleibt im Boden zurück.",
+     "ora"
+    ],
+    [
+     "Jedes Jahr mehr Salz: Der Boden wird weiß.",
+     "pink"
+    ],
+    [
+     "Die Pflanzen vertrocknen. Der Bauer gießt noch mehr.",
+     "pink"
+    ]
+   ],
+   "fuss": "Versalzung: Salz sammelt sich im Boden, bis nichts mehr wächst.",
+   "notiz": "Vergleich mit dem Arbeitsblatt: Jeder Klick bringt einen Schritt, die Schüler sagen vorher, was kommt. Der rosa Pfeil von 6 zu 1 schließt den Teufelskreis: Weil die Pflanzen welken, gießt Issa noch mehr, und alles wird schlimmer. Hintergrund für dich: Das Wasser steigt im Boden wie in einem Docht nach oben (Kapillarwirkung) und bringt gelöstes Salz an die Oberfläche. Es fehlt Regen, der das Salz auswäscht, und oft fehlen Gräben, die das Wasser ableiten. Kreislauf und Definition ins Heft."
+  },
+  {
+   "typ": "titel",
+   "bild": "img/o7_titel.jpg",
+   "dim": 0.4,
+   "kicker": "Teil 2",
+   "titel": "Oasen früher und heute",
+   "unter": "Was hat sich in Bilma verändert?",
+   "notiz": "Überleitung: Amastans Großvater kam noch mit der Salzkarawane nach Bilma. Mahamadou erzählt, was sich seitdem verändert hat."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Oasen früher und heute",
+   "frage": "Ordne zu: früher oder heute?",
+   "kategorien": [
+    [
+     "Früher",
+     "vor 100 Jahren",
+     "teal"
+    ],
+    [
+     "Heute",
+     "Oase im 21. Jahrhundert",
+     "pink"
+    ]
+   ],
+   "karten": [
+    [
+     "Karawanen mit Kamelen bringen Waren",
+     0
+    ],
+    [
+     "Die Bauern tauschen Datteln gegen Hirse und Salz",
+     0
+    ],
+    [
+     "Wasser fließt von selbst durch die Foggara",
+     0
+    ],
+    [
+     "Häuser aus Lehm, Gärten im Stockwerkbau",
+     0
+    ],
+    [
+     "Fast alle Jungen bleiben in der Oase",
+     0
+    ],
+    [
+     "Lastwagen bringen Waren über die Straße",
+     1
+    ],
+    [
+     "Motorpumpen holen Wasser aus großer Tiefe",
+     1
+    ],
+    [
+     "Der Grundwasserspiegel sinkt",
+     1
+    ],
+    [
+     "Viele junge Leute ziehen in die Städte",
+     1
+    ],
+    [
+     "Touristen kommen, Hotels brauchen viel Wasser",
+     1
+    ]
+   ],
+   "notiz": "Jeder sortiert am iPad 10 Kärtchen (ca. 4 Min.). Oben steht, wie viele fertig sind. Klick = Auflösung mit Prozent richtig je Kärtchen. Nur die roten und gelben besprechen. Wahrscheinlich unsicher: „Grundwasserspiegel sinkt“, das klärt die nächste Folie."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Oasen früher und heute · Denk mal!",
+   "frage": "Mahamadou kauft eine Motorpumpe und pumpt doppelt so viel Wasser hoch. Was passiert nach ein paar Jahren?",
+   "optionen": [
+    "Die Oase wird immer grüner",
+    "Das Grundwasser sinkt, Brunnen trocknen aus",
+    "Es regnet mehr",
+    "Gar nichts"
+   ],
+   "richtig": 1,
+   "notiz": "Klick = Auflösung. Vergleich, den alle kennen: Ein Glas Saft mit zwei Strohhalmen. Je mehr man saugt, desto schneller ist das Glas leer. Grundwasser unter der Wüste füllt sich nur sehr, sehr langsam wieder auf (manches ist Tausende Jahre alt)."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Oasen früher und heute",
+   "bild": "img/o7_foggara.jpg",
+   "dim": 0.7,
+   "titel": "Foggara oder Motorpumpe?",
+   "spalten": [
+    [
+     "Foggara (früher)",
+     [
+      "Wasser fließt von selbst",
+      "nur so viel, wie nachfließt",
+      "kein Diesel, kein Strom"
+     ],
+     "teal"
+    ],
+    [
+     "Motorpumpe (heute)",
+     [
+      "holt Wasser aus großer Tiefe",
+      "viel Wasser, größere Felder",
+      "das Grundwasser sinkt"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Wird mehr Wasser abgepumpt, als nachfließt, sinkt der Grundwasserspiegel.",
+   "notiz": "Die Foggara kennen die Schüler von den Oasentypen (unterirdischer Kanal mit Schächten). Sie nimmt nur so viel Wasser, wie von selbst kommt. Die Pumpe nimmt mehr, als nachkommt. Doppelter Schaden: Mehr Wasser auf großen Feldern heißt auch mehr Versalzung (Teil 1)."
+  },
+  {
+   "typ": "waage",
+   "kicker": "Oasen früher und heute · Wenn noch Zeit ist",
+   "bild": "img/o7_garten.jpg",
+   "dim": 0.82,
+   "frage": "Soll Mahamadou eine Motorpumpe kaufen?",
+   "eigene": true,
+   "links": [
+    "Dafür",
+    "Gründe für die Pumpe"
+   ],
+   "rechts": [
+    "Dagegen",
+    "Gründe gegen die Pumpe"
+   ],
+   "args": [
+    "Mehr Wasser für größere Felder",
+    "Das Grundwasser sinkt",
+    "Mehr Datteln zum Verkaufen",
+    "Der Boden kann versalzen",
+    "Keine schwere Arbeit an der Foggara",
+    "Diesel kostet viel Geld",
+    "Die Brunnen der Nachbarn fallen trocken",
+    "Seine Kinder können in der Oase bleiben"
+   ],
+   "notiz": "Optional, nur wenn Zeit ist (ca. 5 Min.), sonst überspringen. Jeder entscheidet bei jedem Begriff: dafür oder dagegen, und wie wichtig (1 bis 3). Eigene Argumente erscheinen erst nach deiner Freigabe. Klick = Waage kippt. Gesprächsanlass: Kurzfristig hilft die Pumpe, langfristig schadet sie allen. Darum ist es so schwer."
+  },
+  {
+   "typ": "mindmap",
+   "kicker": "Oasen in Gefahr · Tafelbild",
+   "heft": true,
+   "titel": "Oasen in Gefahr",
+   "mitte": "Oasen in Gefahr",
+   "nacheinander": true,
+   "aeste": [
+    [
+     "Versalzung",
+     "zu viel Gießwasser · Wasser verdunstet, Salz bleibt · Boden wird weiß · nichts wächst mehr",
+     "pink"
+    ],
+    [
+     "Wassermangel",
+     "Motorpumpen statt Foggara · Grundwasserspiegel sinkt · Quellen trocknen aus",
+     "teal"
+    ],
+    [
+     "Wandel",
+     "Lastwagen statt Karawane · junge Leute ziehen weg · Tourismus braucht Wasser",
+     "ora"
+    ]
+   ],
+   "notiz": "Mindmap ins Heft (unter den Kreislauf). Die drei Äste kommen einzeln: Schüler nennen erst selbst Stichpunkte, dann Klick."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Oasen in Gefahr",
+   "bild": "img/o7_salz.jpg",
+   "heft": true,
+   "farbe": "teal",
+   "punkte": [
+    "Wird zu viel bewässert, verdunstet das Wasser in der Hitze. Das Salz bleibt zurück, der Boden versalzt.",
+    "Motorpumpen holen mehr Wasser, als nachfließt. Der Grundwasserspiegel sinkt.",
+    "Junge Menschen ziehen weg, Touristen kommen. Das Leben in den Oasen verändert sich."
+   ],
+   "notiz": "Merksätze ins Heft. Rückgriff auf die Wortwolke vom Anfang: Wer hatte mit seiner Vermutung recht?"
+  },
+  {
+   "typ": "abst",
+   "kicker": "Blitz-Quiz · 1/3",
+   "frage": "Warum bleibt das Salz im Boden?",
+   "optionen": [
+    "Der Bauer streut es",
+    "Das Wasser verdunstet, das Salz nicht",
+    "Es regnet zu viel",
+    "Die Palmen geben es ab"
+   ],
+   "richtig": 1,
+   "notiz": "Blitz-Quiz zur Sicherung, je ca. 30 Sekunden. Klick = Auflösung. Wenn die Zeit knapp ist, nur Frage 1 und dann Exit-Ticket."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Blitz-Quiz · 2/3",
+   "frage": "Was hilft Issa gegen die Versalzung?",
+   "optionen": [
+    "Noch mehr gießen",
+    "Sparsam gießen, Tropf für Tropf an die Pflanze",
+    "Salz auf das Feld streuen",
+    "Mittags gießen, wenn es heiß ist"
+   ],
+   "richtig": 1,
+   "notiz": "Tröpfchenbewässerung: Nur so viel Wasser, wie die Pflanze braucht, direkt an die Wurzel. Abends gießen statt mittags, dann verdunstet weniger."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Blitz-Quiz · 3/3",
+   "frage": "Warum schont die Foggara das Grundwasser?",
+   "optionen": [
+    "Sie nimmt nur so viel, wie nachfließt",
+    "Sie ist aus Beton",
+    "Sie pumpt besonders schnell",
+    "Sie holt Wasser aus dem Meer"
+   ],
+   "richtig": 0,
+   "notiz": "Klick = Auflösung. Danach Exit-Ticket."
+  },
+  {
+   "typ": "exit",
+   "kicker": "Oasen in Gefahr · Exit-Ticket",
+   "bild": "img/o7_salz.jpg",
+   "frage": "Wie gut hast du das Thema verstanden?",
+   "satz": "Das nehme ich heute mit:",
+   "notiz": "Zum Schluss (2 Min.): Jeder tippt die Ampel an und schreibt einen Satz. Am Beamer nur die Ampel-Balken, die Sätze mit Namen siehst nur du am Handy bzw. in der Referentenansicht. Klick = Balken erscheinen."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/o7_quelle.jpg",
+   "dim": 0.35,
+   "titel": "Mission geschafft!",
+   "unter": "+ Versalzung  + Oasen früher und heute",
+   "naechste": "Was hält die Wüste auf?",
+   "notiz": "Ausblick: Nächste Stunde geht es darum, was die Wüste aufhalten kann."
+  }
+ ]
+}

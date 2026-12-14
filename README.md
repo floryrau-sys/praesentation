@@ -24,6 +24,7 @@ Datei `praesentationen/<id>.json` mit `{"titel","fach","folien":[…]}` und Eint
 | `vergleich` | `titel`, `spalten` [["Dharavi",["…"],"pink"], …], `kasten` |
 | `merke` | `punkte` [..], `farbe` |
 | `bild` | `bild`, `fit` cover/contain, `titel` |
+| `kreislauf` | `mitte` (gelber Kasten in der Mitte), `schritte` [["Text","teal"], …] im Uhrzeigersinn, optional `fuss`. Mit `nacheinander:true` kommt pro Klick ein Kasten; der rosa Pfeil zurück zu 1 schließt den Kreis. |
 | `wolke` | 📲 `frage`, `max` (Begriffe je Schüler), `freigabe` (Standard an: Wörter erscheinen erst nach ✓ am Handy, mit Namen). Weiter-Klick beendet die Eingabe. |
 | `abst` | 📲 `frage`, `optionen` (bis 6), `richtig` (ab 0, optional), `bild`. Weiter-Klick löst auf. |
 | `zuord` | 📲 `frage`, `kategorien` [["Sozial","Untertitel","pink"],…], `karten` [["Text",0],…]. Schüler sortieren Karte für Karte; Auflösung zeigt je Karte % richtig. |

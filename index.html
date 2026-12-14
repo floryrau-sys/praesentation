@@ -117,6 +117,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .mk ol{margin:0;padding:28px 50px 0 90px;font-size:44px;font-weight:700;line-height:1.22}
 .mk li{margin-bottom:22px;padding-left:8px}
 .mk li::marker{font-family:var(--t);color:var(--c)}
+/* Kreislauf */
+.kl8{position:absolute;inset:0}
+.kl8 svg{position:absolute;inset:0}
+.kl8 .kb{position:absolute;display:flex;align-items:center;gap:14px;background:var(--cream);color:var(--ink);border:6px solid var(--c);box-shadow:8px 8px 0 rgba(0,0,0,.45);padding:10px 18px;font-size:33px;font-weight:700;line-height:1.1}
+.kl8 .kb b{flex:none;width:54px;height:54px;border-radius:50%;background:var(--c);color:var(--ink);display:grid;place-items:center;font-family:var(--t);font-weight:400;font-size:34px;border:4px solid var(--ink)}
+.kl8 .km{position:absolute;display:grid;place-items:center;text-align:center;background:var(--yel);color:var(--ink);border:7px solid var(--ink);font-family:var(--t);font-size:44px;text-transform:uppercase;line-height:1.05;box-shadow:10px 10px 0 rgba(0,0,0,.45);padding:10px}
 /* Zuordnung */
 .zq{position:absolute;left:60px;right:60px;top:100px}
 .zq .tt{font-size:58px}
@@ -134,6 +140,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .exb b{font-family:Anton,sans-serif;font-size:64px;line-height:1}.exb span{font-size:36px;font-weight:800}
 .zc{position:absolute;left:60px;right:60px;top:250px;bottom:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 .zc.op0{right:300px}
+.zc:has(>div:nth-child(2):last-child){grid-template-columns:repeat(2,1fr)}
 .zc>div{background:rgba(18,14,31,.9);border:5px solid var(--c);display:flex;flex-direction:column}
 .zc h3{margin:0;background:var(--c);color:var(--ink);font-family:var(--t);font-weight:400;font-size:44px;text-transform:uppercase;padding:6px 18px;line-height:1.1}
 .zc h3 small{display:block;font-family:var(--b);font-weight:700;font-size:24px;text-transform:none}
@@ -305,6 +312,7 @@ function groups(s){
   if(!s.nacheinander)return 1;
   if(s.typ==='mindmap')return (s.aeste||[]).length+1;
   if(s.typ==='merke')return (s.punkte||[]).length+1;
+  if(s.typ==='kreislauf')return (s.schritte||[]).length+1+(s.fuss?1:0);
   if(s.typ==='text')return 1+(s.chips&&s.chips.length?1:0)+(s.punkte||[]).length+(s.fuss?1:0);
   return 1}
 
@@ -349,6 +357,14 @@ const R={
    <div class="mmc">${esc(s.mitte||s.titel)}</div>${A.map((a,i)=>`<div class="mmb c-${a[2]||'teal'} ${s.nacheinander?shown(st,i+1):''}" style="left:${xs[i]}px;width:${bw}px"><h3>${esc(a[0])}</h3><ul>${String(a[1]||'').split(' · ').map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div>`},
  vergleich(s,st){return `${bgHTML(s,.6)}${hud(s,st)}<div class="ct"><h1 class="tt y" style="font-size:76px">${esc(s.titel)}</h1>${s.unter?`<div style="font-size:38px;font-weight:700;margin-top:10px">${esc(s.unter)}</div>`:''}<div class="vg">${(s.spalten||[]).map(c=>`<div class="c-${c[2]||'teal'}"><h3>${esc(c[0])}</h3><ul>${c[1].map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div></div>${s.kasten?`<div class="fbar" style="border-color:var(--yel)${Array.isArray(s.kasten)?';font-size:32px;line-height:1.3':''}">${[].concat(s.kasten).map(esc).join('<br>')}</div>`:''}`},
  merke(s,st){return `${bgHTML(s,.65)}${s.heft?'<div class="heft" style="top:76px;right:80px">Ins Heft!</div>':''}<div class="mk c-${s.farbe||'teal'}"><h2>${esc(s.titel||'Merke')}</h2><ol>${(s.punkte||[]).map((p,i)=>`<li class="${s.nacheinander?shown(st,i+1):''}">${esc(p)}</li>`).join('')}</ol></div>`},
+ kreislauf(s,st){const K=s.schritte||[],n=K.length,cx=800,cy=s.fuss?470:490,rx=s.rx||580,ry=s.ry||(s.fuss?258:285),bw=s.bw||420,bh=s.bh||150,nx=s.nacheinander;
+   const P=K.map((k,i)=>{const a=(-90+i*360/n)*Math.PI/180;return[cx+rx*Math.cos(a),cy+ry*Math.sin(a)]});
+   const cut=(a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1],hx=bw/2+10,hy=bh/2+10;const t=Math.min(dx?hx/Math.abs(dx):9,dy?hy/Math.abs(dy):9);return[a[0]+dx*t,a[1]+dy*t]};
+   const cols=['pink','ora','yel','teal'];
+   const ar=P.map((p,i)=>{const q=P[(i+1)%n],A=cut(p,q),B=cut(q,p),j=(i+1)%n;const vis=nx?(j===0?shown(st,n):shown(st,j+1)):'';return `<line class="${vis}" x1="${A[0].toFixed(0)}" y1="${A[1].toFixed(0)}" x2="${B[0].toFixed(0)}" y2="${B[1].toFixed(0)}" stroke="${j===0?'var(--pink)':'#fff'}" stroke-width="9" marker-end="url(#ah${j===0?'p':'w'})"/>`}).join('');
+   return `${bgHTML(s,.72)}${hud(s,st)}<div class="kl8"><svg viewBox="0 0 1600 900" width="1600" height="900"><defs><marker id="ahw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--pink)"/></marker></defs>${ar}</svg>
+   <div class="km" style="left:${cx-210}px;top:${cy-85}px;width:420px;height:170px">${esc(s.mitte||s.titel||'')}</div>
+   ${K.map((k,i)=>{const t=Array.isArray(k)?k:[k];return `<div class="kb c-${t[1]||cols[i%4]} ${nx?shown(st,i+1):''}" style="left:${(P[i][0]-bw/2).toFixed(0)}px;top:${(P[i][1]-bh/2).toFixed(0)}px;width:${bw}px;height:${bh}px"><b>${i+1}</b><span>${esc(t[0])}</span></div>`}).join('')}</div>${s.fuss?`<div class="fbar ${nx?shown(st,n+1):''}" style="bottom:20px;font-size:32px;padding:12px 24px">${esc(s.fuss)}</div>`:''}`},
  bild(s,st){return `<div class="bg" style="background-image:url('${esc(s.bild)}');background-size:${s.fit==='cover'?'cover':'contain'};background-repeat:no-repeat;background-color:var(--ink)"></div>${hud(s,st)}${s.titel?`<div class="fbar" style="left:auto;right:60px;max-width:900px">${esc(s.titel)}</div>`:''}`},
  wolke(s,st){const r=st.res||{n:0,w:[]},W=r.w||[],mx=W.length?W[0][1]:1;const col=['var(--yel)','var(--pink)','var(--teal)','#fff','var(--ora)'];
    const ord=[];W.forEach((w,i)=>{if(i%2)ord.push(w);else ord.unshift(w)});
