@@ -96,30 +96,9 @@
    "freigabe": true
   },
   {
-   "typ": "text",
-   "kicker": "Probleme in Großstädten",
-   "bild": "img/mumbai.jpg",
-   "dim": 0.66,
-   "titel": "Jeden Tag kommen neue Menschen",
-   "kasten": "In Städte wie Mumbai oder Lagos ziehen jeden Tag Tausende Menschen wie Ravi und Amina. Was brauchen sie alle sofort?",
-   "chips": [
-    "Wohnung",
-    "Arbeit",
-    "Wasser",
-    "Toilette",
-    "Strom",
-    "Schule",
-    "Arzt",
-    "Bus und Bahn"
-   ],
-   "nacheinander": true,
-   "fuss": "Partnerarbeit · 2 Min: Was passiert, wenn es das nicht für alle gibt?",
-   "notiz": "Die Kärtchen kommen einzeln (klicken). Kernfrage: Die Stadt kann gar nicht so schnell Wohnungen, Leitungen und Schulen bauen, wie Menschen kommen. Das ist die Ursache für alle Probleme."
-  },
-  {
    "typ": "zuord",
    "kicker": "Probleme in Großstädten · Arbeitsphase",
-   "frage": "Ordne die Probleme in Mumbai den drei Bereichen zu!",
+   "frage": "Eure Wörter kann man sortieren! Ordne zu: Sozial, Wirtschaft oder Umwelt?",
    "kategorien": [
     [
      "Sozial",
@@ -187,7 +166,7 @@
      2
     ]
    ],
-   "notiz": "Jeder sortiert am iPad 12 Kärtchen in die drei Bereiche (ca. 5 Min). Oben steht, wie viele fertig sind. Klick = Auflösung: Jede Karte zeigt, wie viel Prozent richtig lagen. Nur die roten und gelben besprechen. Strittig ist z. B. die Schule (sozial, aber auch Folge von Armut)."
+   "notiz": "Anschluss an die Wortwolke: „Eure Wörter kann man in drei Bereiche sortieren.“ Jeder sortiert am iPad 12 Kärtchen (ca. 5 Min). Oben steht, wie viele fertig sind. Klick = Auflösung: Jede Karte zeigt, wie viel Prozent richtig lagen. Nur die roten und gelben besprechen. Danach Tafelbild."
   },
   {
    "typ": "mindmap",
@@ -198,32 +177,53 @@
    "aeste": [
     [
      "Sozial",
-     "Wohnungsnot und Slums · zu wenig Schulen und Ärzte · Kriminalität",
+     "Wohnungsnot und Slums · kaum sauberes Wasser und Toiletten · zu wenig Schulen und Ärzte · Kriminalität",
      "pink"
     ],
     [
      "Wirtschaft",
-     "Arbeitslosigkeit · Tagesjobs ohne Vertrag · niedrige Löhne",
+     "Arbeitslosigkeit · Tagesjobs ohne Vertrag · niedrige Löhne · Armut",
      "ora"
     ],
     [
      "Umwelt",
-     "Smog und Stau · Müll und Abwasser · Flächen werden zubetoniert",
+     "Smog und Lärm · Stau · Müll und Abwasser · Felder werden zubetoniert",
      "teal"
     ]
    ],
    "nacheinander": true,
-   "notiz": "Mindmap ins Heft. Die drei Äste kommen einzeln. Zusammenhang betonen: Alle Probleme kommen daher, dass die Stadt schneller wächst, als Wohnungen, Straßen, Leitungen und Arbeitsplätze entstehen können. Slum = Elendsviertel mit einfachen Hütten, oft ohne Wasser, Strom und Toiletten."
+   "notiz": "Mindmap ins Heft, je 4 Punkte pro Bereich. Die drei Äste kommen einzeln. Die Beispiele passen zu den Kärtchen aus der Zuordnung."
+  },
+  {
+   "typ": "text",
+   "kicker": "Probleme in Großstädten · Warum?",
+   "bild": "img/mumbai.jpg",
+   "dim": 0.66,
+   "titel": "Warum gibt es diese Probleme?",
+   "kasten": "In Städte wie Mumbai oder Lagos ziehen jeden Tag Tausende Menschen wie Ravi und Amina. Was brauchen sie alle sofort?",
+   "chips": [
+    "Wohnung",
+    "Arbeit",
+    "Wasser",
+    "Toilette",
+    "Strom",
+    "Schule",
+    "Arzt",
+    "Bus und Bahn"
+   ],
+   "nacheinander": true,
+   "fuss": "Die Stadt wächst schneller, als Wohnungen, Leitungen, Schulen und Arbeitsplätze entstehen können.",
+   "notiz": "Zusammenhang herstellen: Erst die Frage vorlesen, Kärtchen einzeln zeigen (klicken). Dann Partnerfrage: Was passiert, wenn es das nicht für alle gibt? Zum Schluss der gelbe Satz: Die Stadt wächst schneller, als sie bauen kann. Das ist die Ursache für alle Probleme aus dem Tafelbild."
   },
   {
    "typ": "vergleich",
    "kicker": "Probleme in Großstädten · Beispiel Mumbai",
    "bild": "img/slum.jpg",
    "dim": 0.62,
-   "titel": "Dharavi: ein Slum in Mumbai",
+   "titel": "So eng ist es in Dharavi",
    "spalten": [
     [
-     "Dharavi",
+     "Dharavi (Mumbai)",
      [
       "etwa 2 km² groß",
       "bis zu 1 Million Menschen",
@@ -241,8 +241,10 @@
      "teal"
     ]
    ],
-   "kasten": "Aber: In Dharavi gibt es Tausende kleine Werkstätten. Die Menschen arbeiten hart und hoffen auf ein besseres Leben.",
-   "notiz": "Zahlen sind gerundet: Dharavi ca. 2,1 km², Schätzungen zwischen etwa 600.000 und 1 Million Einwohnern. Schleiz ca. 80 km², rund 8.500 Einwohner. In Dharavi leben auf einer etwa 40-mal kleineren Fläche rund hundertmal so viele Menschen. Wichtig: Slumbewohner sind nicht faul, viele arbeiten in Recycling, Töpferei und Nähereien."
+   "kasten": "Slum = Armenviertel in einer Großstadt mit einfachen Hütten, oft ohne Wasser, Strom und Toiletten.",
+   "notiz": "Vergleich mit Schleiz, damit die Schüler die Enge begreifen. Dharavi in Mumbai ist einer der größten Slums Asiens. Zahlen gerundet: Dharavi ca. 2,1 km², Schätzungen 600.000 bis 1 Million Einwohner. Schleiz ca. 80 km², rund 8.500 Einwohner. Die Slum-Definition kommt ins Heft. Wichtig: Slumbewohner sind nicht faul, viele arbeiten in Werkstätten (Recycling, Töpferei, Nähereien).",
+   "unter": "Schleiz ist 40-mal so groß wie Dharavi. Aber in Dharavi wohnen über 100-mal so viele Menschen.",
+   "heft": true
   },
   {
    "typ": "waage",
@@ -250,28 +252,26 @@
    "bild": "img/dorf.jpg",
    "dim": 0.8,
    "frage": "Lohnt sich der Umzug nach Mumbai für Ravi?",
+   "eigene": true,
+   "notiz": "Optional, wenn Zeit bleibt (ca. 5 Min). Die Begriffe sind gemischt. Jeder entscheidet am iPad bei jedem Begriff: dafür oder dagegen, und wie wichtig (1 bis 3). Eigene Argumente kommen erst nach deiner Freigabe auf die Waage. Klick = jeder Begriff wandert auf die Seite, die die Mehrheit gewählt hat, und die Waage kippt. Große Zahl = durchschnittliches Gewicht, kleine Zahlen = wie viele dafür:dagegen waren. Gesprächsanlass: Wo war die Klasse uneinig? Würdet ihr gehen?",
    "links": [
     "Dafür",
-    "Hoffnung in der Stadt",
-    [
-     "Arbeit auf dem Bau",
-     "Schule für seine Geschwister",
-     "Ärzte und Krankenhaus",
-     "Geld nach Hause schicken"
-    ]
+    "Gründe für Mumbai"
    ],
    "rechts": [
     "Dagegen",
-    "Probleme in der Stadt",
-    [
-     "Wohnen in einer Hütte im Slum",
-     "Nur Tagesjobs ohne Vertrag",
-     "Smog, Müll und dreckiges Wasser",
-     "Familie und Freunde weit weg"
-    ]
+    "Gründe gegen Mumbai"
    ],
-   "eigene": true,
-   "notiz": "Optional, wenn Zeit bleibt (ca. 5 Min). Jeder legt Gewichte (0 bis 3) auf die Argumente: Wie wichtig ist das für Ravi? Eigene Argumente kommen erst nach deiner Freigabe auf die Waage. Klick = Waage kippt. Gesprächsanlass: Würdet ihr gehen? Es gibt kein richtig oder falsch."
+   "args": [
+    "Arbeit auf dem Bau",
+    "Wohnen in einer Hütte im Slum",
+    "Schule für seine Geschwister",
+    "Nur Tagesjobs ohne Vertrag",
+    "Ärzte und Krankenhaus",
+    "Smog, Müll und dreckiges Wasser",
+    "Geld nach Hause schicken",
+    "Familie und Freunde weit weg"
+   ]
   },
   {
    "typ": "merke",

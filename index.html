@@ -103,10 +103,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .mmc{position:absolute;left:470px;top:170px;width:660px;height:150px;padding:0 20px;background:var(--yel);color:var(--ink);border:7px solid var(--ink);display:grid;place-items:center;text-align:center;font-family:var(--t);font-size:48px;text-transform:uppercase;box-shadow:10px 10px 0 rgba(0,0,0,.45);line-height:1.05}
 .mmb{position:absolute;top:430px;width:470px;height:410px;background:var(--cream);color:var(--ink);border:6px solid var(--c);box-shadow:9px 9px 0 rgba(0,0,0,.45)}
 .mmb h3{margin:0;background:var(--c);color:var(--ink);font-family:var(--t);font-weight:400;font-size:46px;text-transform:uppercase;padding:8px 20px}
-.mmb ul{margin:0;padding:18px 26px 0 52px;font-size:38px;font-weight:700;line-height:1.2}
-.mmb li{margin-bottom:12px}
+.mmb ul{margin:0;padding:16px 22px 0 50px;font-size:34px;font-weight:700;line-height:1.15}
+.mmb li{margin-bottom:10px}
 /* Vergleich */
-.vg{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:40px}
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:30px}
 .vg>div{background:rgba(18,14,31,.9);border:6px solid var(--c)}
 .vg h3{margin:0;background:var(--c);color:var(--ink);font-family:var(--t);font-weight:400;font-size:52px;text-align:center;text-transform:uppercase;padding:6px}
 .vg ul{margin:0;padding:24px 30px 24px 70px;font-size:44px;font-weight:700}
@@ -305,10 +305,10 @@ function agg(s,ans,own,ok){ans=ans||{};const A=Object.values(ans);
     for(const a of A){const z=a.z||[];if(z.filter(x=>x!=null).length>=K.length)done++;K.forEach((k,i)=>{if(z[i]!=null){tot[i]++;if(z[i]===k[1])ok[i]++}})}
     const pc=K.map((k,i)=>tot[i]?Math.round(ok[i]/tot[i]*100):null);const v=pc.filter(x=>x!=null);
     return{n:A.length,done,pc,avg:v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):null}}
-  if(s.typ==='waage'){const la=s.links[2]||[],ra=s.rechts[2]||[];const all=la.length+ra.length;const sum=Array(all).fill(0),cnt=Array(all).fill(0);
-    for(const a of A){(a.g||[]).forEach((g,i)=>{if(g!=null&&i<all){sum[i]+=g;cnt[i]++}})}
-    const av=sum.map((x,i)=>cnt[i]?Math.round(x/cnt[i]*10)/10:0);
-    return{n:A.length,L:av.slice(0,la.length),R:av.slice(la.length),own:(own&&own.ok||[]).map(o=>[o.x,o.s,o.w]),pend:(own&&own.pend||[]).length}}
+  if(s.typ==='waage'){const G=s.args||[];const it=G.map(()=>[0,0,0,0]);
+    for(const a of A){(a.g||[]).forEach((g,i)=>{if(!g||i>=G.length)return;if(g>0){it[i][0]+=g;it[i][2]++}else{it[i][1]-=g;it[i][3]++}})}
+    const out=it.map(([sl,sr,nl,nr])=>{const n=nl+nr;if(!n)return[-1,0,0,0];const sd=sl>=sr?0:1;return[sd,Math.round((sd?sr:sl)/n*10)/10,nl,nr]});
+    return{n:A.length,a:out,own:(own&&own.ok||[]).map(o=>[o.x,o.s,o.w]),pend:(own&&own.pend||[]).length}}
   return{n:A.length}}
 
 // ================= Folien zeichnen =================
@@ -331,7 +331,7 @@ const R={
    const xs=A.map((a,i)=>60+i*W+(W-bw)/2);
    return `${bgHTML(s)}${hud(s,st)}<div class="mm"><svg viewBox="0 0 1600 900" width="1600" height="900">${A.map((a,i)=>`<line class="${s.nacheinander?shown(st,i+1):''}" x1="800" y1="320" x2="${xs[i]+bw/2}" y2="430" stroke="var(--${a[2]||'teal'})" stroke-width="10"/>`).join('')}</svg>
    <div class="mmc">${esc(s.mitte||s.titel)}</div>${A.map((a,i)=>`<div class="mmb c-${a[2]||'teal'} ${s.nacheinander?shown(st,i+1):''}" style="left:${xs[i]}px;width:${bw}px"><h3>${esc(a[0])}</h3><ul>${String(a[1]||'').split(' · ').map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div>`},
- vergleich(s,st){return `${bgHTML(s,.6)}${hud(s,st)}<div class="ct"><h1 class="tt y" style="font-size:76px">${esc(s.titel)}</h1><div class="vg">${(s.spalten||[]).map(c=>`<div class="c-${c[2]||'teal'}"><h3>${esc(c[0])}</h3><ul>${c[1].map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div></div>${s.kasten?`<div class="fbar" style="border-color:var(--yel)">${esc(s.kasten)}</div>`:''}`},
+ vergleich(s,st){return `${bgHTML(s,.6)}${hud(s,st)}<div class="ct"><h1 class="tt y" style="font-size:76px">${esc(s.titel)}</h1>${s.unter?`<div style="font-size:38px;font-weight:700;margin-top:10px">${esc(s.unter)}</div>`:''}<div class="vg">${(s.spalten||[]).map(c=>`<div class="c-${c[2]||'teal'}"><h3>${esc(c[0])}</h3><ul>${c[1].map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div></div>${s.kasten?`<div class="fbar" style="border-color:var(--yel)">${esc(s.kasten)}</div>`:''}`},
  merke(s,st){return `${bgHTML(s,.65)}${s.heft?'<div class="heft" style="top:76px;right:80px">Ins Heft!</div>':''}<div class="mk c-${s.farbe||'teal'}"><h2>${esc(s.titel||'Merke')}</h2><ol>${(s.punkte||[]).map((p,i)=>`<li class="${s.nacheinander?shown(st,i+1):''}">${esc(p)}</li>`).join('')}</ol></div>`},
  bild(s,st){return `<div class="bg" style="background-image:url('${esc(s.bild)}');background-size:${s.fit==='cover'?'cover':'contain'};background-repeat:no-repeat;background-color:var(--ink)"></div>${hud(s,st)}${s.titel?`<div class="fbar" style="left:auto;right:60px;max-width:900px">${esc(s.titel)}</div>`:''}`},
  wolke(s,st){const r=st.res||{n:0,w:[]},W=r.w||[],mx=W.length?W[0][1]:1;const col=['var(--yel)','var(--pink)','var(--teal)','#fff','var(--ora)'];
@@ -346,14 +346,15 @@ const R={
    const cl=p=>p==null?'m':p>=75?'g':p>=50?'m':'r';
    return `${bgHTML(s)}${hud(s,st)}<div class="zq"><h1 class="tt">${esc(s.frage)}</h1></div><div class="zc${rv?'':' op0'}">${C.map((c,ci)=>`<div class="c-${c[2]||OPC[ci]}"><h3>${esc(c[0])}<small>${esc(c[1]||'')}</small></h3>${rv?K.map((k,i)=>k[1]===ci?`<div class="zk" style="animation-delay:${(i%6)*.08}s"><span>${esc(k[0])}</span><b class="${cl(r.pc[i])}">${r.pc[i]==null?'–':r.pc[i]+' %'}</b></div>`:'').join(''):'<div class="q">?</div>'}</div>`).join('')}</div>
    ${rv?`<div class="foot" style="bottom:4px;right:60px;left:auto;font-size:30px">Ø ${r.avg==null?'–':r.avg+' %'} richtig · ${r.n} Schüler</div>`:`<div class="zstat" style="left:680px"><b>${r.done} / ${st.on||0}</b>fertig sortiert${r.n>r.done?` · ${r.n-r.done} dabei`:''}</div>${joinBox(st)}`}`},
- waage(s,st){const r=st.res||{n:0,L:[],R:[],own:[]},rv=st.step>=1,la=s.links[2]||[],ra=s.rechts[2]||[];
-   const own=(r.own||[]);const sl=r.L.reduce((a,b)=>a+b,0)+own.filter(o=>o[1]===0).reduce((a,o)=>a+o[2],0),sr=r.R.reduce((a,b)=>a+b,0)+own.filter(o=>o[1]===1).reduce((a,o)=>a+o[2],0);
+ waage(s,st){const r=st.res||{n:0,a:[],own:[]},rv=st.step>=1,G=s.args||[],R0=r.a||[];
+   const own=(r.own||[]);let sl=0,sr=0;G.forEach((g,i)=>{const x=R0[i];if(x&&x[0]===0)sl+=x[1];if(x&&x[0]===1)sr+=x[1]});own.forEach(o=>{if(o[1])sr+=o[2];else sl+=o[2]});
    const ang=rv?Math.max(-16,Math.min(16,(sr-sl)/Math.max(sl+sr,1)*45)):0;
-   const chip=(t,w,c,o)=>`<div class="wchip${o?' own':''}" style="font-size:${rv?Math.round(20+w*7):24}px;opacity:${rv?(w>0.3?1:.45):.85}">${esc(t)}${rv?` <i>${String(w).replace('.',',')}</i>`:''}</div>`;
-   const pan=(side,args,vals,lab,c)=>`<div class="pan ${side} c-${c}"><div class="rope"></div><div class="plate"></div><div class="stk">${args.map((a,i)=>chip(a,vals[i]||0,c)).join('')}${own.filter(o=>o[1]===(side==='l'?0:1)).map(o=>chip(o[0],o[2],c,1)).join('')}</div><div class="lab"><div class="tt">${esc(lab[0])}</div><div>${esc(lab[1]||'')}${rv?` · Gewicht ${String(Math.round((side==='l'?sl:sr)*10)/10).replace('.',',')}`:''}</div></div></div>`;
+   const chip=(t,w,c,o,sp)=>`<div class="wchip${o?' own':''}" style="font-size:${Math.round(20+w*7)}px">${esc(t)} <i>${String(w).replace('.',',')}</i>${sp?`<small style="font-size:16px;opacity:.7"> ${sp}</small>`:''}</div>`;
+   const pan=(side,lab,c)=>`<div class="pan ${side} c-${c}"><div class="rope"></div><div class="plate"></div><div class="stk">${rv?G.map((g,i)=>{const x=R0[i];return x&&x[0]===(side==='l'?0:1)?chip(g,x[1],c,0,x[2]+':'+x[3]):''}).join('')+own.filter(o=>o[1]===(side==='l'?0:1)).map(o=>chip(o[0],o[2],c,1)).join(''):''}</div><div class="lab"><div class="tt">${esc(lab[0])}</div><div>${esc(lab[1]||'')}${rv?` · Gewicht ${String(Math.round((side==='l'?sl:sr)*10)/10).replace('.',',')}`:''}</div></div></div>`;
    const verd=Math.abs(sr-sl)<Math.max(sl+sr,1)*0.08?'Fast Gleichstand!':(sr>sl?s.rechts[0]:s.links[0])+' wiegt schwerer';
+   const pool=rv?'':`<div style="position:absolute;left:300px;right:300px;top:390px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;z-index:3">${G.map(g=>`<div class="wchip" style="font-size:26px;box-shadow:5px 5px 0 var(--yel)">${esc(g)}</div>`).join('')}<div style="width:100%;display:flex;justify-content:center;margin-top:8px"><span style="background:var(--ink);padding:6px 22px;font-size:30px;font-weight:800;color:var(--yel)">Dafür oder dagegen? Und wie wichtig?</span></div></div>`;
    return `${bgHTML(s,.82)}${hud(s,st)}<div class="wq" style="top:96px"><h1 class="tt" style="font-size:56px">${esc(s.frage)}</h1></div>
-   <div class="wg" ${rv?`data-anim="--a:${ang.toFixed(1)}deg"`:''} style="top:70px"><div class="post"></div><div class="foot2"></div><div class="beam"></div><div class="piv"></div>${pan('l',la,r.L,s.links,'teal')}${pan('r',ra,r.R,s.rechts,'pink')}</div>
+   <div class="wg" ${rv?`data-anim="--a:${ang.toFixed(1)}deg"`:''} style="top:70px"><div class="post"></div><div class="foot2"></div><div class="beam"></div><div class="piv"></div>${pan('l',s.links,'teal')}${pan('r',s.rechts,'pink')}</div>${pool}
    ${rv&&r.n?`<div class="verd">${esc(verd)}</div>`:''}<div class="foot">${rv?`⚖️ ${r.n} haben gewogen`:`⚖️ ${r.n} von ${st.on||0} haben gewogen`}</div>${rv?'':joinBox(st,1)}`}
 };
 function slideHTML(s,st){const f=R[s.typ]||R.text;return f(s,st)}
@@ -427,7 +428,7 @@ async function beamer(id){document.body.className='bm';
     if(fresh)drawSoon()}
   function clean(s,a){if(s.typ==='wolke')return{w:(Array.isArray(a.w)?a.w:[]).slice(0,s.max||3).map(x=>String(x).slice(0,30))};
     if(s.typ==='abst')return{a:a.a|0};if(s.typ==='zuord')return{z:(Array.isArray(a.z)?a.z:[]).slice(0,(s.karten||[]).length).map(x=>x==null?null:x|0)};
-    if(s.typ==='waage')return{g:(Array.isArray(a.g)?a.g:[]).slice(0,40).map(x=>x==null?null:Math.max(0,Math.min(3,x|0)))};return{}}
+    if(s.typ==='waage')return{g:(Array.isArray(a.g)?a.g:[]).slice(0,40).map(x=>x==null?null:Math.max(-3,Math.min(3,x|0)))};return{}}
   (async()=>{for(let i=0;i<BROKERS.length;i++){const c=connect(i);const ok=await new Promise(r=>{const to=setTimeout(()=>r(false),7000);c.once('connect',()=>{clearTimeout(to);r(true)})});
     if(ok){B.c=c;B.pin=String(i+1)+String(Math.floor(10000+Math.random()*89999));c.subscribe(topic(B.pin)+'/p');c.on('connect',()=>c.subscribe(topic(B.pin)+'/p'));
       c.on('message',(t,m)=>{try{onMsg(JSON.parse(m.toString()))}catch(e){}});setInterval(bcast,2000);draw();return}c.end(true)}
@@ -567,17 +568,17 @@ function student(pin){document.body.className='';
       const zb=document.getElementById('zb');if(zb)zb.addEventListener('click',()=>{a.cur=null;uZuord(s)});return}
     app.innerHTML=`<div class="stu">${hd()}<h2>✓ Fertig sortiert!</h2><p class="dim">Wenn du etwas ändern willst, tippe die Karte an. Dann schau nach vorne.</p><div class="zl">${ord.map(i=>`<button class="c-${C[z[i]][2]||OPC[z[i]]}" data-e="${i}"><span>${esc(K[i][0])}</span><b>${esc(C[z[i]][0])}</b></button>`).join('')}</div></div>`;
     app.querySelectorAll('[data-e]').forEach(b=>b.addEventListener('click',()=>{a.cur=+b.dataset.e;uZuord(s)}))}
-  function uWaage(s){const a=A(),la=s.links[2]||[],ra=s.rechts[2]||[];if(!a.g){a.g=Array(la.length+ra.length).fill(null)}
+  function uWaage(s){const a=A(),G=s.args||[];if(!a.g){a.g=G.map(()=>null);a.ord=shuffle(G.map((g,i)=>i));sv()}
     if(!P.open)return look('⚖️','Schau nach vorne','Wie kippt die Waage?');
-    const W=['egal','etwas','wichtig','sehr'];
-    const row=(t,i,c)=>`<div class="wr c-${c}"><div>${esc(t)}</div><div class="ws">${[0,1,2,3].map(w=>`<button data-g="${i}" data-w="${w}" aria-pressed="${a.g[i]===w}">${w} ${W[w]}</button>`).join('')}</div></div>`;
-    const side=a.side==null?0:a.side,ww=a.ww||2;
-    app.innerHTML=`<div class="stu">${hd()}<div class="dim">⚖️ Waage: Wie wichtig ist das? 0 = egal, 3 = sehr wichtig</div><h2>${esc(s.frage)}</h2>
-    <div class="wa c-teal"><h3>${esc(s.links[0])}</h3>${la.map((t,i)=>row(t,i,'teal')).join('')}</div>
-    <div class="wa c-pink"><h3>${esc(s.rechts[0])}</h3>${ra.map((t,i)=>row(t,la.length+i,'pink')).join('')}</div>
+    const W=['','etwas','wichtig','sehr wichtig'];
+    const row=i=>{const g=a.g[i]||0,sd=g>0?0:g<0?1:-1,m=Math.abs(g);return `<div class="wr" style="border-left-color:${sd===0?'var(--teal)':sd===1?'var(--pink)':'var(--line)'}"><div>${esc(G[i])}</div><div class="seg" style="margin:0 0 6px"><button class="c-teal" data-sd2="${i}" data-v="0" aria-pressed="${sd===0}">👍 ${esc(s.links[0])}</button><button class="c-pink" data-sd2="${i}" data-v="1" aria-pressed="${sd===1}">👎 ${esc(s.rechts[0])}</button></div>${sd>=0?`<div class="ws c-${sd?'pink':'teal'}" style="grid-template-columns:repeat(3,1fr)">${[1,2,3].map(w=>`<button data-g="${i}" data-w="${w}" aria-pressed="${m===w}">${w} ${W[w]}</button>`).join('')}</div>`:''}</div>`};
+    const ord=a.ord||G.map((g,i)=>i);    const side=a.side==null?0:a.side,ww=a.ww||2;
+    app.innerHTML=`<div class="stu">${hd()}<div class="dim">⚖️ Waage: Ist das ein Grund dafür oder dagegen? Und wie wichtig? (1 = etwas, 3 = sehr wichtig)</div><h2>${esc(s.frage)}</h2>
+    <div class="wa">${ord.map(row).join('')}</div>
     ${s.eigene?`<div class="card"><b>✍️ Eigenes Argument</b> <span class="dim small">(erscheint nach Freigabe)</span><input class="f" id="ox" maxlength="60" placeholder="z. B. Er kann Englisch lernen" style="margin-top:8px"><div class="seg"><button class="c-teal" data-sd="0" aria-pressed="${side===0}">👍 ${esc(s.links[0])}</button><button class="c-pink" data-sd="1" aria-pressed="${side===1}">👎 ${esc(s.rechts[0])}</button></div><div class="seg" style="grid-template-columns:repeat(3,1fr)">${[1,2,3].map(w=>`<button class="c-yel" data-ww="${w}" aria-pressed="${ww===w}">Gewicht ${w}</button>`).join('')}</div><button class="btn" id="ob" style="width:100%">Auf die Waage legen</button>${a.sent?`<div class="msg">✓ ${a.sent} geschickt</div>`:''}</div>`:''}
-    <div class="msg">${a.g.filter(x=>x!=null).length} von ${a.g.length} gewogen</div></div>`;
-    app.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>{a.g[+b.dataset.g]=+b.dataset.w;put(a);const y=scrollY;uWaage(s);scrollTo(0,y)}));
+    <div class="msg">${a.g.filter(x=>x).length} von ${a.g.length} gewogen</div></div>`;
+    app.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.g,g=a.g[i]||0;a.g[i]=(g<0?-1:1)*(+b.dataset.w);put(a);const y=scrollY;uWaage(s);scrollTo(0,y)}));
+    app.querySelectorAll('[data-sd2]').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.sd2,m=Math.abs(a.g[i]||0)||2;a.g[i]=(+b.dataset.v?-1:1)*m;put(a);const y=scrollY;uWaage(s);scrollTo(0,y)}));
     app.querySelectorAll('[data-sd]').forEach(b=>b.addEventListener('click',()=>{a.side=+b.dataset.sd;const x=document.getElementById('ox').value,y=scrollY;uWaage(s);document.getElementById('ox').value=x;scrollTo(0,y)}));
     app.querySelectorAll('[data-ww]').forEach(b=>b.addEventListener('click',()=>{a.ww=+b.dataset.ww;const x=document.getElementById('ox').value,y=scrollY;uWaage(s);document.getElementById('ox').value=x;scrollTo(0,y)}));
     const ob=document.getElementById('ob');if(ob)ob.addEventListener('click',()=>{const x=document.getElementById('ox').value.trim();if(!x)return;if((a.sent||0)>=2)return toast('Höchstens 2 eigene Argumente.');send(c,topic(pin)+'/p',{t:'pro',id:P.id,k:P.k.split(':')[1],x,s:side,w:ww});a.sent=(a.sent||0)+1;sv();const y=scrollY;uWaage(s);scrollTo(0,y)})}
