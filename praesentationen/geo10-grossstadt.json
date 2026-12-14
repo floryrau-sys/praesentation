@@ -200,20 +200,17 @@
    "bild": "img/mumbai.jpg",
    "dim": 0.66,
    "titel": "Warum gibt es diese Probleme?",
-   "kasten": "In Städte wie Mumbai oder Lagos ziehen jeden Tag Tausende Menschen wie Ravi und Amina. Was brauchen sie alle sofort?",
-   "chips": [
-    "Wohnung",
-    "Arbeit",
-    "Wasser",
-    "Toilette",
-    "Strom",
-    "Schule",
-    "Arzt",
-    "Bus und Bahn"
-   ],
+   "kasten": "Jeden Tag ziehen Tausende Menschen wie Ravi nach Mumbai. Auftrag (zu zweit, 2 Min.): Was brauchen sie alle? Und was passiert, wenn es das nicht für so viele gibt?",
    "nacheinander": true,
    "fuss": "Die Stadt wächst schneller, als Wohnungen, Leitungen, Schulen und Arbeitsplätze entstehen können.",
-   "notiz": "Zusammenhang herstellen: Erst die Frage vorlesen, Kärtchen einzeln zeigen (klicken). Dann Partnerfrage: Was passiert, wenn es das nicht für alle gibt? Zum Schluss der gelbe Satz: Die Stadt wächst schneller, als sie bauen kann. Das ist die Ursache für alle Probleme aus dem Tafelbild."
+   "notiz": "Schüler überlegen zu zweit (2 Min.): Was brauchen die neuen Menschen? Was passiert, wenn es nicht reicht? Dann sammeln, und mit jedem Klick kommt eine Kette Ursache → Folge (passt zum Tafelbild). Zum Schluss der Satz unten: Die Stadt wächst schneller, als sie bauen kann. Das ist die Ursache aller Probleme.",
+   "punkte": [
+    "Zu wenig Wohnungen → Hütten werden gebaut → Slums",
+    "Zu wenig Arbeit → nur Tagesjobs → Armut",
+    "Zu wenig Leitungen → kein sauberes Wasser, keine Toiletten → Krankheiten",
+    "Zu wenig Schulen und Ärzte → Kinder lernen nichts, Kranke bleiben krank",
+    "Zu wenig Busse und Bahnen → alle auf der Straße → Stau und Smog"
+   ]
   },
   {
    "typ": "vergleich",
