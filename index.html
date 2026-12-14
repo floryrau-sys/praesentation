@@ -288,7 +288,7 @@ const norm=w=>String(w).toLowerCase().replace(/[^a-zäöüß0-9 -]/g,'').replace
 // Wie viele Klicks hat eine Folie?
 function groups(s){
   if(isInt(s))return 2;
-  if(s.typ==='karte')return s.liste&&s.liste.length?2:1;
+  if(s.typ==='karte')return s.liste&&s.liste.length&&!s.zeigen?2:1;
   if(!s.nacheinander)return 1;
   if(s.typ==='mindmap')return (s.aeste||[]).length+1;
   if(s.typ==='merke')return (s.punkte||[]).length+1;
@@ -296,9 +296,9 @@ function groups(s){
   return 1}
 
 // ================= Auswertung =================
-function agg(s,ans,own){ans=ans||{};const A=Object.values(ans);
-  if(s.typ==='wolke'){const m={};for(const a of A)for(const w of (a.w||[])){const k=norm(w);if(!k)continue;(m[k]=m[k]||{c:0,f:{}}).c++;const t=String(w).trim().slice(0,30);m[k].f[t]=(m[k].f[t]||0)+1}
-    const L=Object.values(m).map(o=>[Object.entries(o.f).sort((a,b)=>b[1]-a[1])[0][0],o.c]).sort((a,b)=>b[1]-a[1]).slice(0,45);return{n:A.length,w:L}}
+function agg(s,ans,own,ok){ans=ans||{};const A=Object.values(ans);
+  if(s.typ==='wolke'){const m={};let wait=0;for(const [id,a] of Object.entries(ans))for(const w of (a.w||[])){const k=norm(w);if(!k)continue;if(s.freigabe!==false&&ok){const key=id+'|'+k;if(!ok.yes.has(key)){if(!ok.no.has(key))wait++;continue}}(m[k]=m[k]||{c:0,f:{}}).c++;const t=String(w).trim().slice(0,30);m[k].f[t]=(m[k].f[t]||0)+1}
+    const L=Object.values(m).map(o=>[Object.entries(o.f).sort((a,b)=>b[1]-a[1])[0][0],o.c]).sort((a,b)=>b[1]-a[1]).slice(0,45);return{n:A.length,w:L,wait}}
   if(s.typ==='abst'){const c=(s.optionen||[]).map(()=>0);for(const a of A)if(a.a>=0&&a.a<c.length)c[a.a]++;return{n:A.length,c}}
   if(s.typ==='zuord'){const K=s.karten||[];const ok=K.map(()=>0),tot=K.map(()=>0);let done=0;
     for(const a of A){const z=a.z||[];if(z.filter(x=>x!=null).length>=K.length)done++;K.forEach((k,i)=>{if(z[i]!=null){tot[i]++;if(z[i]===k[1])ok[i]++}})}
@@ -321,7 +321,7 @@ const R={
  beitritt(s,st){return `${bgHTML(s,.7)}${hud(s,st)}<div class="jl"><h1 class="tt y">${esc(s.titel||'Alle rein!')}</h1><p>${esc(s.unter||'')}</p><div class="cnt">👥 ${st.on||0} dabei</div></div>
    <div class="joinbig">${st.pin?`<div class="qr">${st.thumb?'<div style="width:440px;height:440px;background:#ddd;margin:0 auto"></div>':qrSvg(st.url)}</div><div class="pin">${st.pin}</div><div class="pl">QR-Code mit dem iPad scannen</div>`:'<div class="pin" style="font-size:50px">Offline</div><div class="pl">Keine Verbindung zum Server. Ist das Internet da?</div>'}</div>`},
  karte(s,st){const L=s.liste||[],two=L.length>7;return `${bgHTML(s)}${hud(s,st)}<div class="c-${s.farbe||'teal'}"><div class="kbox"><img src="${esc(s.bild)}" alt=""></div>
-   <div class="kr"><h1 class="tt">${esc(s.titel)}</h1>${st.step<1&&L.length?'<div class="ask">Wer kennt die Namen?</div>':''}<div class="kl${two?' two':''}" style="--rows:${Math.ceil(L.length/2)}">${L.map(t=>{const m=t.match(/^(\d+)\s+(.*)$/)||[0,'',t];return `<div><span class="n">${esc(m[1])}</span><span class="l${st.step<1?' blank':''}">${esc(m[2])}</span></div>`}).join('')}</div></div></div>`},
+   <div class="kr"><h1 class="tt">${esc(s.titel)}</h1>${s.zeigen?'<div class="ask">✏️ Ergänze auf deinem Arbeitsblatt!</div>':st.step<1&&L.length?'<div class="ask">Wer kennt die Namen?</div>':''}<div class="kl${two?' two':''}" style="--rows:${Math.ceil(L.length/2)}">${L.map(t=>{const m=t.match(/^(\d+)\s+(.*)$/)||[0,'',t];return `<div><span class="n">${esc(m[1])}</span><span class="l${st.step<1&&!s.zeigen?' blank':''}">${esc(m[2])}</span></div>`}).join('')}</div></div></div>`},
  text(s,st){let g=1;const chips=s.chips&&s.chips.length?`<div class="chips ${shown(st,g)}">${s.chips.map((c,i)=>`<div class="c-${['pink','teal','ora','yel'][i%4]}">${esc(c)}</div>`).join('')}</div>`:'';if(chips)g++;
    const pts=(s.punkte||[]).length?`<ul class="pts">${s.punkte.map(p=>`<li class="${s.nacheinander?shown(st,g++):''}">${esc(p)}</li>`).join('')}</ul>`:'';
    const step=s.nacheinander?st:{step:99};
@@ -336,8 +336,8 @@ const R={
  wolke(s,st){const r=st.res||{n:0,w:[]},W=r.w||[],mx=W.length?W[0][1]:1;const col=['var(--yel)','var(--pink)','var(--teal)','#fff','var(--ora)'];
    const ord=[];W.forEach((w,i)=>{if(i%2)ord.push(w);else ord.unshift(w)});
    const open=st.step<1;
-   return `${bgHTML(s,.8)}${hud(s,st)}<div class="wq"><h1 class="tt">${esc(s.frage)}</h1></div><div class="cloud${open?'':' full'}">${ord.length?ord.map((w,i)=>`<span style="font-size:${Math.round(38+92*Math.pow(w[1]/mx,.75))}px;color:${col[(W.indexOf(w))%col.length]}">${esc(w[0])}</span>`).join(''):'<span class="emp">Noch keine Wörter … schick bis zu '+(s.max||3)+' Begriffe!</span>'}</div>
-   <div class="foot">${open?`☁️ ${r.n} von ${st.on||0} haben geschickt`:'⏹ Eingabe beendet'}</div>${open?joinBox(st):''}`},
+   return `${bgHTML(s,.8)}${hud(s,st)}<div class="wq"><h1 class="tt">${esc(s.frage)}</h1></div><div class="cloud${open?'':' full'}">${ord.length?ord.map((w,i)=>`<span style="font-size:${Math.round(38+92*Math.pow(w[1]/mx,.75))}px;color:${col[(W.indexOf(w))%col.length]}">${esc(w[0])}</span>`).join(''):'<span class="emp">'+(r.wait?'Wörter kommen gleich …':'Noch keine Wörter … schick bis zu '+(s.max||3)+' Begriffe!')+'</span>'}</div>
+   <div class="foot">${open?`☁️ ${r.n} von ${st.on||0} haben geschickt${r.wait?` · ${r.wait} warten auf Freigabe`:''}`:'⏹ Eingabe beendet'}</div>${open?joinBox(st):''}`},
  abst(s,st){const r=st.res||{n:0,c:[]},O=s.optionen||[],tot=Math.max(1,r.n),rv=st.step>=1;
    return `${bgHTML(s)}${hud(s,st)}<div class="ab${s.bild?' wb':''}">${s.bild?`<div class="im"><img src="${esc(s.bild)}" alt=""></div>`:''}<div><h1 class="tt">${esc(s.frage)}</h1>
    <div style="padding-right:${rv?0:250}px">${O.map((o,i)=>{const p=Math.round((r.c[i]||0)/tot*100);const cls=rv&&s.richtig!=null?(i===s.richtig?' ok':' no'):'';return `<div class="op c-${OPC[i]}${cls}"><div class="fill" ${rv?`data-anim="width:${p}%"`:''}></div><span class="lt">${LT[i]}</span><span class="tx">${esc(o)}</span>${rv?`<span class="pc">${p} %</span>`:''}</div>`}).join('')}</div><div style="font-size:36px;font-weight:800;color:var(--yel);margin-top:6px">${rv?`✋ ${r.n} Antworten`:`✋ ${r.n} von ${st.on||0} haben abgestimmt`}</div></div></div>${rv?'':joinBox(st)}`},
@@ -388,14 +388,17 @@ function demoRes(s){return null}
 async function beamer(id){document.body.className='bm';
   const D=await loadPres(id);if(!D){app.innerHTML='<div class="home">Präsentation nicht gefunden.</div>';return}
   const F=D.folien,N=F.length;
-  const B={i:Math.min(N-1,+ss.get('pr-i-'+id)||0),st:{},ans:{},own:{},ok:0,black:false,c:null,pin:'',rk:rid().slice(0,6),rid:null,seen:{},sid:rid(),t0:+ss.get('pr-t0-'+id)||Date.now()};
+  const B={i:Math.min(N-1,+ss.get('pr-i-'+id)||0),st:{},ans:{},own:{},wk:{},names:{},ok:0,black:false,c:null,pin:'',rk:rid().slice(0,6),rid:null,seen:{},sid:rid(),t0:+ss.get('pr-t0-'+id)||Date.now()};
   ss.set('pr-t0-'+id,B.t0);
   app.innerHTML='<div id="bm"></div><div id="blk"></div><div class="tb" id="tb"></div>';
   const bm=document.getElementById('bm'),blk=document.getElementById('blk'),tb=document.getElementById('tb');
   const S=mkStage(bm);
   const step=i=>B.st[i]!=null?B.st[i]:0;
   const on=()=>{const t=Date.now()-60000;return Object.values(B.seen).filter(x=>x>t).length};
-  const res=i=>isInt(F[i])?agg(F[i],B.ans[i],B.own[i]):null;
+  const wk=i=>B.wk[i]||(B.wk[i]={yes:new Set(),no:new Set()});
+  const res=i=>isInt(F[i])?agg(F[i],B.ans[i],B.own[i],wk(i)):null;
+  function pend(i){const s=F[i],out=[];if(s.typ==='wolke'&&s.freigabe!==false){const W=wk(i),seen=new Set();for(const [pid,a] of Object.entries(B.ans[i]||{}))for(const w of (a.w||[])){const k=pid+'|'+norm(w);if(!norm(w)||seen.has(k)||W.yes.has(k)||W.no.has(k))continue;seen.add(k);out.push({k,x:w,n:B.names[pid]||'?'})}}
+    if(s.typ==='waage'&&B.own[i])for(const p of B.own[i].pend)out.push({k:p.k,x:(p.s?'👎 ':'👍 ')+p.x+' ('+p.w+')',n:B.names[p.id]||'?'});return out.slice(0,40)}
   const openNow=()=>isInt(F[B.i])&&step(B.i)<1;
   let bc=null;try{bc=new BroadcastChannel('goethe-praes')}catch(e){}
   function draw(){const s=F[B.i];S.set(slideHTML(s,{step:step(B.i),res:res(B.i),on:on(),pin:B.pin,url:PAGE+'#s'+B.pin}));blk.style.display=B.black?'block':'none';ss.set('pr-i-'+id,B.i);tbar();bcast()}
@@ -406,16 +409,18 @@ async function beamer(id){document.body.className='bm';
   // ----- Netz -----
   function stuState(){const s=F[B.i],o={ph:'praes',go:1,sid:B.sid,k:String(B.i),open:openNow(),rv:isInt(s)&&step(B.i)>=1};
     if(isInt(s)){const c=Object.assign({},s);delete c.notiz;o.s=c}else o.s={typ:s.typ,t:s.titel||s.frage||s.kicker||''};return o}
-  function rState(){const s=F[B.i],O=B.own[B.i];return{t:'rs',id,i:B.i,step:step(B.i),on:on(),res:res(B.i),black:B.black,t0:B.t0,rid:B.rid,pin:B.pin,pend:O?O.pend:[]}}
+  function rState(){const s=F[B.i],O=B.own[B.i];return{t:'rs',id,i:B.i,step:step(B.i),on:on(),res:res(B.i),black:B.black,t0:B.t0,rid:B.rid,pin:B.pin,pend:pend(B.i)}}
   function bcast(){if(B.c){send(B.c,topic(B.pin)+'/h',stuState());send(B.c,topic(B.pin)+'/r/'+B.rk,rState())}if(bc)bc.postMessage(rState())}
   function rc(m){const c=m.c;if(c==='next')next();else if(c==='prev')prev();else if(c==='go'&&m.i>=0&&m.i<N)go(m.i,0);else if(c==='black'){B.black=!B.black;draw()}
-    else if(c==='reset'){B.ans[B.i]={};B.own[B.i]={pend:[],ok:[]};B.st[B.i]=0;draw()}
+    else if(c==='reset'){B.ans[B.i]={};B.own[B.i]={pend:[],ok:[]};B.wk[B.i]=null;B.st[B.i]=0;draw()}
+    else if((c==='ok'||c==='no'||c==='okall')&&F[B.i].typ==='wolke'){const W=wk(B.i);if(c==='okall')pend(B.i).forEach(p=>W.yes.add(p.k));else (c==='ok'?W.yes:W.no).add(String(m.k));draw()}
+    else if(c==='okall'){const O=B.own[B.i];if(O){O.ok.push(...O.pend);O.pend=[]}draw()}
     else if(c==='ok'||c==='no'){const O=B.own[B.i];if(!O)return;const j=O.pend.findIndex(p=>p.k===m.k);if(j<0)return;const [p]=O.pend.splice(j,1);if(c==='ok')O.ok.push(p);draw()}
     else bcast()}
   if(bc)bc.onmessage=e=>{const m=e.data;if(m&&m.t==='rc')rc(m)};
   function onMsg(m){if(!m||typeof m.id!=='string'||m.id.length>20)return;
     if(m.t==='rc'){if(m.key!==B.rk)return;if(!B.rid){B.rid=m.id;closeOv();toast('📱 Fernbedienung verbunden')}if(m.id!==B.rid)return send(B.c,topic(B.pin)+'/r/'+B.rk,rState());return rc(m)}
-    const fresh=!B.seen[m.id]||B.seen[m.id]<Date.now()-60000;B.seen[m.id]=Date.now();
+    const fresh=!B.seen[m.id]||B.seen[m.id]<Date.now()-60000;B.seen[m.id]=Date.now();if(m.n&&typeof m.n==='string')B.names[m.id]=m.n.replace(/\s+/g,' ').trim().slice(0,20);
     if(m.t==='pr'&&m.k===String(B.i)&&openNow()&&m.a&&typeof m.a==='object'){(B.ans[B.i]=B.ans[B.i]||{})[m.id]=clean(F[B.i],m.a);return drawSoon()}
     if(m.t==='pro'&&m.k===String(B.i)&&openNow()&&F[B.i].typ==='waage'&&F[B.i].eigene){const O=B.own[B.i]=B.own[B.i]||{pend:[],ok:[]};const x=String(m.x||'').replace(/\s+/g,' ').trim().slice(0,60);if(!x)return;if(O.pend.concat(O.ok).filter(p=>p.id===m.id).length>=2)return;O.pend.push({k:++B.ok,id:m.id,x,s:m.s===1?1:0,w:Math.max(1,Math.min(3,m.w|0))});return drawSoon()}
     if(fresh)drawSoon()}
@@ -430,7 +435,7 @@ async function beamer(id){document.body.className='bm';
   let hideT=0;function showBar(){tb.classList.remove('off');bm.classList.remove('nocur');clearTimeout(hideT);hideT=setTimeout(()=>{if(!tb.matches(':hover')){tb.classList.add('off');bm.classList.add('nocur')}},2600)}
   function tbar(){const O=B.own[B.i];tb.innerHTML=`<button data-c="prev" title="Zurück (Pfeil links)">◀</button><span class="no">${B.i+1} / ${N}</span><button data-c="next" title="Weiter (Pfeil rechts, Leertaste)">▶</button>
     <button data-c="ov" title="Folienübersicht (O)">☰</button><button data-c="qr" title="QR-Code für die Klasse (Q)">👥 ${B.pin?on():'–'}</button><button data-c="rc" title="Handy als Fernbedienung">📱 ${B.rid?'verbunden':'Handy'}</button><button data-c="ref" title="Referentenansicht in neuem Fenster">🖥 Referent</button>
-    ${O&&O.pend.length?`<button data-c="pend">📥 ${O.pend.length}</button>`:''}${isInt(F[B.i])?`<button data-c="reset" title="Antworten dieser Folie löschen">↺</button>`:''}<button data-c="fs" title="Vollbild (F)">⛶</button><button data-c="end" title="Beenden">✕</button><span class="dot ${B.c&&B.c.connected?'on':''}" title="Server"></span>`}
+    ${pend(B.i).length?`<button data-c="pend" title="Freigeben (zeigt die Texte am Beamer!)">📥 ${pend(B.i).length}</button>`:''}${isInt(F[B.i])?`<button data-c="reset" title="Antworten dieser Folie löschen">↺</button>`:''}<button data-c="fs" title="Vollbild (F)">⛶</button><button data-c="end" title="Beenden">✕</button><span class="dot ${B.c&&B.c.connected?'on':''}" title="Server"></span>`}
   tb.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const c=b.dataset.c;
     if(c==='next')next();else if(c==='prev')prev();else if(c==='ov')ovGrid();else if(c==='qr')ovQR();else if(c==='rc')ovRC();else if(c==='fs')fs();else if(c==='reset')rc({c:'reset'});else if(c==='pend')ovPend();
     else if(c==='ref'){window.open(PAGE+'#ref','goethe-ref','width=1200,height=760')}
@@ -443,8 +448,8 @@ async function beamer(id){document.body.className='bm';
   function ovQR(){if(!B.pin)return toast('Keine Verbindung zum Server.');mkOv(`<div class="ovc"><h2>Mitmachen</h2><div class="qr">${qrSvg(PAGE+'#s'+B.pin)}</div><div class="logo" style="transform:none;font-size:80px">${B.pin}</div><p>QR-Code mit dem iPad scannen.</p><button class="ghost" data-x>Schließen</button></div>`)}
   function ovRC(){if(!B.pin)return toast('Keine Verbindung zum Server.');if(B.rid){B.rid=null;B.rk=rid().slice(0,6);toast('📱 Fernbedienung getrennt');tbar()}
     mkOv(`<div class="ovc"><h2>📱 Handy als Fernbedienung</h2><p>Mit <b>deinem</b> Handy oder iPad scannen (nicht die Klasse). Der Code gilt für ein Gerät.</p><div class="qr">${qrSvg(PAGE+'#r'+B.pin+'-'+B.rk)}</div><p>Tipp: Erst scannen, dann Vollbild. Bei AirPlay das Spiegeln kurz pausieren.</p><p class="rcu" style="font-size:13px;word-break:break-all">${esc(PAGE+'#r'+B.pin+'-'+B.rk)}</p><button class="ghost" data-x>Schließen</button></div>`)}
-  function ovPend(){const O=B.own[B.i];if(!O)return;mkOv(`<div class="ovc"><h2>📥 Eigene Argumente</h2>${O.pend.map(p=>`<div class="pend"><span>${p.s?'👎':'👍'} ${esc(p.x)} (${p.w})</span><button class="ok" data-ok="${p.k}">✓</button><button class="no" data-no="${p.k}">✕</button></div>`).join('')||'<p>Keine.</p>'}<p><button class="ghost" data-x>Schließen</button></p></div>`);
-    ov.addEventListener('click',e=>{const a=e.target.closest('[data-ok],[data-no]');if(!a)return;rc({c:a.dataset.ok?'ok':'no',k:+(a.dataset.ok||a.dataset.no)});ovPend()})}
+  function ovPend(){const P=pend(B.i);mkOv(`<div class="ovc" style="min-width:min(560px,100%)"><h2>📥 Freigeben</h2><p>Achtung: Die Klasse sieht diese Liste am Beamer. Besser am Handy freigeben.</p>${P.map(p=>`<div class="pend"><span>${esc(p.x)} <small class="dim">· ${esc(p.n)}</small></span><button class="ok" data-ok="${esc(p.k)}">✓</button><button class="no" data-no="${esc(p.k)}">✕</button></div>`).join('')||'<p>Keine.</p>'}<p>${P.length>1?'<button class="ghost" data-all>✓ Alle freigeben</button> ':''}<button class="ghost" data-x>Schließen</button></p></div>`);
+    ov.addEventListener('click',e=>{if(e.target.closest('[data-all]')){rc({c:'okall'});return ovPend()}const a=e.target.closest('[data-ok],[data-no]');if(!a)return;const k=a.dataset.ok||a.dataset.no;rc({c:a.dataset.ok?'ok':'no',k:isNaN(+k)?k:+k});ovPend()})}
   function ovGrid(){mkOv(`<div class="grid">${F.map((s,i)=>`<button data-gi="${i}" class="${i===B.i?'cur':''}"><div data-t="${i}"></div><div class="lb">${i+1}. ${esc(s.titel||s.frage||s.kicker||s.typ)}</div></button>`).join('')}</div>`);
     ov.querySelectorAll('[data-t]').forEach(b=>thumb(b,F[+b.dataset.t],{step:9,res:res(+b.dataset.t),on:on(),pin:B.pin}));
     ov.addEventListener('click',e=>{const b=e.target.closest('[data-gi]');if(b){closeOv();go(+b.dataset.gi)}});const c=ov.querySelector('.cur');if(c)c.scrollIntoView({block:'center'})}
@@ -479,9 +484,8 @@ function ctrl(mode,pin,key){document.body.className='';const me=ss.get('pr-rid')
     const nx=st.step<g-1?{s,step:st.step+1,lab:isInt(s)?(s.typ==='wolke'?'⏹ Eingabe beenden':'👁 Auflösen'):'Nächster Klick'}:st.i<F.length-1?{s:F[st.i+1],step:0,lab:'Nächste Folie'}:null;
     document.getElementById('pos').textContent=`Folie ${st.i+1} / ${F.length}`+(g>1?` · Schritt ${st.step+1}/${g}`:'');
     const sh=st.i+':'+X.list;if(sh!==shape){shape=sh;
-      body.innerHTML=`<div class="rcm"><div style="display:grid;gap:10px"><div class="rcbox" style="padding:6px"><div id="cur" class="fit" style="aspect-ratio:16/9;border-radius:8px"></div></div><div class="rcbox" id="int" style="display:none"></div>
-        <div class="rcb"><button class="pv" data-k="prev">◀</button><button class="nx" data-k="next" id="nxb"></button></div>
-        <div class="rcr"><button data-k="black" id="blb">⬛ Schwarz</button><button data-k="list">☰ Folien</button>${isInt(s)?'<button data-k="reset">↺ Antworten löschen</button>':''}</div></div>
+      body.innerHTML=`<div class="rcm"><div style="display:grid;gap:10px"><div class="rcbox" style="padding:6px"><div id="cur" class="fit" style="aspect-ratio:16/9;border-radius:8px"></div></div><div class="rcb"><button class="pv" data-k="prev">◀</button><button class="nx" data-k="next" id="nxb"></button></div>
+        <div class="rcr"><button data-k="black" id="blb">⬛ Schwarz</button><button data-k="list">☰ Folien</button>${isInt(s)?'<button data-k="reset">↺ Löschen</button>':''}</div><div class="rcbox" id="int" style="display:none"></div></div>
         <div style="display:grid;gap:10px"><div class="rcbox"><h4>Notizen</h4><div class="rcn${mode==='ref'?' big':''}">${esc(s.notiz||'—')}</div></div>
         <div class="rcbox"><h4 id="nxl">Als Nächstes</h4><div id="nxt" class="fit" style="aspect-ratio:16/9;border-radius:8px;max-width:520px"></div></div></div></div>
         ${X.list?`<div class="rcbox" style="margin-top:10px"><h4>Springen zu</h4><div class="rcl">${F.map((f,i)=>`<button data-gi="${i}" class="${i===st.i?'cur':''}"><b>${i+1}</b>${isInt(f)?'📲 ':''}${esc(f.titel||f.frage||f.kicker||f.typ)}</button>`).join('')}</div></div>`:''}`;
@@ -496,12 +500,14 @@ function ctrl(mode,pin,key){document.body.className='';const me=ss.get('pr-rid')
     if(isInt(s)&&st.res){const r=st.res;I.style.display='';let h=`<h4>📲 Mitmachen · PIN ${st.pin||'–'}</h4><div class="rci"><span class="big">${r.n}</span> Antworten <span class="dim">· ${st.on} dabei · ${st.step<1?'läuft':'beendet'}</span></div>`;
       if(s.typ==='zuord'&&st.step<1)h+=`<div class="dim">${r.done} fertig sortiert</div>`;
       if(s.typ==='abst'&&st.step<1)h+=`<div class="dim">${(s.optionen||[]).map((o,i)=>`${LT[i]}: ${r.c[i]||0}`).join(' · ')}${s.richtig!=null?` · richtig ${LT[s.richtig]}`:''}</div>`;
-      if(s.typ==='waage'&&st.pend&&st.pend.length)h+=`<div style="margin-top:6px;font-weight:800">📥 Eigene Argumente freigeben:</div>`+st.pend.map(p=>`<div class="pend"><span>${p.s?'👎':'👍'} ${esc(p.x)} (${p.w})</span><button class="ok" data-ok="${p.k}">✓</button><button class="no" data-no="${p.k}">✕</button></div>`).join('');
+      if(st.pend&&st.pend.length)h+=`<div style="margin-top:8px;font-weight:800;display:flex;gap:8px;align-items:center"><span style="flex:1">📥 Freigeben (${st.pend.length}):</span>${st.pend.length>1?'<button class="ghost" data-okall style="padding:6px 10px">✓ Alle</button>':''}</div>`+st.pend.map(p=>`<div class="pend"><span>${esc(p.x)} <small class="dim">· ${esc(p.n)}</small></span><button class="ok" data-ok="${esc(p.k)}">✓</button><button class="no" data-no="${esc(p.k)}">✕</button></div>`).join('');
+      else if(s.typ==='wolke'&&s.freigabe!==false&&st.step<1)h+='<div class="dim">Neue Wörter erscheinen hier zum Freigeben.</div>';
       I.innerHTML=h}else I.style.display='none'}
-  app.addEventListener('click',e=>{const b=e.target.closest('[data-k],[data-gi],[data-ok],[data-no]');if(!b)return;
+  app.addEventListener('click',e=>{const b=e.target.closest('[data-k],[data-gi],[data-ok],[data-no],[data-okall]');if(!b)return;
+    if(b.dataset.okall!=null)return cmd('okall');
     if(b.dataset.k==='list'){X.list=!X.list;shape='';return draw()}
     if(b.dataset.gi!=null){X.list=false;shape='';return cmd('go',{i:+b.dataset.gi})}
-    if(b.dataset.ok)return cmd('ok',{k:+b.dataset.ok});if(b.dataset.no)return cmd('no',{k:+b.dataset.no});
+    const kk=v=>isNaN(+v)?v:+v;if(b.dataset.ok)return cmd('ok',{k:kk(b.dataset.ok)});if(b.dataset.no)return cmd('no',{k:kk(b.dataset.no)});
     if(b.dataset.k==='reset'&&!confirmReset())return;
     cmd(b.dataset.k);if(navigator.vibrate)navigator.vibrate(15)});
   let rs=0;function confirmReset(){if(Date.now()-rs<3000)return true;rs=Date.now();toast('Nochmal tippen zum Löschen');return false}
@@ -518,14 +524,17 @@ function ctrl(mode,pin,key){document.body.className='';const me=ss.get('pr-rid')
 function student(pin){document.body.className='';
   const P={id:ss.get('nq-id')||rid(),c:null,sid:'',k:null,typ:'',s:null,open:false,rv:false,a:{},last:0};ss.set('nq-id',P.id);
   const sv=()=>ss.set('pr-a-'+pin,JSON.stringify(P.a));try{P.a=JSON.parse(ss.get('pr-a-'+pin)||'{}')||{}}catch(e){}
-  const hd=()=>`<div class="hd"><span>GO!ETHE! · PIN ${esc(pin)}</span><span class="sp"></span><span>${P.open?'🟢 offen':''}</span></div>`;
+  const hd=()=>`<div class="hd"><span>GO!ETHE! · ${P.n?esc(P.n)+' · ':''}PIN ${esc(pin)}</span><span class="sp"></span><span>${P.open?'🟢 offen':''}</span></div>`;
   const look=(e,t,sub)=>{app.innerHTML=`<div class="stu">${hd()}<div class="look"><div><div class="e">${e}</div><h2>${esc(t)}</h2><p class="dim">${esc(sub||'')}</p></div></div></div>`};
-  look('⏳','Verbinde …','');
   if(!/^[1-3]\d{5}$/.test(pin))return look('🤔','Ungültige PIN','Bitte QR-Code nochmal scannen.');
+  P.n=ss.get('pr-n')||'';
+  if(!P.n){app.innerHTML=`<div class="stu">${hd()}<div class="look"><form id="nf" style="width:min(400px,100%)"><div class="e">👋</div><h2>Wie heißt du?</h2><input class="f" id="nv" maxlength="20" autocomplete="off" placeholder="Vorname"><p class="dim">Dein Lehrer sieht deinen Namen bei deinen Antworten. Die Klasse sieht ihn nicht.</p><button class="btn" style="width:100%">Weiter</button></form></div></div>`;
+    const nv=document.getElementById('nv');setTimeout(()=>nv.focus(),100);document.getElementById('nf').addEventListener('submit',e=>{e.preventDefault();const v=nv.value.replace(/\s+/g,' ').trim();if(v.length<2)return;ss.set('pr-n',v);student(pin)});return}
+  look('⏳','Verbinde …','');
   const c=connect(+pin[0]-1);P.c=c;
-  const join=()=>send(c,topic(pin)+'/p',{t:'join',id:P.id,n:ss.get('nq-n')||''});
+  const join=()=>send(c,topic(pin)+'/p',{t:'join',id:P.id,n:P.n});
   c.on('connect',()=>{c.subscribe(topic(pin)+'/h');join()});
-  setInterval(()=>send(c,topic(pin)+'/p',{t:'ping',id:P.id}),20000);
+  setInterval(()=>send(c,topic(pin)+'/p',{t:'ping',id:P.id,n:P.n}),20000);
   setTimeout(()=>{if(!P.last)look('🤔','Keine Präsentation gefunden','PIN prüfen oder QR-Code nochmal scannen.')},9000);
   c.on('message',(t,m)=>{let s;try{s=JSON.parse(m.toString())}catch(e){return}if(!s||s.ph!=='praes')return;P.last=Date.now();
     if(s.sid!==P.sid){P.sid=s.sid;join()}
@@ -538,7 +547,7 @@ function student(pin){document.body.className='';
     if(s.typ==='wolke')return uWolke(s);if(s.typ==='abst')return uAbst(s);if(s.typ==='zuord')return uZuord(s);if(s.typ==='waage')return uWaage(s)}
   function uWolke(s){const a=A(),w=a.w||[];if(!P.open)return look('☁️','Eingabe beendet','Schau nach vorne auf die Wortwolke.');
     const mx=s.max||3;
-    app.innerHTML=`<div class="stu">${hd()}<div class="dim">☁️ Wortwolke</div><h2>${esc(s.frage)}</h2><form id="wf" class="sb">${[...Array(mx).keys()].map(i=>`<input class="f" maxlength="30" autocomplete="off" placeholder="Begriff ${i+1}${i?' (freiwillig)':''}" value="${esc(w[i]||'')}">`).join('')}<button class="btn">${w.length?'Ändern':'Abschicken'} ☁️</button></form>${w.length?`<div class="msg">✓ Angekommen: ${w.map(esc).join(', ')}</div>`:''}</div>`;
+    app.innerHTML=`<div class="stu">${hd()}<div class="dim">☁️ Wortwolke</div><h2>${esc(s.frage)}</h2><form id="wf" class="sb">${[...Array(mx).keys()].map(i=>`<input class="f" maxlength="30" autocomplete="off" placeholder="Begriff ${i+1}${i?' (freiwillig)':''}" value="${esc(w[i]||'')}">`).join('')}<button class="btn">${w.length?'Ändern':'Abschicken'} ☁️</button></form>${w.length?`<div class="msg">✓ Angekommen: ${w.map(esc).join(', ')}${s.freigabe!==false?'<br><span class="dim">Deine Wörter erscheinen vorne, sobald der Lehrer sie freigibt.</span>':''}</div>`:''}</div>`;
     document.getElementById('wf').addEventListener('submit',e=>{e.preventDefault();const v=[...app.querySelectorAll('input')].map(i=>i.value.replace(/\s+/g,' ').trim()).filter(Boolean);if(!v.length)return;put({w:v});uWolke(s)})}
   function uAbst(s){const a=A();
     app.innerHTML=`<div class="stu">${hd()}<div class="dim">🗳️ Abstimmung</div><h2>${esc(s.frage)}</h2><div class="sb">${(s.optionen||[]).map((o,i)=>{let cl='';if(P.rv&&s.richtig!=null){if(i===s.richtig)cl='ok';else if(a.a===i)cl='bad'}return `<button class="o c-${OPC[i]} ${cl}" data-o="${i}" aria-pressed="${a.a===i}" ${P.open?'':'disabled'}><span class="lt">${LT[i]}</span>${esc(o)}</button>`}).join('')}</div>
