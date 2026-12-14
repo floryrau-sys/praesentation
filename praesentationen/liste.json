@@ -1,14 +1,4 @@
 [
- {
-  "id": "geo10-grossstadt",
-  "titel": "Flüsse-Check + Probleme in Großstädten",
-  "fach": "Geographie · Klasse 10",
-  "datum": "Di 15.12."
- },
- {
-  "id": "geo7-oasen-gefahr",
-  "titel": "Oasen in Gefahr: Versalzung + Oasen früher und heute",
-  "fach": "Geographie · Klasse 7a",
-  "datum": "Di 15.12."
- }
+ {"id":"geo10-grossstadt","titel":"Flüsse-Check + Probleme in Großstädten","fach":"Geographie · Klasse 10","datum":"Di 15.12.","klassen":[10]},
+ {"id":"geo7-oasen-gefahr","titel":"Oasen in Gefahr: Versalzung + Oasen früher und heute","fach":"Geographie · Klasse 7 und 8","datum":"Di 15.12.","klassen":[7,8]}
 ]

@@ -11,7 +11,7 @@ Präsentation wählen, **▶ Präsentation starten** (geht in den Vollbild-Modus
 - **👁 Folien und Notizen:** alle Folien mit Notizen untereinander, zum Durchsehen oder Drucken (`#notizen-<id>`).
 
 ## Neue Präsentation anlegen
-Datei `praesentationen/<id>.json` mit `{"titel","fach","folien":[…]}` und Eintrag in `praesentationen/liste.json`. Jede Folie hat `typ`, optional `kicker` (gelbes Schild oben links), `bild` (Hintergrund), `dim` (Abdunklung 0–1), `heft:true` („Ins Heft!“-Sticker), `nacheinander:true` (Punkte erscheinen per Klick) und `notiz` (Moderationsnotiz).
+Datei `praesentationen/<id>.json` mit `{"titel","fach","folien":[…]}` und Eintrag in `praesentationen/liste.json`. Im Eintrag legt `klassen` (z. B. `[7,8]`) fest, unter welchen Klassen die Präsentation auf der Startseite erscheint (Auswahl Klasse 7 · 8 · 9 · 10, wird im Browser gemerkt; Direktlink `#klasse-7`). Jede Folie hat `typ`, optional `kicker` (gelbes Schild oben links), `bild` (Hintergrund), `dim` (Abdunklung 0–1), `heft:true` („Ins Heft!“-Sticker), `nacheinander:true` (Punkte erscheinen per Klick) und `notiz` (Moderationsnotiz).
 
 | typ | Felder |
 |---|---|

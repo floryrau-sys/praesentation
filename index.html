@@ -201,6 +201,13 @@ body.bm{background:#000;overflow:hidden}
 .sub{font-family:var(--h);font-size:26px;text-transform:uppercase;color:var(--teal);font-weight:800;letter-spacing:.08em}
 .card{background:var(--p1);border:1px solid var(--line);border-radius:20px;padding:20px}
 .pl{display:grid;gap:14px;margin:20px 0}
+.kls{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 6px}
+.kls button{background:var(--p1);border:2px solid var(--line);border-radius:18px;padding:14px 8px;text-align:center;font-family:var(--h);font-weight:800;text-transform:uppercase;font-size:20px;color:var(--dim)}
+.kls button b{display:block;font-size:56px;line-height:1;color:var(--txt)}
+.kls button small{display:block;font-family:Nunito,sans-serif;text-transform:none;font-size:14px;font-weight:700;margin-top:4px}
+.kls button.on{border-color:var(--ora);background:var(--p2);color:var(--ora);box-shadow:0 0 0 3px rgba(255,138,31,.25)}
+.kls button.on b{color:var(--ora)}
+@media(max-width:700px){.kls button b{font-size:40px}}
 .pi{display:grid;grid-template-columns:240px 1fr;gap:18px;align-items:center}
 .pi h3{margin:0 0 4px;font-family:var(--h);font-size:30px;text-transform:uppercase;line-height:1.05}
 .pi .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
@@ -405,14 +412,21 @@ function mkStage(box,th){box.innerHTML='<div class="stage'+(th?' th':'')+'"></di
 function thumb(box,s,st){box.classList.add('fit');box.style.aspectRatio='16/9';box.style.borderRadius='10px';const S=mkStage(box,1);S.set(slideHTML(s,Object.assign({thumb:1},st)),false);return S}
 
 // ================= Auswahl (Startseite) =================
-async function home(){document.body.className='';
+const KL=[7,8,9,10];
+function klOf(p){if(Array.isArray(p.klassen))return p.klassen.map(Number);const m=String(p.fach||'').match(/Klasse\s*(\d+)/);return m?[+m[1]]:[]}
+async function home(kl){document.body.className='';
   let L=[];try{L=await (await fetch('praesentationen/liste.json',{cache:'no-store'})).json()}catch(e){}
+  if(kl==null){try{kl=+localStorage.getItem('pr-klasse')||0}catch(e){kl=0}}
+  if(!KL.includes(kl))kl=0;
+  const P=kl?L.filter(p=>klOf(p).includes(kl)):[];
   app.innerHTML=`<div class="home"><div><h1 class="logo">GO<em>!</em>ETHE<em>!</em></h1><div class="sub">🎞 Präsentation</div></div>
   <p class="dim">Deine Stunde als Präsentation mit eingebauten Mitmach-Folien (Wortwolke, Abstimmung, Zuordnung, Waage). Die Klasse macht am iPad mit.</p>
-  <div class="pl">${L.map(p=>`<div class="card pi"><div class="th" data-th="${esc(p.id)}"></div><div><div class="dim small">${esc(p.fach||'')}${p.datum?' · '+esc(p.datum):''}</div><h3>${esc(p.titel)}</h3><div class="row"><button class="btn" data-go="${esc(p.id)}">▶ Präsentation starten</button><button class="ghost" data-ov="${esc(p.id)}">👁 Folien und Notizen</button></div></div></div>`).join('')||'<p class="dim">Noch keine Präsentationen.</p>'}</div>
+  <div class="kls">${KL.map(k=>{const n=L.filter(p=>klOf(p).includes(k)).length;return `<button data-kl="${k}" class="${k===kl?'on':''}">Klasse<b>${k}</b><small>${n?n+' Präsentation'+(n>1?'en':''):'noch leer'}</small></button>`}).join('')}</div>
+  <div class="pl">${!kl?'<p class="dim">👆 Wähle zuerst deine Klasse.</p>':P.map(p=>`<div class="card pi"><div class="th" data-th="${esc(p.id)}"></div><div><div class="dim small">${esc(p.fach||'')}${p.datum?' · '+esc(p.datum):''}</div><h3>${esc(p.titel)}</h3><div class="row"><button class="btn" data-go="${esc(p.id)}">▶ Präsentation starten</button><button class="ghost" data-ov="${esc(p.id)}">👁 Folien und Notizen</button></div></div></div>`).join('')||'<p class="dim">Für Klasse '+kl+' gibt es noch keine Präsentation.</p>'}</div>
   <div class="help"><div class="card"><h4>⌨️ Am Laptop</h4><p>Weiter: Pfeil rechts, Leertaste, Bild ab oder Klicker. Zurück: Pfeil links. B = schwarzer Bildschirm, F = Vollbild, O = Folienübersicht.</p></div>
   <div class="card"><h4>📱 Handy als Fernbedienung</h4><p>In der Präsentation unten 📱 Handy antippen und den Code mit deinem Handy oder iPad scannen. Dort siehst du Notizen, die nächste Folie und die Knöpfe.</p></div>
   <div class="card"><h4>🖥 Referentenansicht</h4><p>Läuft der Beamer als zweiter Bildschirm, öffnet 🖥 ein zweites Fenster mit Notizen und nächster Folie für deinen Laptop.</p></div></div></div>`;
+  app.querySelectorAll('[data-kl]').forEach(b=>b.addEventListener('click',()=>{const k=+b.dataset.kl;try{localStorage.setItem('pr-klasse',k)}catch(e){}history.replaceState(null,'','#klasse-'+k);home(k)}));
   for(const b of app.querySelectorAll('[data-th]')){loadPres(b.dataset.th).then(D=>{if(D&&D.folien[0])thumb(b,D.folien[0],{step:9})})}
   app.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{try{const f=document.documentElement.requestFullscreen||document.documentElement.webkitRequestFullscreen;if(f){const r=f.call(document.documentElement);if(r&&r.catch)r.catch(()=>{})}}catch(e){}history.replaceState(null,'','#zeige-'+b.dataset.go);beamer(b.dataset.go)}));
   app.querySelectorAll('[data-ov]').forEach(b=>b.addEventListener('click',()=>{location.hash='#notizen-'+b.dataset.ov}));
@@ -655,6 +669,7 @@ function route(){const h=location.hash;let m;
   if(h==='#s'||h==='#pin')return pinForm();
   if((m=h.match(/^#r(\d{6})-(\w+)$/)))return ctrl('rc',m[1],m[2]);
   if(h==='#ref')return ctrl('ref');
+  if((m=h.match(/^#klasse-(\d+)$/)))return home(+m[1]);
   home()}
 route();
 </script></body></html>
