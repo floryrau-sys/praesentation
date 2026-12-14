@@ -199,17 +199,16 @@
    "kicker": "Probleme in Großstädten · Warum?",
    "bild": "img/mumbai.jpg",
    "dim": 0.66,
-   "titel": "Warum gibt es diese Probleme?",
-   "kasten": "Jeden Tag ziehen Tausende Menschen wie Ravi nach Mumbai. Auftrag (zu zweit, 2 Min.): Was brauchen sie alle? Und was passiert, wenn es das nicht für so viele gibt?",
+   "titel": "Stell dir vor: Morgen kommen doppelt so viele Schüler!",
+   "kasten": "Unsere Schule hat über Nacht doppelt so viele Schüler. Gebaut wird nichts. Was passiert?",
    "nacheinander": true,
-   "fuss": "Die Stadt wächst schneller, als Wohnungen, Leitungen, Schulen und Arbeitsplätze entstehen können.",
-   "notiz": "Schüler überlegen zu zweit (2 Min.): Was brauchen die neuen Menschen? Was passiert, wenn es nicht reicht? Dann sammeln, und mit jedem Klick kommt eine Kette Ursache → Folge (passt zum Tafelbild). Zum Schluss der Satz unten: Die Stadt wächst schneller, als sie bauen kann. Das ist die Ursache aller Probleme.",
+   "fuss": "So geht es Mumbai jeden Tag: Die Stadt wächst schneller, als sie bauen kann.",
+   "notiz": "Ganz einfacher Einstieg über die eigene Schule: Frage vorlesen, Schüler antworten frei (da kommen sie drauf: zu voll, Toiletten, Lehrer, Bus). Dann klicken: Jede Zeile zeigt das Schul-Beispiel und daneben, was in der Stadt passiert. Zum Schluss der Satz unten: Die Stadt wächst schneller, als sie bauen kann. Das ist die Ursache für alle Probleme aus dem Tafelbild.",
    "punkte": [
-    "Zu wenig Wohnungen → Hütten werden gebaut → Slums",
-    "Zu wenig Arbeit → nur Tagesjobs → Armut",
-    "Zu wenig Leitungen → kein sauberes Wasser, keine Toiletten → Krankheiten",
-    "Zu wenig Schulen und Ärzte → Kinder lernen nichts, Kranke bleiben krank",
-    "Zu wenig Busse und Bahnen → alle auf der Straße → Stau und Smog"
+    "Schule: Klassenräume zu voll  →  Stadt: zu wenig Wohnungen → Slums",
+    "Schule: Schlange vor der Toilette  →  Stadt: zu wenig Toiletten und Wasser → Krankheiten",
+    "Schule: zu wenig Lehrer  →  Stadt: zu wenig Ärzte und Schulen",
+    "Schule: Gedränge im Bus  →  Stadt: Stau und Smog"
    ]
   },
   {
