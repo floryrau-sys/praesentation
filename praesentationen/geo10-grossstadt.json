@@ -241,8 +241,11 @@
      "teal"
     ]
    ],
-   "kasten": "Slum = Armenviertel in einer Großstadt mit einfachen Hütten, oft ohne Wasser, Strom und Toiletten.",
-   "notiz": "Vergleich mit Schleiz, damit die Schüler die Enge begreifen. Dharavi in Mumbai ist einer der größten Slums Asiens. Zahlen gerundet: Dharavi ca. 2,1 km², Schätzungen 600.000 bis 1 Million Einwohner. Schleiz ca. 80 km², rund 8.500 Einwohner. Die Slum-Definition kommt ins Heft. Wichtig: Slumbewohner sind nicht faul, viele arbeiten in Werkstätten (Recycling, Töpferei, Nähereien).",
+   "kasten": [
+    "Slum = Armenviertel mit einfachen Hütten, oft ohne Wasser, Strom und Toiletten. → Grund: Armut",
+    "Ghetto = Viertel, in dem eine Gruppe (z. B. wegen Herkunft) abgetrennt lebt. → Grund: Ausgrenzung"
+   ],
+   "notiz": "Vergleich mit Schleiz, damit die Schüler die Enge begreifen. Dharavi in Mumbai ist einer der größten Slums Asiens. Zahlen gerundet: Dharavi ca. 2,1 km², Schätzungen 600.000 bis 1 Million Einwohner. Schleiz ca. 80 km², rund 8.500 Einwohner. Die Slum-Definition kommt ins Heft. Wichtig: Slumbewohner sind nicht faul, viele arbeiten in Werkstätten (Recycling, Töpferei, Nähereien). Unterschied Slum/Ghetto: Beim Slum geht es um Armut und schlechte Wohnverhältnisse, beim Ghetto um Ausgrenzung einer Gruppe (Herkunft, Religion, Hautfarbe; historisch z. B. jüdische Ghettos). Ein Ghetto kann arm sein, muss aber nicht. Beide Sätze ins Heft.",
    "unter": "Schleiz ist 40-mal so groß wie Dharavi. Aber in Dharavi wohnen über 100-mal so viele Menschen.",
    "heft": true
   },
