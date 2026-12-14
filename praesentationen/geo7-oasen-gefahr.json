@@ -56,33 +56,13 @@
    "notiz": "Jeder schickt bis zu 2 kurze Vermutungen (Wörter oder ganz kurze Sätze, max. 30 Zeichen). Die Wörter erscheinen erst, wenn du sie am Handy freigibst. Nichts bewerten, nur sammeln: „Am Ende der Stunde schauen wir, wer recht hatte.“ Typische Ideen: verdunsten, Salz im Wasser, Brunnen, Sonne. Klick = Eingabe beenden."
   },
   {
-   "typ": "vergleich",
-   "kicker": "Oasen in Gefahr · Unser Versuch",
-   "bild": "img/o7_wueste.jpg",
-   "dim": 0.72,
-   "titel": "Was ist übrig geblieben?",
-   "unter": "Zwei Untertassen, je ein Teelöffel Wasser, ab auf die Heizung.",
-   "spalten": [
-    [
-     "A: Leitungswasser",
-     [
-      "fast nichts zu sehen",
-      "die Untertasse ist sauber"
-     ],
-     "teal"
-    ],
-    [
-     "B: Salzwasser",
-     [
-      "weißer Rand",
-      "das Salz bleibt liegen"
-     ],
-     "pink"
-    ]
-   ],
-   "kasten": "Das Wasser verdunstet. Das Salz bleibt zurück.",
+   "typ": "versuch",
+   "kicker": "Oasen in Gefahr · Der Untertassen-Versuch",
+   "titel": "Was bleibt übrig, wenn das Wasser weg ist?",
    "heft": true,
-   "notiz": "Den Salzversuch auswerten (falls ihr ihn in der 7a nicht angesetzt habt: jetzt zu Beginn der Stunde zwei Untertassen ansetzen und am Ende mit dem Föhn trocknen, oder kurz beschreiben). Ganz wichtig für den Transfer: Auch Brunnen- und Quellwasser enthält ein kleines bisschen Salz, man schmeckt es nur nicht. Der Satz unten kommt ins Heft. Frage an die Klasse: „Was passiert also auf Issas Feld?“"
+   "frage": "Zwei Untertassen auf der Heizung. Eure Vermutung: Was bleibt übrig?",
+   "fuss": "Das Wasser verdunstet. Das Salz bleibt zurück.",
+   "notiz": "Der Versuch als Animation (du brauchst keinen echten Versuch). Zuerst erklären: Untertasse A bekommt einen Teelöffel Leitungswasser, Untertasse B einen Teelöffel Salzwasser (Salz in Wasser aufgelöst, man sieht es nicht mehr). Beide stehen auf der Heizung. Vermutungen sammeln (Zuruf). Klick 1: Zwei Tage laufen im Zeitraffer ab, das Wasser verdunstet. Klick 2: Ergebnis: A ist fast sauber, B hat einen weißen Salzrand. Satz unten ins Heft. Ganz wichtig für den Transfer: Auch Brunnen- und Quellwasser enthält ein kleines bisschen Salz, man schmeckt es nur nicht. Wenn du magst, kannst du den echten Versuch zusätzlich am Stundenanfang ansetzen (zwei dunkle Untertassen, je ein Teelöffel, auf die Heizung) und am Ende zeigen."
   },
   {
    "typ": "abst",

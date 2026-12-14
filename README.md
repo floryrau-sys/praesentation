@@ -24,6 +24,7 @@ Datei `praesentationen/<id>.json` mit `{"titel","fach","folien":[…]}` und Eint
 | `vergleich` | `titel`, `spalten` [["Dharavi",["…"],"pink"], …], `kasten` |
 | `merke` | `punkte` [..], `farbe` |
 | `bild` | `bild`, `fit` cover/contain, `titel` |
+| `versuch` | Untertassen-Versuch als Animation (Leitungswasser/Salzwasser auf der Heizung): `titel`, `frage` (Vermutung vor dem Start), `fuss` (Ergebnis). Klick 1 = Zeitraffer, Wasser verdunstet; Klick 2 = Ergebnis mit Salzrand. |
 | `kreislauf` | `mitte` (gelber Kasten in der Mitte), `schritte` [["Text","teal"], …] im Uhrzeigersinn, optional `fuss`. Mit `nacheinander:true` kommt pro Klick ein Kasten; der rosa Pfeil zurück zu 1 schließt den Kreis. |
 | `wolke` | 📲 `frage`, `max` (Begriffe je Schüler), `freigabe` (Standard an: Wörter erscheinen erst nach ✓ am Handy, mit Namen). Weiter-Klick beendet die Eingabe. |
 | `abst` | 📲 `frage`, `optionen` (bis 6), `richtig` (ab 0, optional), `bild`. Weiter-Klick löst auf. |
