@@ -32,7 +32,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* Titel */
 .tband{position:absolute;left:0;right:0;top:290px;background:rgba(18,14,31,.82);padding:34px 80px 40px;text-align:center}
 .tband .k{font-family:var(--b);font-weight:800;font-size:34px;color:var(--teal);letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
-.tband .tt{font-size:112px}
+.tband .tt{font-size:112px;line-height:1.14}
+.tband .ob{font-family:var(--b);font-weight:800;font-size:30px;color:#fff;opacity:.8;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
 .tband .u{font-size:40px;margin-top:16px;color:#fff}
 .nextm{position:absolute;left:50%;top:640px;transform:translateX(-50%);background:var(--pink);border:6px solid var(--ink);padding:14px 60px;text-align:center;box-shadow:10px 10px 0 rgba(0,0,0,.5)}
 .nextm small{display:block;font-family:var(--t);font-size:28px;color:var(--ink);letter-spacing:.06em}
@@ -49,7 +50,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .join svg{width:196px;height:196px;display:block;margin:0 auto}
 .join b{display:block;font-family:var(--t);font-size:40px;letter-spacing:.06em;line-height:1.1;margin-top:4px}
 .join small{font-size:18px;font-weight:700}
-.join.top{top:24px;bottom:auto}
+.join.top{top:20px;bottom:auto;width:190px;padding:8px}.join.top svg{width:160px;height:160px}.join.top b{font-size:32px}
 .stage.th *{transition:none!important;animation:none!important}
 /* Karte */
 .kbox{position:absolute;left:60px;top:110px;bottom:46px;width:880px;background:#dfeaf5;border:8px solid var(--ink);box-shadow:12px 12px 0 var(--c);display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -99,7 +100,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* Mindmap */
 .mm{position:absolute;inset:0}
 .mm svg{position:absolute;inset:0}
-.mmc{position:absolute;left:500px;top:170px;width:600px;height:150px;background:var(--yel);color:var(--ink);border:7px solid var(--ink);display:grid;place-items:center;text-align:center;font-family:var(--t);font-size:52px;text-transform:uppercase;box-shadow:10px 10px 0 rgba(0,0,0,.45);line-height:1.05}
+.mmc{position:absolute;left:470px;top:170px;width:660px;height:150px;padding:0 20px;background:var(--yel);color:var(--ink);border:7px solid var(--ink);display:grid;place-items:center;text-align:center;font-family:var(--t);font-size:48px;text-transform:uppercase;box-shadow:10px 10px 0 rgba(0,0,0,.45);line-height:1.05}
 .mmb{position:absolute;top:430px;width:470px;height:410px;background:var(--cream);color:var(--ink);border:6px solid var(--c);box-shadow:9px 9px 0 rgba(0,0,0,.45)}
 .mmb h3{margin:0;background:var(--c);color:var(--ink);font-family:var(--t);font-weight:400;font-size:46px;text-transform:uppercase;padding:8px 20px}
 .mmb ul{margin:0;padding:18px 26px 0 52px;font-size:38px;font-weight:700;line-height:1.2}
@@ -312,11 +313,11 @@ function agg(s,ans,own,ok){ans=ans||{};const A=Object.values(ans);
 
 // ================= Folien zeichnen =================
 function bgHTML(s,def){const d=s.dim!=null?s.dim:def;return (s.bild&&!['karte','abst'].includes(s.typ)?`<div class="bg" style="background-image:url('${esc(s.bild)}')"></div><div class="shade" style="opacity:${d}"></div>`:'<div class="grain"></div>')}
-function hud(s,st){return (s.kicker?`<div class="hud"><span class="tag">${esc(s.kicker)}</span></div>`:'')+(s.heft?'<div class="heft">Ins Heft!</div>':'')}
+function hud(s,st){return (s.kicker?`<div class="hud"><span class="tag">${esc(s.kicker)}</span></div>`:'')+(s.heft?`<div class="heft">${esc(s.heft===true?'Ins Heft!':s.heft)}</div>`:'')}
 function joinBox(st,top){if(!st.pin)return st.thumb?'':'<div class="join"><b style="font-size:26px">Offline</b><small>Keine Verbindung zum Server</small></div>';return `<div class="join${top?' top':''}"><div>${st.thumb?'<div style="width:196px;height:196px;background:#ddd;margin:0 auto"></div>':qrSvg(st.url)}</div><b>${st.pin}</b><small>${st.on||0} dabei</small></div>`}
 function shown(st,k){return st.step>=k?'rv':'rv hid'}
 const R={
- titel(s,st){return `${bgHTML(s,.45)}${hud(s,st)}<div class="tband"><div class="k">${esc(s.kicker||'')}</div><h1 class="tt y">${esc(s.titel)}</h1>${s.unter?`<div class="u">${esc(s.unter)}</div>`:''}</div>`},
+ titel(s,st){return `${bgHTML(s,.45)}${hud({heft:s.heft},st)}<div class="tband">${s.ober?`<div class="ob">${esc(s.ober)}</div>`:''}<div class="k">${esc(s.kicker||'')}</div><h1 class="tt y">${esc(s.titel)}</h1>${s.unter?`<div class="u">${esc(s.unter)}</div>`:''}</div>`},
  ende(s,st){return `${bgHTML(s,.4)}<div class="tband" style="top:220px"><h1 class="tt y" style="font-size:130px">${esc(s.titel)}</h1>${s.unter?`<div class="u" style="color:var(--teal);font-weight:800">${esc(s.unter)}</div>`:''}</div>${s.naechste?`<div class="nextm"><small>NÄCHSTE MISSION</small><b>${esc(s.naechste)}</b></div>`:''}`},
  beitritt(s,st){return `${bgHTML(s,.7)}${hud(s,st)}<div class="jl"><h1 class="tt y">${esc(s.titel||'Alle rein!')}</h1><p>${esc(s.unter||'')}</p><div class="cnt">👥 ${st.on||0} dabei</div></div>
    <div class="joinbig">${st.pin?`<div class="qr">${st.thumb?'<div style="width:440px;height:440px;background:#ddd;margin:0 auto"></div>':qrSvg(st.url)}</div><div class="pin">${st.pin}</div><div class="pl">QR-Code mit dem iPad scannen</div>`:'<div class="pin" style="font-size:50px">Offline</div><div class="pl">Keine Verbindung zum Server. Ist das Internet da?</div>'}</div>`},

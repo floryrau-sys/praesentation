@@ -6,14 +6,14 @@
    "typ": "titel",
    "bild": "img/fluesse.jpg",
    "dim": 0.35,
-   "kicker": "Mission heute",
-   "titel": "Zwei Level",
-   "unter": "Level 1: Flüsse ergänzen · Level 2: Probleme in Großstädten",
+   "kicker": "Heute",
+   "titel": "Zwei Themen",
+   "unter": "Topografie: Flüsse ergänzen · Probleme in Großstädten",
    "notiz": "Heute zwei Teile: Zuerst zeige ich die Flüsse von Afrika, Asien und Nordamerika, ihr ergänzt sie auf eurem Arbeitsblatt (Rückseite, Welt). Dann neues Thema: Probleme in Großstädten."
   },
   {
    "typ": "karte",
-   "kicker": "Level 1 · Flüsse ergänzen",
+   "kicker": "Topografie · Flüsse",
    "titel": "Afrika",
    "bild": "img/k_afrika.jpg",
    "farbe": "ora",
@@ -28,7 +28,7 @@
   },
   {
    "typ": "karte",
-   "kicker": "Level 1 · Flüsse ergänzen",
+   "kicker": "Topografie · Flüsse",
    "titel": "Asien",
    "bild": "img/k_asien.jpg",
    "farbe": "pink",
@@ -53,7 +53,7 @@
   },
   {
    "typ": "karte",
-   "kicker": "Level 1 · Flüsse ergänzen",
+   "kicker": "Topografie · Flüsse",
    "titel": "Nordamerika",
    "bild": "img/k_nordamerika.jpg",
    "farbe": "teal",
@@ -70,23 +70,25 @@
    "typ": "titel",
    "bild": "img/slum.jpg",
    "dim": 0.45,
-   "kicker": "Level 1 geschafft",
-   "titel": "Level 2: Probleme in Großstädten",
-   "unter": "Ravi ist in Mumbai angekommen. Und jetzt?",
-   "notiz": "Brücke zur letzten Stunde: Ravi (18) ist wegen der Push- und Pull-Faktoren aus seinem Dorf nach Mumbai gezogen. Merksatz 4: Viele Pull-Faktoren sind nur Hoffnungen."
+   "kicker": "Neue Überschrift",
+   "titel": "Probleme in Großstädten",
+   "unter": "Wenn eine Stadt schneller wächst, als sie bauen kann",
+   "notiz": "Neue Überschrift in den Hefter: „Probleme in Großstädten“. Brücke zur letzten Stunde: Ravi (18) ist wegen der Push- und Pull-Faktoren aus seinem Dorf nach Mumbai gezogen. Merksatz 4: Viele Pull-Faktoren sind nur Hoffnungen.",
+   "ober": "Thema: Verstädterung",
+   "heft": "Überschrift ins Heft!"
   },
   {
    "typ": "beitritt",
    "bild": "img/mumbai.jpg",
    "dim": 0.78,
-   "kicker": "Level 2",
+   "kicker": "Probleme in Großstädten",
    "titel": "iPads raus!",
    "unter": "QR-Code scannen und deinen Vornamen eingeben. Gleich kommt die Wortwolke.",
    "notiz": "Alle scannen den QR-Code und geben ihren Vornamen ein (nur du siehst die Namen, am Handy). Auf der Folie steht, wie viele drin sind."
   },
   {
    "typ": "wolke",
-   "kicker": "Einstieg",
+   "kicker": "Probleme in Großstädten · Einstieg",
    "bild": "img/mumbai.jpg",
    "frage": "Ravi lebt jetzt in Mumbai. Was macht ihm dort das Leben schwer?",
    "max": 3,
@@ -95,7 +97,7 @@
   },
   {
    "typ": "text",
-   "kicker": "Level 2 · Großstädte",
+   "kicker": "Probleme in Großstädten",
    "bild": "img/mumbai.jpg",
    "dim": 0.66,
    "titel": "Jeden Tag kommen neue Menschen",
@@ -116,7 +118,7 @@
   },
   {
    "typ": "zuord",
-   "kicker": "Arbeitsphase",
+   "kicker": "Probleme in Großstädten · Arbeitsphase",
    "frage": "Ordne die Probleme in Mumbai den drei Bereichen zu!",
    "kategorien": [
     [
@@ -189,7 +191,7 @@
   },
   {
    "typ": "mindmap",
-   "kicker": "Tafelbild",
+   "kicker": "Probleme in Großstädten · Tafelbild",
    "heft": true,
    "titel": "Probleme in Großstädten",
    "mitte": "Probleme in Großstädten",
@@ -215,7 +217,7 @@
   },
   {
    "typ": "vergleich",
-   "kicker": "Beispiel Mumbai",
+   "kicker": "Probleme in Großstädten · Beispiel Mumbai",
    "bild": "img/slum.jpg",
    "dim": 0.62,
    "titel": "Dharavi: ein Slum in Mumbai",
@@ -244,7 +246,7 @@
   },
   {
    "typ": "waage",
-   "kicker": "Wenn noch Zeit ist",
+   "kicker": "Probleme in Großstädten · Wenn noch Zeit ist",
    "bild": "img/dorf.jpg",
    "dim": 0.8,
    "frage": "Lohnt sich der Umzug nach Mumbai für Ravi?",
@@ -273,7 +275,7 @@
   },
   {
    "typ": "merke",
-   "kicker": "Level 2 · Großstädte",
+   "kicker": "Probleme in Großstädten",
    "bild": "img/mumbai.jpg",
    "heft": true,
    "farbe": "pink",
