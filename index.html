@@ -304,6 +304,33 @@ body.bm{background:#000;overflow:hidden}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
 .seg button{border:2px solid var(--line);border-radius:10px;background:var(--p2);padding:10px;font-weight:800}
 .seg button[aria-pressed=true]{background:var(--c);color:var(--ink)}
+/* Räume (Think-Pair-Share) */
+.rtl{position:absolute;left:90px;right:300px;top:250px;display:grid;gap:16px;align-content:start}
+.rtl i{display:grid;place-items:center;aspect-ratio:1;border-radius:22px;background:rgba(255,255,255,.06);border:4px solid var(--line);font-style:normal;font-size:46px;transition:background .4s,border-color .4s,transform .4s}
+.rtl i.on{background:linear-gradient(160deg,#3aa8ff,var(--teal));border-color:#fff;transform:scale(1.04);box-shadow:0 0 26px rgba(25,211,197,.55)}
+.rtl.n0{left:200px;right:410px}
+.rmg{position:absolute;left:60px;right:60px;top:250px;bottom:120px;display:grid;gap:26px}
+.rmc{position:relative;background:rgba(18,14,31,.9);border:5px solid var(--line);border-radius:26px;padding:22px 28px;display:flex;flex-direction:column;overflow:hidden}
+.rmc.dn{border-color:var(--teal);box-shadow:0 0 28px rgba(25,211,197,.35)}
+.rmc .rn{font-family:var(--t);font-size:38px;letter-spacing:.08em;color:var(--dim)}
+.rmc .pp{display:flex;align-items:center;gap:18px;font-size:40px;font-weight:800;margin-top:6px}
+.rmc .pp span{font-size:70px;line-height:1}
+.rmc .am{position:absolute;right:22px;top:20px;display:flex;gap:9px;background:#05070f;border-radius:30px;padding:9px 14px;flex-wrap:wrap;max-width:60%}
+.rmc .am b{width:26px;height:26px;border-radius:50%;background:#6b1424;display:block}
+.rmc .am b.g{background:var(--ok);box-shadow:0 0 12px var(--ok)}
+.rmc .st{margin-top:auto;font-size:30px;font-weight:800;color:var(--yel)}
+.rmc ol{margin:10px 0 0;padding-left:40px;font-size:34px;line-height:1.2;font-weight:700}
+.rmc ol li{margin:6px 0}
+.rmc .no{font-size:30px;color:var(--dim);margin-top:12px}
+.rph{position:absolute;left:60px;top:200px;display:flex;gap:14px;z-index:4}
+.rph span{font-family:var(--t);font-size:26px;letter-spacing:.06em;padding:4px 18px;background:rgba(255,255,255,.08);color:var(--dim);transform:skew(-8deg)}
+.rph span.on{background:var(--teal);color:var(--ink)}
+.rml{display:grid;gap:8px;margin:10px 0}
+.rml div{background:var(--p1);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.rml b{color:var(--teal)}
+.rdots{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:6px 0 12px}
+.rdots span{display:inline-flex;align-items:center;gap:5px;background:var(--p1);border:1px solid var(--line);border-radius:20px;padding:4px 10px;font-weight:700;font-size:16px}
+.rdots i{width:12px;height:12px;border-radius:50%;background:#a3243a;display:block}.rdots i.g{background:var(--ok)}
 </style></head><body><div id="app"></div>
 <script src="lib/mqtt.min.js"></script><script src="lib/qrcode.js"></script>
 <script>
@@ -324,7 +351,7 @@ const send=(c,t,m)=>c&&c.connected&&c.publish(t,JSON.stringify(m),{qos:0});
 function connect(i){const b=BROKERS[i];const [url,o]=Array.isArray(b)?b:[b,{}];
   return mqtt.connect(url,Object.assign({clientId:'np'+rid(),clean:true,connectTimeout:6000,reconnectPeriod:2000,keepalive:30},o))}
 const PAGE=location.href.split('#')[0];
-const INTER=['wolke','abst','zuord','waage','tipp','exit'];
+const INTER=['wolke','abst','zuord','waage','tipp','exit','raeume'];
 const isInt=s=>!!s&&INTER.includes(s.typ);
 const LT=['A','B','C','D','E','F'];
 const OPC=['pink','teal','ora','yel','pink','teal'];
@@ -335,6 +362,7 @@ const norm=w=>String(w).toLowerCase().replace(/[^a-zäöüß0-9 -]/g,'').replace
 
 // Wie viele Klicks hat eine Folie?
 function groups(s){
+  if(s.typ==='raeume')return 3;
   if(isInt(s))return 2;
   if(s.typ==='karte')return s.liste&&s.liste.length&&!s.zeigen?2:1;
   if(!s.nacheinander)return 1;
@@ -361,6 +389,7 @@ function agg(s,ans,own,ok){ans=ans||{};const A=Object.values(ans);
   if(s.typ==='tipp'){const Z=s.ziel||[50,50],R=s.radius||6,q=s.ratio||1.6;let near=0;const P=[];
     for(const a of A){if(!Array.isArray(a.p))continue;const [x,y]=a.p;P.push([x,y]);if(Math.hypot(x-Z[0],(y-Z[1])/q)<=R)near++}
     return{n:P.length,p:P.slice(0,80),near}}
+  if(s.typ==='raeume'){let n=0;for(const a of A)if(a.x&&a.x.length)n++;return{n,tiles:[],rooms:[],all:[]}}
   if(s.typ==='exit'){const c=[0,0,0],t=[];for(const [id,a] of Object.entries(ans)){if(a.c>=0&&a.c<3)c[a.c]++;if(a.x)t.push([id,a.x,a.c])}return{n:A.length,c,t}}
   return{n:A.length}}
 
@@ -427,6 +456,17 @@ const R={
    return `${bgHTML(s,.75)}${hud(s,st)}<div class="wq"><h1 class="tt">${esc(s.frage||'Wie gut hast du es verstanden?')}</h1></div>
    <div class="exb">${L.map((l,i)=>{const p=Math.round((r.c[i]||0)/tot*100);return `<div><div class="bar"><div style="background:${l[1]};height:${rv?p:0}%"></div></div><b>${rv?p+' %':'?'}</b><span>${l[2]} ${l[0]}</span></div>`}).join('')}</div>
    <div class="foot">${rv?`✋ ${r.n} Antworten · eure Sätze sieht nur der Lehrer`:`✋ ${r.n} von ${st.on||0} haben abgegeben`}</div>${rv?'':joinBox(st)}`},
+ raeume(s,st){const r=st.res||{n:0,tiles:[],rooms:[]},ph=Math.min(2,st.step|0),PH=['1 · Allein','2 · Gruppenräume','3 · Alle zusammen'];
+   const head=`${bgHTML(s,.82)}${hud(s,st)}<div class="wq" style="top:100px"><h1 class="tt" style="font-size:54px">${esc(s.frage)}</h1></div><div class="rph" style="top:180px">${PH.map((t,i)=>`<span class="${i===ph?'on':''}">${t}</span>`).join('')}</div>`;
+   if(ph===0){const T=r.tiles&&r.tiles.length?r.tiles:Array.from({length:Math.max(st.on||0,st.thumb?24:0)},()=>0);const n=T.length,cols=n>40?12:n>32?10:8;
+     return head+`<div class="rtl${n?'':' n0'}" style="grid-template-columns:repeat(${cols},1fr)${n>24?';gap:12px':''}">${T.map(t=>`<i class="${t?'on':''}">${t?'✋':'⏳'}</i>`).join('')||'<div style="font-size:40px;font-weight:800;color:var(--dim)">Gleich geht es los … alle scannen den QR-Code.</div>'}</div>
+     <div class="foot">✋ ${r.n} von ${Math.max(n,st.on||0)} haben geantwortet</div>${joinBox(st)}`}
+   const R0=r.rooms&&r.rooms.length?r.rooms:Array.from({length:s.raeume||4},()=>({m:[],p:[]}));const k=R0.length,cols=k<=4?2:3;
+   const card=(o,i)=>{const done=o.p&&o.p.some(Boolean),okn=(o.m||[]).filter(m=>m[2]).length;
+     if(ph===1)return `<div class="rmc${done?' dn':''}"><div class="am">${(o.m||[]).map(m=>`<b class="${m[2]?'g':''}"></b>`).join('')||'<b></b>'}</div><div class="rn">RAUM ${i+1}</div><div class="pp"><span>👥</span>${(o.m||[]).length} drin</div><div class="st">${done?'📝 Ergebnis ist da':'✍️ arbeitet …'}${okn?` · ${okn} fertig`:''}</div></div>`;
+     return `<div class="rmc${done?' dn':''}"><div class="rn">RAUM ${i+1}</div>${done?`<ol>${o.p.filter(Boolean).map(t=>`<li>${esc(t)}</li>`).join('')}</ol>`:`<div class="no">Kein Ergebnis abgeschickt.</div>`}</div>`};
+   return head+`<div class="rmg" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${Math.ceil(k/cols)},1fr)">${R0.map(card).join('')}</div>
+   <div class="foot" style="bottom:36px">${ph===1?(s.auftrag?esc(s.auftrag):'🚪 Einigt euch im Raum auf die 3 wichtigsten Punkte.'):'🗣 Die Räume stellen vor.'}</div>`},
  waage(s,st){const r=st.res||{n:0,a:[],own:[]},rv=st.step>=1,G=s.args||[],R0=r.a||[];
    const own=(r.own||[]);let sl=0,sr=0;G.forEach((g,i)=>{const x=R0[i];if(x&&x[0]===0)sl+=x[1];if(x&&x[0]===1)sr+=x[1]});own.forEach(o=>{if(o[1])sr+=o[2];else sl+=o[2]});
    const ang=rv?Math.max(-16,Math.min(16,(sr-sl)/Math.max(sl+sr,1)*45)):0;
@@ -478,7 +518,7 @@ function demoRes(s){return null}
 async function beamer(id){document.body.className='bm';
   const D=await loadPres(id);if(!D){app.innerHTML='<div class="home">Präsentation nicht gefunden.</div>';return}
   const F=D.folien,N=F.length;
-  const B={i:Math.min(N-1,+ss.get('pr-i-'+id)||0),st:{},ans:{},own:{},wk:{},names:{},ok:0,black:false,c:null,pin:'',rk:rid().slice(0,6),rid:null,seen:{},sid:rid(),t0:+ss.get('pr-t0-'+id)||Date.now()};
+  const B={i:Math.min(N-1,+ss.get('pr-i-'+id)||0),st:{},ans:{},own:{},wk:{},rm:{},names:{},ok:0,black:false,c:null,pin:'',rk:rid().slice(0,6),rid:null,seen:{},sid:rid(),t0:+ss.get('pr-t0-'+id)||Date.now()};
   ss.set('pr-t0-'+id,B.t0);
   app.innerHTML='<div id="bm"></div><div id="blk"></div><div class="tb" id="tb"></div>';
   const bm=document.getElementById('bm'),blk=document.getElementById('blk'),tb=document.getElementById('tb');
@@ -486,23 +526,33 @@ async function beamer(id){document.body.className='bm';
   const step=i=>B.st[i]!=null?B.st[i]:0;
   const on=()=>{const t=Date.now()-60000;return Object.values(B.seen).filter(x=>x>t).length};
   const wk=i=>B.wk[i]||(B.wk[i]={yes:new Set(),no:new Set()});
-  const res=i=>{if(!isInt(F[i]))return null;const r=agg(F[i],B.ans[i],B.own[i],wk(i));if(r.t)r.t=r.t.map(([id,x,c])=>[B.names[id]||'?',x,c]);return r};
+  const rmOf=i=>B.rm[i]||(B.rm[i]={r:{},res:{}});
+  const live=()=>{const t=Date.now()-60000;return Object.keys(B.seen).filter(k=>B.seen[k]>t)};
+  function rmAdd(i,pid){const s=F[i],R=rmOf(i),k=s.raeume||4;if(R.r[pid]!=null)return;const c=Array(k).fill(0);Object.values(R.r).forEach(x=>c[x]++);let b=0;for(let j=1;j<k;j++)if(c[j]<c[b])b=j;R.r[pid]=b}
+  function rmAssign(i){const A0=B.ans[i]||{};const ids=shuffle([...new Set(live().concat(Object.keys(A0)))]);ids.forEach(pid=>rmAdd(i,pid))}
+  function resR(i){const s=F[i],A0=B.ans[i]||{},R=rmOf(i),k=s.raeume||4,t=Date.now()-60000;
+    const ids=Object.keys(B.seen).filter(pid=>B.seen[pid]>t||A0[pid]);const has=pid=>!!(A0[pid]&&A0[pid].x&&A0[pid].x.length);
+    const rooms=Array.from({length:k},(_,j)=>({m:[],p:(R.res[j]&&R.res[j].p)||[],by:R.res[j]?B.names[R.res[j].by]||'?':''}));
+    for(const [pid,j] of Object.entries(R.r))if(rooms[j])rooms[j].m.push([B.names[pid]||'?',(A0[pid]&&A0[pid].x)||[],A0[pid]&&A0[pid].ok?1:0]);
+    return{n:ids.filter(has).length,tiles:ids.map(pid=>has(pid)?1:0),rooms,all:ids.filter(has).map(pid=>[B.names[pid]||'?',A0[pid].x])}}
+  const res=i=>{if(F[i].typ==='raeume')return resR(i);if(!isInt(F[i]))return null;const r=agg(F[i],B.ans[i],B.own[i],wk(i));if(r.t)r.t=r.t.map(([id,x,c])=>[B.names[id]||'?',x,c]);return r};
   function pend(i){const s=F[i],out=[];if(s.typ==='wolke'&&s.freigabe!==false){const W=wk(i),seen=new Set();for(const [pid,a] of Object.entries(B.ans[i]||{}))for(const w of (a.w||[])){const k=pid+'|'+norm(w);if(!norm(w)||seen.has(k)||W.yes.has(k)||W.no.has(k))continue;seen.add(k);out.push({k,x:w,n:B.names[pid]||'?'})}}
     if(s.typ==='waage'&&B.own[i])for(const p of B.own[i].pend)out.push({k:p.k,x:(p.s?'👎 ':'👍 ')+p.x+' ('+p.w+')',n:B.names[p.id]||'?'});return out.slice(0,40)}
-  const openNow=()=>isInt(F[B.i])&&step(B.i)<1;
+  const openNow=()=>isInt(F[B.i])&&step(B.i)<(F[B.i].typ==='raeume'?2:1);
   let bc=null;try{bc=new BroadcastChannel('goethe-praes')}catch(e){}
   function draw(){const s=F[B.i];S.set(slideHTML(s,{step:step(B.i),res:res(B.i),on:on(),pin:B.pin,url:PAGE+'#s'+B.pin}));blk.style.display=B.black?'block':'none';ss.set('pr-i-'+id,B.i);tbar();bcast()}
   let dT=0;const drawSoon=()=>{if(dT)return;dT=setTimeout(()=>{dT=0;draw()},150)};
   function go(i,st){if(i<0||i>=N)return;B.i=i;if(st!=null)B.st[i]=st;B.black=false;draw()}
-  function next(){if(B.black){B.black=false;return draw()}const g=groups(F[B.i]);if(step(B.i)<g-1){B.st[B.i]=step(B.i)+1;return draw()}if(B.i<N-1)go(B.i+1,B.st[B.i+1]!=null&&!isInt(F[B.i+1])?0:B.st[B.i+1]);}
+  function next(){if(B.black){B.black=false;return draw()}const g=groups(F[B.i]);if(step(B.i)<g-1){B.st[B.i]=step(B.i)+1;if(F[B.i].typ==='raeume'&&B.st[B.i]===1)rmAssign(B.i);return draw()}if(B.i<N-1)go(B.i+1,B.st[B.i+1]!=null&&!isInt(F[B.i+1])?0:B.st[B.i+1]);}
   function prev(){if(B.black){B.black=false;return draw()}if(step(B.i)>0){B.st[B.i]=step(B.i)-1;return draw()}if(B.i>0){const j=B.i-1;go(j,B.st[j]!=null?B.st[j]:groups(F[j])-1)}}
   // ----- Netz -----
-  function stuState(){const s=F[B.i],o={ph:'praes',go:1,sid:B.sid,k:String(B.i),open:openNow(),rv:isInt(s)&&step(B.i)>=1};
+  function stuState(){const s=F[B.i],o={ph:'praes',go:1,sid:B.sid,k:String(B.i),open:openNow(),rv:isInt(s)&&step(B.i)>=groups(s)-1};
+    if(s.typ==='raeume'){o.st=step(B.i);if(o.st>=1){const R=rmOf(B.i),A0=B.ans[B.i]||{};o.rm={r:R.r,g:resR(B.i).rooms}}}
     if(isInt(s)){const c=Object.assign({},s);delete c.notiz;o.s=c}else o.s={typ:s.typ,t:s.titel||s.frage||s.kicker||''};return o}
   function rState(){const s=F[B.i],O=B.own[B.i];return{t:'rs',id,i:B.i,step:step(B.i),on:on(),res:res(B.i),black:B.black,t0:B.t0,rid:B.rid,pin:B.pin,pend:pend(B.i)}}
   function bcast(){if(B.c){send(B.c,topic(B.pin)+'/h',stuState());send(B.c,topic(B.pin)+'/r/'+B.rk,rState())}if(bc)bc.postMessage(rState())}
   function rc(m){const c=m.c;if(c==='next')next();else if(c==='prev')prev();else if(c==='go'&&m.i>=0&&m.i<N)go(m.i,0);else if(c==='black'){B.black=!B.black;draw()}
-    else if(c==='reset'){B.ans[B.i]={};B.own[B.i]={pend:[],ok:[]};B.wk[B.i]=null;B.st[B.i]=0;draw()}
+    else if(c==='reset'){B.ans[B.i]={};B.rm[B.i]=null;B.own[B.i]={pend:[],ok:[]};B.wk[B.i]=null;B.st[B.i]=0;draw()}
     else if((c==='ok'||c==='no'||c==='okall')&&F[B.i].typ==='wolke'){const W=wk(B.i);if(c==='okall')pend(B.i).forEach(p=>W.yes.add(p.k));else (c==='ok'?W.yes:W.no).add(String(m.k));draw()}
     else if(c==='okall'){const O=B.own[B.i];if(O){O.ok.push(...O.pend);O.pend=[]}draw()}
     else if(c==='ok'||c==='no'){const O=B.own[B.i];if(!O)return;const j=O.pend.findIndex(p=>p.k===m.k);if(j<0)return;const [p]=O.pend.splice(j,1);if(c==='ok')O.ok.push(p);draw()}
@@ -511,12 +561,16 @@ async function beamer(id){document.body.className='bm';
   function onMsg(m){if(!m||typeof m.id!=='string'||m.id.length>20)return;
     if(m.t==='rc'){if(m.key!==B.rk)return;if(!B.rid){B.rid=m.id;closeOv();toast('📱 Fernbedienung verbunden')}if(m.id!==B.rid)return send(B.c,topic(B.pin)+'/r/'+B.rk,rState());return rc(m)}
     const fresh=!B.seen[m.id]||B.seen[m.id]<Date.now()-60000;B.seen[m.id]=Date.now();if(m.n&&typeof m.n==='string')B.names[m.id]=m.n.replace(/\s+/g,' ').trim().slice(0,20);
-    if(m.t==='pr'&&m.k===String(B.i)&&openNow()&&m.a&&typeof m.a==='object'){(B.ans[B.i]=B.ans[B.i]||{})[m.id]=clean(F[B.i],m.a);return drawSoon()}
+    if(F[B.i].typ==='raeume'&&step(B.i)===1&&m.id!==B.rid)rmAdd(B.i,m.id);
+    if(m.t==='pr'&&m.k===String(B.i)&&openNow()&&m.a&&typeof m.a==='object'){const AA=B.ans[B.i]=B.ans[B.i]||{},old=AA[m.id],nw=clean(F[B.i],m.a);AA[m.id]=nw;
+      if(F[B.i].typ==='raeume'&&step(B.i)===1&&nw.pv>((old&&old.pv)||0)){const j=rmOf(B.i).r[m.id];if(j!=null)rmOf(B.i).res[j]={p:nw.p,by:m.id}}
+      return drawSoon()}
     if(m.t==='pro'&&m.k===String(B.i)&&openNow()&&F[B.i].typ==='waage'&&F[B.i].eigene){const O=B.own[B.i]=B.own[B.i]||{pend:[],ok:[]};const x=String(m.x||'').replace(/\s+/g,' ').trim().slice(0,60);if(!x)return;if(O.pend.concat(O.ok).filter(p=>p.id===m.id).length>=2)return;O.pend.push({k:++B.ok,id:m.id,x,s:m.s===1?1:0,w:Math.max(1,Math.min(3,m.w|0))});return drawSoon()}
     if(fresh)drawSoon()}
   function clean(s,a){if(s.typ==='wolke')return{w:(Array.isArray(a.w)?a.w:[]).slice(0,s.max||3).map(x=>String(x).slice(0,30))};
     if(s.typ==='abst')return{a:a.a|0};if(s.typ==='zuord')return{z:(Array.isArray(a.z)?a.z:[]).slice(0,(s.karten||[]).length).map(x=>x==null?null:x|0)};
     if(s.typ==='tipp')return Array.isArray(a.p)?{p:[Math.max(0,Math.min(100,+a.p[0]||0)),Math.max(0,Math.min(100,+a.p[1]||0))]}:{};
+    if(s.typ==='raeume'){const L=x=>(Array.isArray(x)?x:[]).slice(0,3).map(t=>String(t||'').replace(/\s+/g,' ').trim().slice(0,80));return{x:L(a.x).filter(Boolean),ok:a.ok?1:0,p:L(a.p),pv:Math.max(0,a.pv|0)}}
     if(s.typ==='exit')return{c:a.c>=0&&a.c<3?a.c|0:-1,x:String(a.x||'').replace(/\s+/g,' ').trim().slice(0,120)};
     if(s.typ==='waage')return{g:(Array.isArray(a.g)?a.g:[]).slice(0,40).map(x=>x==null?null:Math.max(-3,Math.min(3,x|0)))};return{}}
   (async()=>{for(let i=0;i<BROKERS.length;i++){const c=connect(i);const ok=await new Promise(r=>{const to=setTimeout(()=>r(false),7000);c.once('connect',()=>{clearTimeout(to);r(true)})});
@@ -563,7 +617,7 @@ function toast(t,ms){const d=document.createElement('div');d.className='toast';d
 
 // ================= Fernbedienung + Referentenansicht =================
 function ctrl(mode,pin,key){document.body.className='';const me=ss.get('pr-rid')||rid();ss.set('pr-rid',me);
-  const X={D:null,id:null,st:null,c:null,last:0,list:false};
+  const X={D:null,id:null,st:null,c:null,last:0,list:false,open:{}};
   let bc=null;
   const cmd=(c,o)=>{const m=Object.assign({t:'rc',id:me,key,c},o||{});if(mode==='ref'){if(bc)bc.postMessage(m)}else send(X.c,topic(pin)+'/p',m)};
   app.innerHTML=`<div class="rc"><div class="rch"><span>${mode==='ref'?'🖥 Referentenansicht':'📱'}</span><span id="pos"></span><span class="sp"></span><span id="clk"></span><span id="tm" title="Seit Beginn"></span><span class="dot" id="dot"></span></div><div id="body"><p class="dim">Verbinde …</p></div></div>`;
@@ -573,7 +627,7 @@ function ctrl(mode,pin,key){document.body.className='';const me=ss.get('pr-rid')
   async function onState(st){X.last=Date.now();if(mode!=='ref'&&st.rid&&st.rid!==me){body.innerHTML='<div class="rcbox"><h4>Schon verbunden</h4><p>Ein anderes Gerät steuert gerade. Am Beamer 📱 antippen, dann gibt es einen neuen Code.</p></div>';shape='';return}
     if(X.id!==st.id){X.id=st.id;X.D=await loadPres(st.id);shape=''}if(!X.D)return;X.st=st;draw()}
   function draw(){const F=X.D.folien,st=X.st,s=F[st.i],g=groups(s);
-    const nx=st.step<g-1?{s,step:st.step+1,lab:isInt(s)?(s.typ==='wolke'?'⏹ Eingabe beenden':'👁 Auflösen'):'Nächster Klick'}:st.i<F.length-1?{s:F[st.i+1],step:0,lab:'Nächste Folie'}:null;
+    const nx=st.step<g-1?{s,step:st.step+1,lab:s.typ==='raeume'?(st.step<1?'🚪 Räume öffnen':'🗣 Alle zusammen'):isInt(s)?(s.typ==='wolke'?'⏹ Eingabe beenden':'👁 Auflösen'):'Nächster Klick'}:st.i<F.length-1?{s:F[st.i+1],step:0,lab:'Nächste Folie'}:null;
     document.getElementById('pos').textContent=`Folie ${st.i+1} / ${F.length}`+(g>1?` · Schritt ${st.step+1}/${g}`:'');
     const sh=st.i+':'+X.list;if(sh!==shape){shape=sh;
       body.innerHTML=`<div class="rcm"><div style="display:grid;gap:10px"><div class="rcbox" style="padding:6px"><div id="cur" class="fit" style="aspect-ratio:16/9;border-radius:8px"></div></div><div class="rcb"><button class="pv" data-k="prev">◀</button><button class="nx" data-k="next" id="nxb"></button></div>
@@ -589,7 +643,9 @@ function ctrl(mode,pin,key){document.body.className='';const me=ss.get('pr-rid')
     document.getElementById('nxb').textContent=nx?(nx.lab==='Nächste Folie'||nx.lab==='Nächster Klick'?'Weiter ▶':nx.lab+' ▶'):'Ende';
     document.getElementById('blb').classList.toggle('on',!!st.black);
     const I=document.getElementById('int');
-    if(isInt(s)&&st.res){const r=st.res;I.style.display='';let h=`<h4>📲 Mitmachen · PIN ${st.pin||'–'}</h4><div class="rci"><span class="big">${r.n}</span> Antworten <span class="dim">· ${st.on} dabei · ${st.step<1?'läuft':'beendet'}</span></div>`;
+    if(isInt(s)&&st.res){const r=st.res;I.style.display='';let h=`<h4>📲 Mitmachen · PIN ${st.pin||'–'}</h4><div class="rci"><span class="big">${r.n}</span> Antworten <span class="dim">· ${st.on} dabei · ${st.step<g-1?'läuft':'beendet'}</span></div>`;
+      if(s.typ==='raeume'){const ul=x=>(x||[]).filter(Boolean).map(esc).join(' · ');if(st.step<1)h+=(r.all||[]).map(a=>`<div class="pend"><span>${ul(a[1])} <small class="dim">· ${esc(a[0])}</small></span></div>`).join('');
+        else h+=(r.rooms||[]).map((o,j)=>`<details class="rcbox" style="margin-top:8px;padding:8px 10px" ${X.open&&X.open[j]?'open':''} data-rmd="${j}"><summary style="font-weight:800">🚪 Raum ${j+1} · ${o.m.length} drin · ${o.m.filter(m=>m[2]).length} fertig${o.p.some(Boolean)?' · 📝':''}</summary>${o.m.map(m=>`<div class="pend"><span>${m[2]?'🟢':'🔴'} <b>${esc(m[0])}</b>: ${ul(m[1])||'<span class="dim">–</span>'}</span></div>`).join('')}${o.p.some(Boolean)?`<div style="margin-top:6px"><b>Ergebnis</b> <small class="dim">(${esc(o.by)})</small><ol style="margin:4px 0">${o.p.filter(Boolean).map(t=>`<li>${esc(t)}</li>`).join('')}</ol></div>`:''}</details>`).join('')}
       if(s.typ==='zuord'&&st.step<1)h+=`<div class="dim">${r.done} fertig sortiert</div>`;
       if(s.typ==='abst'&&st.step<1)h+=`<div class="dim">${(s.optionen||[]).map((o,i)=>`${LT[i]}: ${r.c[i]||0}`).join(' · ')}${s.richtig!=null?` · richtig ${LT[s.richtig]}`:''}</div>`;
       if(s.typ==='tipp')h+=`<div class="dim">${st.step<1?'Punkte erscheinen beim Weiter-Klick.':r.near+' nah dran'}</div>`;
@@ -597,6 +653,7 @@ function ctrl(mode,pin,key){document.body.className='';const me=ss.get('pr-rid')
       if(st.pend&&st.pend.length)h+=`<div style="margin-top:8px;font-weight:800;display:flex;gap:8px;align-items:center"><span style="flex:1">📥 Freigeben (${st.pend.length}):</span>${st.pend.length>1?'<button class="ghost" data-okall style="padding:6px 10px">✓ Alle</button>':''}</div>`+st.pend.map(p=>`<div class="pend"><span>${esc(p.x)} <small class="dim">· ${esc(p.n)}</small></span><button class="ok" data-ok="${esc(p.k)}">✓</button><button class="no" data-no="${esc(p.k)}">✕</button></div>`).join('');
       else if(s.typ==='wolke'&&s.freigabe!==false&&st.step<1)h+='<div class="dim">Neue Wörter erscheinen hier zum Freigeben.</div>';
       I.innerHTML=h}else I.style.display='none'}
+  app.addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.dataset.rmd!=null)X.open[d.dataset.rmd]=d.open},true);
   app.addEventListener('click',e=>{const b=e.target.closest('[data-k],[data-gi],[data-ok],[data-no],[data-okall]');if(!b)return;
     if(b.dataset.okall!=null)return cmd('okall');
     if(b.dataset.k==='list'){X.list=!X.list;shape='';return draw()}
@@ -632,13 +689,13 @@ function student(pin){document.body.className='';
   setTimeout(()=>{if(!P.last)look('🤔','Keine Präsentation gefunden','PIN prüfen oder QR-Code nochmal scannen.')},9000);
   c.on('message',(t,m)=>{let s;try{s=JSON.parse(m.toString())}catch(e){return}if(!s||s.ph!=='praes')return;P.last=Date.now();
     if(s.sid!==P.sid){P.sid=s.sid;join()}
-    const key=s.sid+':'+s.k;const ch=key!==P.k;P.k=key;const o=P.open,r=P.rv;P.open=!!s.open;P.rv=!!s.rv;P.s=s.s;
-    if(ch||o!==P.open||r!==P.rv)ui()});
+    const key=s.sid+':'+s.k;const ch=key!==P.k;P.k=key;const o=P.open,r=P.rv,ph=P.ph;P.open=!!s.open;P.rv=!!s.rv;P.s=s.s;P.ph=s.st|0;const rj=JSON.stringify(s.rm||null),rch=rj!==P.rj;P.rj=rj;P.rm=s.rm||null;
+    if(ch||o!==P.open||r!==P.rv||ph!==P.ph)ui();else if(rch&&P.s&&P.s.typ==='raeume')uRaumLive()});
   const A=()=>P.a[P.k]||(P.a[P.k]={});
   const put=a=>{P.a[P.k]=a;sv();send(c,topic(pin)+'/p',{t:'pr',id:P.id,k:P.k.split(':')[1],a})};
   function ui(){const s=P.s;if(!s)return;
     if(!INTER.includes(s.typ))return look('👀','Schau nach vorne',s.t||'');
-    if(s.typ==='wolke')return uWolke(s);if(s.typ==='abst')return uAbst(s);if(s.typ==='zuord')return uZuord(s);if(s.typ==='waage')return uWaage(s);if(s.typ==='tipp')return uTipp(s);if(s.typ==='exit')return uExit(s)}
+    if(s.typ==='wolke')return uWolke(s);if(s.typ==='abst')return uAbst(s);if(s.typ==='zuord')return uZuord(s);if(s.typ==='waage')return uWaage(s);if(s.typ==='tipp')return uTipp(s);if(s.typ==='exit')return uExit(s);if(s.typ==='raeume')return uRaeume(s)}
   function uWolke(s){const a=A(),w=a.w||[];if(!P.open)return look('☁️','Eingabe beendet','Schau nach vorne auf die Wortwolke.');
     const mx=s.max||3;
     app.innerHTML=`<div class="stu">${hd()}<div class="dim">☁️ Wortwolke</div><h2>${esc(s.frage)}</h2><form id="wf" class="sb">${[...Array(mx).keys()].map(i=>`<input class="f" maxlength="30" autocomplete="off" placeholder="Begriff ${i+1}${i?' (freiwillig)':''}" value="${esc(w[i]||'')}">`).join('')}<button class="btn">${w.length?'Ändern':'Abschicken'} ☁️</button></form>${w.length?`<div class="msg">✓ Angekommen: ${w.map(esc).join(', ')}${s.freigabe!==false?'<br><span class="dim">Deine Wörter erscheinen vorne, sobald der Lehrer sie freigibt.</span>':''}</div>`:''}</div>`;
@@ -669,6 +726,28 @@ function student(pin){document.body.className='';
     <p class="dim" style="margin-top:8px">Tipp: Du kannst mit zwei Fingern ranzoomen.</p>
     <div class="msg">${rv?(a.p?(Math.hypot(a.p[0]-Z[0],(a.p[1]-Z[1])/(s.ratio||1.6))<=(s.radius||6)?'🎯 Super, nah dran!':'Der pinke Kreis zeigt, wo '+esc(s.name||'es')+' liegt.'):'Der pinke Kreis zeigt die Lösung.'):a.p?'✓ Getippt. Du kannst noch ändern.':'Tippe die Stelle auf der Karte an.'}</div></div>`;
     if(P.open&&!rv)document.getElementById('tm').addEventListener('click',e=>{const b=e.currentTarget.getBoundingClientRect();const x=Math.round((e.clientX-b.left)/b.width*1000)/10,y=Math.round((e.clientY-b.top)/b.height*1000)/10;put({p:[x,y]});uTipp(s)})}
+  function myRoom(){const R=P.rm;if(!R||!R.r||R.r[P.id]==null)return null;const j=R.r[P.id];return{j,o:(R.g||[])[j]||{m:[],p:[]}}}
+  function uRaeume(s){const a=A();
+    if(P.ph===0){if(!P.open)return look('👀','Schau nach vorne','');
+      const x=a.x||[];
+      app.innerHTML=`<div class="stu">${hd()}<div class="dim">🧠 Schritt 1 · Allein</div><h2>${esc(s.frage)}</h2><form id="rf" class="sb">${[0,1,2].map(i=>`<input class="f" maxlength="80" autocomplete="off" placeholder="${i?'Noch etwas (freiwillig)':'Das weiß ich schon …'}" value="${esc(x[i]||'')}">`).join('')}<button class="btn">${x.length?'Ändern':'Abschicken'} ✋</button></form>
+      <div class="msg">${x.length?'✓ Angekommen! Deine Kachel vorne leuchtet. Gleich arbeitest du in einem Gruppenraum weiter.':'Alle schreiben gleichzeitig. Es gibt kein Falsch!'}</div></div>`;
+      document.getElementById('rf').addEventListener('submit',e=>{e.preventDefault();const v=[...app.querySelectorAll('#rf input')].map(i=>i.value.replace(/\s+/g,' ').trim()).filter(Boolean);if(!v.length)return;put(Object.assign({},a,{x:v}));uRaeume(s)});return}
+    if(P.ph>=2){const R=myRoom();return look('🗣','Alle zusammen',R?'Schau nach vorne. Raum '+(R.j+1)+' stellt gleich vor.':'Schau nach vorne.')}
+    const R=myRoom();if(!R)return look('🚪','Du kommst gleich in einen Raum …','Einen Moment.');
+    app.innerHTML=`<div class="stu">${hd()}<div class="dim">🚪 Schritt 2 · Gruppenraum</div><h2>Raum ${R.j+1}</h2><div id="rlive"></div>
+    <form id="pf2" class="card sb" style="margin-top:6px"><b>📝 Unsere 3 wichtigsten Punkte</b>${[0,1,2].map(i=>`<input class="f" maxlength="80" autocomplete="off" placeholder="Punkt ${i+1}">`).join('')}<button class="btn">Für die Gruppe speichern</button><div class="dim small" id="pby"></div></form>
+    <button class="o btn" id="rok" style="width:100%;margin-top:12px"></button></div>`;
+    document.getElementById('pf2').addEventListener('submit',e=>{e.preventDefault();const v=[...app.querySelectorAll('#pf2 input')].map(i=>i.value.replace(/\s+/g,' ').trim());if(!v.some(Boolean))return;const n=Object.assign({},A(),{p:v,pv:(A().pv||0)+1});put(n);toast('✓ Für die Gruppe gespeichert')});
+    document.getElementById('rok').addEventListener('click',()=>{const n=Object.assign({},A(),{ok:A().ok?0:1});put(n);uRaumLive()});
+    uRaumLive(true)}
+  function uRaumLive(first){const s=P.s;if(!s||s.typ!=='raeume'||P.ph!==1)return;const R=myRoom();const box=document.getElementById('rlive');if(!R||!box)return ui();
+    const o=R.o;const ul=x=>(x||[]).map(esc).join(' · ');
+    box.innerHTML=`<div class="rdots">${o.m.map(m=>`<span><i class="${m[2]?'g':''}"></i>${esc(m[0])}</span>`).join('')}</div><div class="dim">Das wisst ihr schon:</div><div class="rml">${o.m.filter(m=>m[1]&&m[1].length).map(m=>`<div><b>${esc(m[0])}:</b> ${ul(m[1])}</div>`).join('')||'<div class="dim">Noch keine Ideen in diesem Raum.</div>'}</div>`;
+    const ins=[...app.querySelectorAll('#pf2 input')],foc=ins.includes(document.activeElement);
+    if(o.p&&o.p.some(Boolean)&&!foc&&(first||JSON.stringify(o.p)!==P.lastP)){ins.forEach((i,k)=>i.value=o.p[k]||'')}
+    P.lastP=JSON.stringify(o.p||[]);const pby=document.getElementById('pby');if(pby)pby.textContent=o.p&&o.p.some(Boolean)?'Zuletzt gespeichert von '+o.by:'Einer aus der Gruppe schreibt, alle können ändern.';
+    const ok=A().ok;const rb=document.getElementById('rok');if(rb){rb.textContent=ok?'🟢 Ich bin fertig (antippen zum Zurücknehmen)':'✓ Ich bin einverstanden und fertig';rb.style.background=ok?'var(--ok)':''}}
   function uExit(s){const a=A();if(!P.open)return look('👋','Danke!','Schau nach vorne.');
     const L=[['🟢','Verstanden','teal'],['🟡','Teilweise','yel'],['🔴','Noch nicht','pink']];
     app.innerHTML=`<div class="stu">${hd()}<div class="dim">🎫 Exit-Ticket</div><h2>${esc(s.frage||'Wie gut hast du es verstanden?')}</h2>

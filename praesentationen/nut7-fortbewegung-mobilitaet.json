@@ -23,6 +23,15 @@
    "notiz": "Alle scannen den QR-Code und geben ihren Vornamen ein. Auf der Folie steht, wie viele drin sind. Nicht auf alle warten, Nachzügler kommen später noch rein."
   },
   {
+   "typ": "raeume",
+   "kicker": "Einstieg · Was wisst ihr schon?",
+   "bild": "img/m7_welten.jpg",
+   "frage": "Was wisst ihr schon über Fortbewegung und Mobilität?",
+   "raeume": 4,
+   "auftrag": "🚪 Lest die Ideen in eurem Raum und einigt euch auf die 3 wichtigsten Punkte.",
+   "notiz": "Think – Pair – Share in drei Klicks. Schritt 1 (ca. 2 Min.): Alle schreiben gleichzeitig am iPad, was sie schon wissen (bis zu 3 Punkte). Am Beamer leuchtet für jeden, der abgeschickt hat, eine Kachel auf; die Texte sieht nur du. Klick = Räume öffnen: Die Seite verteilt alle zufällig auf Raum 1 bis 4. Schritt 2 (ca. 4 Min.): Die Gruppe setzt sich zusammen (Raumnummer steht am iPad), liest die Ideen der anderen und speichert gemeinsam die 3 wichtigsten Punkte. Jeder tippt „fertig“, dann wird sein Ampelpunkt grün. Am Handy kannst du in jeden Raum reinschauen. Klick = Alle zusammen: Die Ergebnisse aller Räume stehen nebeneinander, jeder Raum stellt kurz vor. Nicht korrigieren, nur sammeln: Am Ende der Stunde schauen wir, was davon stimmte."
+  },
+  {
    "typ": "abst",
    "kicker": "Einstieg · Umfrage",
    "frage": "Wie bist du heute zur Schule gekommen?",
