@@ -76,7 +76,23 @@
     "Mein kleiner Bruder (12) hilft ihm, statt zur Schule zu gehen."
    ],
    "fuss": "„Im Slum sind die Leute nicht faul. Hier arbeiten alle, sogar die Kinder.“",
-   "notiz": "Ein Schüler liest vor. Danach 2 Minuten Partnerarbeit: Zeile für Priya in der Tabelle ausfüllen. Kurz nachfragen: freiwillig oder gezwungen?"
+   "notiz": "Ein Schüler liest vor. Danach 2 Minuten Partnerarbeit: Zeile für Priya in der Tabelle ausfüllen. Nächste Folie = Lösung."
+  },
+  {
+   "typ": "text",
+   "kicker": "Lösung Geschichte A",
+   "heft": true,
+   "bild": "img/slum.jpg",
+   "dim": 0.82,
+   "titel": "Ins Heft: Priya",
+   "chips": [
+    "Priya",
+    "Slum Dharavi, Mumbai (Indien)",
+    "keine Arbeit im Dorf",
+    "freiwillig"
+   ],
+   "kasten": "Name · Wo lebt er/sie heute? · Warum weg? · freiwillig oder gezwungen?",
+   "notiz": "Vergleich mit der Zeile im Heft, wer etwas anders hat, verbessert. Kurz fragen: Hatte Priya eine Wahl?"
   },
   {
    "typ": "text",
@@ -93,7 +109,23 @@
     "Jetzt mache ich Tagesjobs auf dem Bau."
    ],
    "fuss": "„Ohne Abschluss bekomme ich keine richtige Arbeit.“",
-   "notiz": "Ein Schüler liest vor. Danach 2 Minuten Partnerarbeit: Zeile für Joseph in der Tabelle ausfüllen. Kurz nachfragen: freiwillig oder gezwungen?"
+   "notiz": "Ein Schüler liest vor. Danach 2 Minuten Partnerarbeit: Zeile für Joseph in der Tabelle ausfüllen. Nächste Folie = Lösung."
+  },
+  {
+   "typ": "text",
+   "kicker": "Lösung Geschichte B",
+   "heft": true,
+   "bild": "img/sf_kibera.jpg",
+   "dim": 0.82,
+   "titel": "Ins Heft: Joseph",
+   "chips": [
+    "Joseph",
+    "Slum Kibera, Nairobi (Kenia)",
+    "schlechte Ernte, keine Arbeit",
+    "freiwillig"
+   ],
+   "kasten": "Name · Wo lebt er/sie heute? · Warum weg? · freiwillig oder gezwungen?",
+   "notiz": "Vergleich mit der Zeile im Heft, wer etwas anders hat, verbessert. Kurz fragen: Hatte Joseph eine Wahl?"
   },
   {
    "typ": "text",
@@ -110,7 +142,23 @@
     "In der Zeltschule sind 80 Kinder in einer Klasse."
    ],
    "fuss": "„Ich möchte nach Hause. Aber dort ist Krieg.“",
-   "notiz": "Ein Schüler liest vor. Danach 2 Minuten Partnerarbeit: Zeile für Amal in der Tabelle ausfüllen. Kurz nachfragen: freiwillig oder gezwungen?"
+   "notiz": "Ein Schüler liest vor. Danach 2 Minuten Partnerarbeit: Zeile für Amal in der Tabelle ausfüllen. Nächste Folie = Lösung."
+  },
+  {
+   "typ": "text",
+   "kicker": "Lösung Geschichte C",
+   "heft": true,
+   "bild": "img/sf_lager.jpg",
+   "dim": 0.82,
+   "titel": "Ins Heft: Amal",
+   "chips": [
+    "Amal",
+    "Flüchtlingslager im Tschad",
+    "Krieg, Dorf angezündet",
+    "gezwungen"
+   ],
+   "kasten": "Name · Wo lebt er/sie heute? · Warum weg? · freiwillig oder gezwungen?",
+   "notiz": "Vergleich mit der Zeile im Heft, wer etwas anders hat, verbessert. Kurz fragen: Hatte Amal eine Wahl?"
   },
   {
    "typ": "text",
@@ -128,36 +176,23 @@
     "Ich sammle Plastikflaschen, zur Schule gehe ich nicht."
    ],
    "fuss": "„Auf dem Land hätten wir nicht überlebt.“",
-   "notiz": "Ein Schüler liest vor. Danach 2 Minuten Partnerarbeit: Zeile für Abdi in der Tabelle ausfüllen. Kurz nachfragen: freiwillig oder gezwungen?"
+   "notiz": "Ein Schüler liest vor. Danach 2 Minuten Partnerarbeit: Zeile für Abdi in der Tabelle ausfüllen. Nächste Folie = Lösung."
   },
   {
-   "typ": "vergleich",
-   "kicker": "Lösung Tabelle",
-   "bild": "img/slum.jpg",
-   "dim": 0.7,
-   "titel": "Wo leben die vier heute?",
-   "spalten": [
-    [
-     "Priya & Joseph",
-     [
-      "Slum in Mumbai (Indien) und Nairobi (Kenia)",
-      "Eltern kamen vom Land: keine Arbeit, schlechte Ernte",
-      "freiwillig"
-     ],
-     "teal"
-    ],
-    [
-     "Amal & Abdi",
-     [
-      "Flüchtlingslager im Tschad / Lager am Stadtrand in Somalia",
-      "Krieg, Dorf angezündet / Dürre, Hunger, Gewalt",
-      "gezwungen"
-     ],
-     "pink"
-    ]
+   "typ": "text",
+   "kicker": "Lösung Geschichte D",
+   "heft": true,
+   "bild": "img/sf_duerre.jpg",
+   "dim": 0.82,
+   "titel": "Ins Heft: Abdi",
+   "chips": [
+    "Abdi",
+    "Lager am Stadtrand in Somalia",
+    "Dürre, Hunger, Gewalt",
+    "gezwungen"
    ],
-   "kasten": "Alle vier leben in großer Armut. Aber nur Priyas und Josephs Familien hatten eine Wahl.",
-   "notiz": "Vergleich mit den Tabellen im Heft. Wer etwas anders hat, verbessert."
+   "kasten": "Name · Wo lebt er/sie heute? · Warum weg? · freiwillig oder gezwungen?",
+   "notiz": "Vergleich mit der Zeile im Heft, wer etwas anders hat, verbessert. Kurz fragen: Hatte Abdi eine Wahl?"
   },
   {
    "typ": "vergleich",
@@ -168,26 +203,26 @@
    "titel": "Migration oder Flucht?",
    "spalten": [
     [
-     "freiwillig → Migration",
+     "Migration (freiwillig)",
      [
-      "Push und Pull: Arbeit, bessere Zukunft",
-      "Priya, Joseph, Ravi",
+      "Menschen ziehen weg, weil sie es wollen",
+      "Gründe: Arbeit, Ausbildung, bessere Zukunft",
       "landen oft im Slum der Großstadt"
      ],
      "teal"
     ],
     [
-     "gezwungen → Flucht",
+     "Flucht (gezwungen)",
      [
-      "Lebensgefahr: Krieg, Verfolgung, Hunger",
-      "über die Grenze: Flüchtling (Amal)",
-      "im eigenen Land: Binnenflüchtling (Abdi)"
+      "Menschen müssen weg, sonst Lebensgefahr",
+      "Gründe: Krieg, Verfolgung, Hunger, Dürre",
+      "über die Grenze: Flüchtling, im eigenen Land: Binnenflüchtling"
      ],
      "pink"
     ]
    ],
    "kasten": "Aus vielen Flüchtlingslagern werden mit der Zeit Slums.",
-   "notiz": "Tafelbild ins Heft. Begriffe erklären: Migrant (freiwillig), Flüchtling (muss weg, Lebensgefahr), Binnenflüchtling (flieht im eigenen Land)."
+   "notiz": "Tafelbild ins Heft, ohne Namen, je drei Punkte. Beispiele mündlich: Priya, Joseph und Ravi = Migration, Amal = Flüchtling, Abdi = Binnenflüchtling. Begriffe erklären: Migrant (freiwillig), Flüchtling (muss weg, Lebensgefahr), Binnenflüchtling (flieht im eigenen Land)."
   },
   {
    "typ": "text",
@@ -231,7 +266,7 @@
    "titel": "Migration oder Flucht?",
    "spalten": [
     [
-     "freiwillig (Migration)",
+     "Migration (freiwillig)",
      [
       "a Lukas → Jena",
       "c Ravi → Mumbai",
@@ -241,7 +276,7 @@
      "teal"
     ],
     [
-     "gezwungen (Flucht)",
+     "Flucht (gezwungen)",
      [
       "b Familie aus Syrien",
       "d Journalist",
