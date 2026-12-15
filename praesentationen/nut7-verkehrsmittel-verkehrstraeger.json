@@ -1,0 +1,419 @@
+{
+ "titel": "Verkehrsmittel und Verkehrsträger: Womit und worauf?",
+ "fach": "Natur und Technik · Klasse 7",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/m7_vtraeger.jpg",
+   "dim": 0.4,
+   "ober": "Neue Überschrift",
+   "kicker": "Natur und Technik · Stunde 2",
+   "titel": "Verkehrsmittel und Verkehrsträger",
+   "unter": "Womit und auf welchen Wegen sind wir unterwegs?",
+   "heft": "Überschrift ins Heft!",
+   "notiz": "Überschrift ins Heft: „2. Verkehrsmittel und Verkehrsträger“. Kurz anknüpfen: Letzte Stunde ging es darum, dass wir uns fortbewegen und wie mobil wir sind. Heute geht es darum, WOMIT wir unterwegs sind und WORAUF."
+  },
+  {
+   "typ": "beitritt",
+   "bild": "img/m7_vtraeger.jpg",
+   "dim": 0.78,
+   "kicker": "Verkehrsmittel und Verkehrsträger",
+   "titel": "iPads raus!",
+   "unter": "QR-Code scannen und Vornamen eingeben. Erst ein kurzer Rückblick.",
+   "notiz": "Neue Präsentation, darum neuer QR-Code: alle scannen noch einmal. Nicht auf alle warten."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Rückblick · Stunde 1",
+   "frage": "Ein Zug fährt einmal von Schleiz nach Saalfeld. Was ist das?",
+   "optionen": [
+    "Fortbewegung",
+    "Mobilität",
+    "Ein Verkehrsträger",
+    "Gar nichts davon"
+   ],
+   "richtig": 0,
+   "notiz": "Warm-up (1 Min.). Klick = Auflösung: Ein einzelner Weg = Fortbewegung (Ortsveränderung). Nachfragen: Und wann wäre es Mobilität? (Wenn man beschreibt, wie oft, wie weit und wozu jemand unterwegs ist.)"
+  },
+  {
+   "typ": "wolke",
+   "kicker": "Verkehrsmittel · Sammeln",
+   "bild": "img/m7_vmittel.jpg",
+   "frage": "Womit kann man Menschen oder Waren von A nach B bringen?",
+   "max": 3,
+   "freigabe": true,
+   "notiz": "Jeder schickt bis zu 3 Fahrzeuge. Nach Freigabe erscheinen sie in der Wolke, häufige groß. Typisch: Auto, Bus, Zug, Fahrrad, Flugzeug, Schiff, LKW. Fragen: „Was haben alle diese Dinge gemeinsam?“ (Sie transportieren Menschen oder Güter.) Klick = Eingabe beenden, dann kommt der Fachbegriff."
+  },
+  {
+   "typ": "text",
+   "kicker": "Hefteintrag · Teil 1",
+   "bild": "img/m7_vmittel.jpg",
+   "dim": 0.72,
+   "heft": true,
+   "titel": "Verkehrsmittel",
+   "kasten": "Ein Verkehrsmittel ist ein Fahrzeug oder Gerät, mit dem Menschen oder Güter von einem Ort zum anderen transportiert werden können.",
+   "chips": [
+    "Auto",
+    "Bus",
+    "LKW",
+    "Zug",
+    "Straßenbahn",
+    "Schiff",
+    "Flugzeug"
+   ],
+   "notiz": "Definition ins Heft. Beispiele kommen mit dem nächsten Klick, vorher aus der Wortwolke vorlesen lassen. Überleitung: „Verkehrsmittel bewegen sich immer auf einem bestimmten Weg. Ein Zug kann nicht auf der Autobahn fahren. Worauf fährt er?“"
+  },
+  {
+   "typ": "abst",
+   "kicker": "Verkehrsträger · Denk mal!",
+   "frage": "Ein ICE fährt von Berlin nach München. Worauf fährt er?",
+   "optionen": [
+    "Straße",
+    "Schiene",
+    "Wasser",
+    "Luft"
+   ],
+   "richtig": 1,
+   "notiz": "Klick = Auflösung: Schiene. Mündlich weiterfragen: „Auf welchem Verkehrsträger fährt ein Bus?“ (Straße) „Ein Containerschiff?“ (Wasser) „Ein Flugzeug?“ (Luft). Dann: Diese Wege nennt man Verkehrsträger."
+  },
+  {
+   "typ": "text",
+   "kicker": "Hefteintrag · Teil 2",
+   "bild": "img/m7_vtraeger.jpg",
+   "dim": 0.72,
+   "heft": true,
+   "titel": "Verkehrsträger",
+   "kasten": "Ein Verkehrsträger bezeichnet den Bereich, in dem sich ein Verkehrsmittel bewegt.",
+   "chips": [
+    "Straße",
+    "Schiene",
+    "Wasser",
+    "Luft"
+   ],
+   "fuss": "Merke: Verkehrsmittel bewegen sich auf einem Verkehrsträger.",
+   "notiz": "Definition und die vier Verkehrsträger ins Heft. Merksatz mit dem letzten Klick. Eselsbrücke: Das Verkehrsmittel FÄHRT, der Verkehrsträger TRÄGT es (Straße, Schiene, Wasser, Luft)."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Üben · Verkehrsträger",
+   "frage": "Auf welchem Verkehrsträger ist es unterwegs?",
+   "kategorien": [
+    [
+     "Straße",
+     "",
+     "ora"
+    ],
+    [
+     "Schiene",
+     "",
+     "teal"
+    ],
+    [
+     "Wasser",
+     "",
+     "pink"
+    ],
+    [
+     "Luft",
+     "",
+     "yel"
+    ]
+   ],
+   "karten": [
+    [
+     "Schulbus",
+     0
+    ],
+    [
+     "LKW",
+     0
+    ],
+    [
+     "Fahrrad",
+     0
+    ],
+    [
+     "ICE",
+     1
+    ],
+    [
+     "Straßenbahn",
+     1
+    ],
+    [
+     "Güterzug",
+     1
+    ],
+    [
+     "Containerschiff",
+     2
+    ],
+    [
+     "Fähre",
+     2
+    ],
+    [
+     "Flugzeug",
+     3
+    ],
+    [
+     "Hubschrauber",
+     3
+    ]
+   ],
+   "notiz": "Jeder sortiert am iPad 10 Kärtchen (ca. 3 Min.). Klick = Auflösung mit Prozent richtig. Wahrscheinliche Stolperstelle: Straßenbahn (fährt auf Schienen, auch wenn die in der Straße liegen)."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Üben · Mittel oder Träger?",
+   "frage": "Verkehrsmittel oder Verkehrsträger?",
+   "kategorien": [
+    [
+     "Verkehrsmittel",
+     "das Fahrzeug",
+     "teal"
+    ],
+    [
+     "Verkehrsträger",
+     "der Weg",
+     "pink"
+    ]
+   ],
+   "karten": [
+    [
+     "Zug",
+     0
+    ],
+    [
+     "Auto",
+     0
+    ],
+    [
+     "Schiff",
+     0
+    ],
+    [
+     "Flugzeug",
+     0
+    ],
+    [
+     "Fahrrad",
+     0
+    ],
+    [
+     "Straße",
+     1
+    ],
+    [
+     "Schiene",
+     1
+    ],
+    [
+     "Wasser",
+     1
+    ],
+    [
+     "Luft",
+     1
+    ]
+   ],
+   "notiz": "Das ist deine Übung aus der Keynote („Ich nenne einen Begriff, ihr entscheidet“), nur dass alle gleichzeitig am iPad antworten. Klick = Auflösung. Fehler kurz mit der Eselsbrücke klären: Fährt es (Mittel) oder trägt es (Träger)?"
+  },
+  {
+   "typ": "abst",
+   "kicker": "Personen oder Güter? · Denk mal!",
+   "frage": "Ein Bus bringt Kinder zur Schule. Ein LKW bringt Joghurt in den Supermarkt. Was ist der Unterschied?",
+   "optionen": [
+    "Was transportiert wird",
+    "Die Farbe",
+    "Die Zahl der Räder",
+    "Wer am Steuer sitzt"
+   ],
+   "richtig": 0,
+   "notiz": "Klick = Auflösung. Frage: „Was wird transportiert?“ Bus → Menschen → Personenverkehr. LKW → Waren → Güterverkehr. Dann der Hefteintrag."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Hefteintrag · Teil 3",
+   "bild": "img/m7_fracht.jpg",
+   "dim": 0.72,
+   "heft": true,
+   "titel": "Personenverkehr und Güterverkehr",
+   "spalten": [
+    [
+     "Personenverkehr",
+     [
+      "Beförderung von Menschen",
+      "z. B. Schulbus, ICE, Reisebus, Kreuzfahrtschiff"
+     ],
+     "teal"
+    ],
+    [
+     "Güterverkehr",
+     [
+      "Beförderung von Waren und Rohstoffen",
+      "z. B. LKW, Güterzug, Containerschiff, Frachtflugzeug"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Manche Verkehrsmittel können beides: Im Flugzeug reisen Menschen, im Bauch fliegen oft auch Pakete mit.",
+   "notiz": "Beide Definitionen ins Heft (die Beispiele dürfen sie aussuchen). Der gelbe Kasten ist ein Zusatz zum Mitdenken, muss nicht ins Heft."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Üben · Personen oder Güter?",
+   "frage": "Personenverkehr oder Güterverkehr?",
+   "kategorien": [
+    [
+     "Personenverkehr",
+     "Menschen",
+     "teal"
+    ],
+    [
+     "Güterverkehr",
+     "Waren und Rohstoffe",
+     "pink"
+    ]
+   ],
+   "karten": [
+    [
+     "Schulbus",
+     0
+    ],
+    [
+     "ICE",
+     0
+    ],
+    [
+     "Kreuzfahrtschiff",
+     0
+    ],
+    [
+     "Straßenbahn",
+     0
+    ],
+    [
+     "LKW mit Lebensmitteln",
+     1
+    ],
+    [
+     "Güterzug",
+     1
+    ],
+    [
+     "Containerschiff",
+     1
+    ],
+    [
+     "Tanklaster",
+     1
+    ]
+   ],
+   "notiz": "Kurze Sortierrunde (2 Min.) als Vorbereitung für die Tabelle. Klick = Auflösung."
+  },
+  {
+   "typ": "text",
+   "kicker": "Arbeitsphase · Einzelarbeit",
+   "bild": "img/m7_vmittel.jpg",
+   "dim": 0.82,
+   "titel": "Aufgabe: Verkehrsmittel richtig einordnen",
+   "kasten": "Zeichne die Tabelle ins Heft: Verkehrsmittel | Verkehrsträger | Personen- oder Güterverkehr? (Den Aufgabentext nicht abschreiben!)",
+   "punkte": [
+    "Schulbus",
+    "LKW mit Lebensmitteln",
+    "ICE",
+    "Güterzug",
+    "Containerschiff",
+    "Kreuzfahrtschiff",
+    "Flugzeug"
+   ],
+   "notiz": "Einzelarbeit, ca. 8 Min., iPads weg. Nur die Tabelle ins Heft, nicht den Auftrag (wie in deiner Keynote: „Nicht übertragen!“). Wer fertig ist: zwei eigene Beispiele ergänzen. Die nächste Folie zeigt die Lösung Zeile für Zeile."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Lösung",
+   "titel": "Lösung zur Tabelle",
+   "nacheinander": true,
+   "farbe": "teal",
+   "punkte": [
+    "Schulbus · Straße · Personenverkehr",
+    "LKW mit Lebensmitteln · Straße · Güterverkehr",
+    "ICE · Schiene · Personenverkehr",
+    "Güterzug · Schiene · Güterverkehr",
+    "Containerschiff · Wasser · Güterverkehr",
+    "Kreuzfahrtschiff · Wasser · Personenverkehr",
+    "Flugzeug · Luft · meist Personenverkehr (auch Fracht)"
+   ],
+   "notiz": "Zeile für Zeile per Klick vergleichen, vorher die Schüler sagen lassen. Beim Flugzeug sind beide Antworten richtig, wenn begründet."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Blitz-Quiz · 1/3",
+   "frage": "Was ist ein Verkehrsträger?",
+   "optionen": [
+    "Ein Fahrzeug, z. B. ein Bus",
+    "Der Bereich, in dem sich ein Verkehrsmittel bewegt",
+    "Ein Mensch, der Pakete trägt",
+    "Ein Fahrplan"
+   ],
+   "richtig": 1,
+   "notiz": "Blitz-Quiz, je ca. 30 Sekunden. Klick = Auflösung."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Blitz-Quiz · 2/3",
+   "frage": "Welches ist KEIN Verkehrsmittel?",
+   "optionen": [
+    "Straßenbahn",
+    "Fähre",
+    "Schiene",
+    "Hubschrauber"
+   ],
+   "richtig": 2,
+   "notiz": "Klick = Auflösung: Schiene ist ein Verkehrsträger."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Blitz-Quiz · 3/3",
+   "frage": "Ein Güterzug bringt Kohle zum Kraftwerk. Was stimmt?",
+   "optionen": [
+    "Schiene · Personenverkehr",
+    "Straße · Güterverkehr",
+    "Schiene · Güterverkehr",
+    "Wasser · Güterverkehr"
+   ],
+   "richtig": 2,
+   "notiz": "Klick = Auflösung. Danach Exit-Ticket oder gleich die Schätzfrage."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Ausblick · Schätzrunde",
+   "frage": "Schätze: Wie viele Kilometer legst du in einer Woche zurück?",
+   "optionen": [
+    "Weniger als 20 km",
+    "20 bis 50 km",
+    "50 bis 100 km",
+    "Mehr als 100 km"
+   ],
+   "notiz": "Überleitung zum nächsten Thema aus deiner Keynote („Mobilität?“): „Mobilität beschreibt, wie oft, wie weit und wozu wir unterwegs sind. Aber wie viele Kilometer legen wir eigentlich in einer Woche zurück?“ Alle schätzen, Klick zeigt die Verteilung. Noch keine Auflösung! Das klärt das Mobilitätstagebuch."
+  },
+  {
+   "typ": "exit",
+   "kicker": "Verkehrsmittel und Verkehrsträger · Exit-Ticket",
+   "bild": "img/m7_vtraeger.jpg",
+   "frage": "Wie gut kannst du Verkehrsmittel und Verkehrsträger unterscheiden?",
+   "satz": "Ein Verkehrsmittel ist …, ein Verkehrsträger ist …",
+   "notiz": "Zum Schluss (2 Min.): Ampel + ein Satz. Am Beamer nur die Balken, die Sätze mit Namen siehst nur du am Handy."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/m7_welten.jpg",
+   "dim": 0.35,
+   "titel": "Mission geschafft!",
+   "unter": "+ Verkehrsmittel  + Verkehrsträger  + Personen- und Güterverkehr",
+   "naechste": "Wie mobil sind wir wirklich?",
+   "notiz": "Ausblick: Mit dem Mobilitätstagebuch rechnen wir aus, wie viele Kilometer jeder pro Woche unterwegs ist."
+  }
+ ]
+}
