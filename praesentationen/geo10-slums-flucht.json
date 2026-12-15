@@ -1,0 +1,294 @@
+{
+ "titel": "Leben am Rand: Slums und Flucht",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/sf_titel.jpg",
+   "dim": 0.4,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Leben am Rand: Slums und Flucht",
+   "unter": "Probleme in Entwicklungsländern",
+   "notiz": "Neue Überschrift in den Hefter: „Leben am Rand: Slums und Flucht“. Rückblick in einem Satz: Letzte Stunde Probleme in Großstädten, Slum und Ghetto stehen schon im Heft. Heute: Wer landet im Slum, und warum kommen manche nie wieder heraus?"
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Leben am Rand · Einstieg",
+   "bild": "img/sf_lager.jpg",
+   "dim": 0.72,
+   "titel": "Beide verlassen ihr Zuhause",
+   "spalten": [
+    [
+     "Ravi, 18 (Indien)",
+     [
+      "zieht vom Dorf nach Mumbai",
+      "weil er Arbeit sucht",
+      "Verwandte sind schon dort"
+     ],
+     "teal"
+    ],
+    [
+     "Amal, 15 (Sudan)",
+     [
+      "läuft zu Fuß in den Tschad",
+      "weil ihr Dorf angezündet wurde",
+      "nimmt nur mit, was sie anhat"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Was ist der Unterschied?",
+   "notiz": "Ravi kennen die Schüler aus der Push-Pull-Stunde. Kurz vorlesen, 1 Minute Zuruf. Noch nicht auflösen. Dann: iPads raus, gleich wird abgestimmt."
+  },
+  {
+   "typ": "beitritt",
+   "bild": "img/sf_lager.jpg",
+   "dim": 0.78,
+   "kicker": "Leben am Rand",
+   "titel": "iPads raus!",
+   "unter": "QR-Code scannen und deinen Vornamen eingeben. Gleich kommt eine Frage.",
+   "notiz": "Die einzige Mitmach-Folie heute. Alle scannen und geben den Vornamen ein. Nicht auf alle warten."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Leben am Rand · Einstieg",
+   "bild": "img/sf_duerre.jpg",
+   "frage": "Ravi oder Amal: Wer von beiden hatte eine Wahl?",
+   "optionen": [
+    "Ravi",
+    "Amal",
+    "beide",
+    "keiner von beiden"
+   ],
+   "richtig": 0,
+   "notiz": "Jeder tippt am iPad. Klick = Auflösung: Ravi hatte eine Wahl (Push und Pull). Amal nicht, sie war in Lebensgefahr. Noch keine Fachbegriffe, die kommen nach dem Gruppenpuzzle. Danach: iPads weg, das war die einzige iPad-Folie heute."
+  },
+  {
+   "typ": "text",
+   "kicker": "Leben am Rand · Arbeitsphase",
+   "bild": "img/sf_kibera.jpg",
+   "dim": 0.8,
+   "titel": "Gruppenpuzzle: Vier Jugendliche erzählen",
+   "kasten": "iPads weg · Expertenkarte ziehen · Arbeitsblatt Aufgabe 1",
+   "chips": [
+    "A Priya · Indien",
+    "B Joseph · Kenia",
+    "C Amal · Sudan → Tschad",
+    "D Abdi · Somalia"
+   ],
+   "punkte": [
+    "Expertenphase (10 min): Alle mit der gleichen Karte setzen sich zusammen, lesen und füllen ihre Spalte.",
+    "Stammgruppe (10 min): Jeder erklärt seine Person in 2 Minuten. Die anderen füllen die Tabelle.",
+    "Danach gemeinsam Aufgabe 2."
+   ],
+   "notiz": "Stammgruppen à 4, jeder zieht eine Karte A–D. Tipp: Karte C und D für stärkere Leser, A für schwächere. Bei kleiner Klasse Partnerarbeit mit zwei Karten. Nächste Folie zeigt die Tabelle vom Arbeitsblatt."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Arbeitsblatt · Aufgabe 1",
+   "bild": "img/sf_ab_tabelle.jpg",
+   "fit": "cover",
+   "titel": "Fülle die Tabelle aus",
+   "notiz": "Tabelle vom Arbeitsblatt zur Orientierung stehen lassen, solange die Gruppen arbeiten."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Leben am Rand · Auswertung",
+   "bild": "img/slum.jpg",
+   "dim": 0.7,
+   "titel": "Wo leben die vier heute?",
+   "spalten": [
+    [
+     "Priya & Joseph",
+     [
+      "Slum in Mumbai (Indien) und Nairobi (Kenia)",
+      "Eltern kamen vom Land: keine Arbeit, schlechte Ernte",
+      "ein Raum für 6, Wasser kaufen, Schule abgebrochen"
+     ],
+     "teal"
+    ],
+    [
+     "Amal & Abdi",
+     [
+      "Flüchtlingslager im Tschad / Lager am Stadtrand in Somalia",
+      "Krieg, Dorf angezündet / Dürre, Hunger, Gewalt",
+      "Zelt oder Planen, zu wenig Essen, keine Schule"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Alle vier leben in großer Armut. Aber nur Priyas und Josephs Familien hatten eine Wahl.",
+   "notiz": "Gruppen nennen ihre Ergebnisse, Vergleich mit der Tabelle. Aufgabe 2b auflösen: freiwillig vs. gezwungen. Anknüpfen an die Einstiegsfrage."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Leben am Rand · Tafelbild",
+   "heft": true,
+   "bild": "img/sf_duerre.jpg",
+   "dim": 0.72,
+   "titel": "Migration oder Flucht?",
+   "spalten": [
+    [
+     "freiwillig → Migration",
+     [
+      "Push und Pull: Arbeit, bessere Zukunft",
+      "Priya, Joseph, Ravi",
+      "landen oft im Slum der Großstadt"
+     ],
+     "teal"
+    ],
+    [
+     "gezwungen → Flucht",
+     [
+      "Lebensgefahr: Krieg, Verfolgung, Hunger",
+      "über die Grenze: Flüchtling (Amal)",
+      "im eigenen Land: Binnenflüchtling (Abdi)"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Aus vielen Flüchtlingslagern werden mit der Zeit Slums.",
+   "notiz": "Tafelbild ins Heft. Begriffe erklären: Migrant (freiwillig), Flüchtling (muss weg, Lebensgefahr), Binnenflüchtling (flieht im eigenen Land). Aufgabe 2c auflösen: Amal = Flüchtling, Abdi = Binnenflüchtling."
+  },
+  {
+   "typ": "text",
+   "kicker": "Leben am Rand · Zahlen",
+   "bild": "img/sf_lager.jpg",
+   "dim": 0.72,
+   "titel": "Wie viele Menschen betrifft das?",
+   "chips": [
+    "jeder 4. Stadtbewohner lebt im Slum",
+    "1 von 70 Menschen ist auf der Flucht",
+    "die meisten fliehen im eigenen Land",
+    "65 % bleiben im Nachbarland"
+   ],
+   "nacheinander": true,
+   "fuss": "Die meisten Flüchtlinge leben in armen Ländern, nicht in Europa.",
+   "notiz": "Zahlen (UN-Bericht 2026, UNHCR Global Trends Juni 2026, gerundet): rund 1,16 Milliarden Menschen in Slums (2024), etwa jeder 4. Stadtbewohner. Ende 2025: 1 von 70 Menschen auf der Flucht, rund 42 Mio. Flüchtlinge und rund 69 Mio. Binnenflüchtlinge. 65 % der Flüchtlinge leben im Nachbarland, 68 % in Ländern mit niedrigem oder mittlerem Einkommen. Aufnahmeländer u. a. Kolumbien, Deutschland, Türkei, Uganda, Iran, Tschad, Pakistan. Zum Nachdenken: Der Tschad ist eines der ärmsten Länder der Welt und nimmt trotzdem sehr viele Menschen auf."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Arbeitsblatt · Aufgabe 3",
+   "bild": "img/sf_ab_faelle.jpg",
+   "fit": "cover",
+   "titel": "Migration oder Flucht? Kreuze an.",
+   "notiz": "Einzelarbeit, 2 Minuten. Nächste Folie = Lösung."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Aufgabe 3 · Lösung",
+   "bild": "img/sf_duerre.jpg",
+   "dim": 0.75,
+   "titel": "Migration oder Flucht?",
+   "spalten": [
+    [
+     "freiwillig (Migration)",
+     [
+      "a Lukas → Jena",
+      "c Ravi → Mumbai",
+      "e Ärztin → Deutschland",
+      "g Rentner → Spanien"
+     ],
+     "teal"
+    ],
+    [
+     "gezwungen (Flucht)",
+     [
+      "b Familie aus Syrien",
+      "d Journalist",
+      "f Mutter aus der Ukraine",
+      "h Hochwasser in Bangladesch"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Fall h: Wer vor Hochwasser oder Dürre fliehen muss, ist auch gezwungen.",
+   "notiz": "Zu h für Starke: Nach dem Völkerrecht (Genfer Flüchtlingskonvention) gelten Umwelt- und Klimaflüchtlinge nicht als Flüchtlinge, weil sie nicht verfolgt werden. Für uns reicht: gezwungen = Flucht."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Arbeitsblatt · Aufgabe 4",
+   "bild": "img/sf_ab_kreis.jpg",
+   "fit": "cover",
+   "titel": "Warum kommt man aus dem Slum so schwer heraus?",
+   "notiz": "Partnerarbeit, 5 Minuten: Kärtchen in die richtige Reihenfolge, Buchstaben in die Kästen. Kasten 1 ist vorgegeben. Danach Tafelbild auf der nächsten Folie Schritt für Schritt."
+  },
+  {
+   "typ": "kreislauf",
+   "kicker": "Leben am Rand · Tafelbild",
+   "heft": true,
+   "nacheinander": true,
+   "bild": "img/slum.jpg",
+   "mitte": "Teufelskreis der Armut",
+   "schritte": [
+    [
+     "Die Familie hat sehr wenig Geld.",
+     "teal"
+    ],
+    [
+     "Die Kinder arbeiten mit, statt zur Schule zu gehen.",
+     "teal"
+    ],
+    [
+     "Ohne Schulabschluss gibt es keine Ausbildung.",
+     "ora"
+    ],
+    [
+     "Man findet nur schlecht bezahlte Tagesjobs.",
+     "ora"
+    ],
+    [
+     "Kein Geld für Wohnung, sauberes Wasser und Arzt.",
+     "pink"
+    ],
+    [
+     "Man wird oft krank und kann nicht arbeiten.",
+     "pink"
+    ]
+   ],
+   "fuss": "Wer arm ist, bleibt arm, und seine Kinder oft auch.",
+   "notiz": "Jeder Klick bringt einen Schritt, die Schüler sagen vorher, was kommt (Vergleich mit dem AB: P K S J W R). Bezug: Priyas Bruder arbeitet statt Schule, Joseph hat die Schule abgebrochen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Leben am Rand · Ausweg",
+   "bild": "img/sf_kibera.jpg",
+   "dim": 0.72,
+   "titel": "Wo kann man den Kreis durchbrechen?",
+   "kasten": "Stell dir vor, du darfst Priyas Familie eine Sache schenken. Was hilft am längsten?",
+   "chips": [
+    "kostenlose Schule",
+    "sauberes Wasser und Toiletten",
+    "feste Arbeit mit Vertrag",
+    "Arzt für alle"
+   ],
+   "nacheinander": true,
+   "fuss": "Bildung ist der wichtigste Ausweg aus der Armut.",
+   "notiz": "Kurzer Zuruf (2 Minuten), dann Kärtchen per Klick. Ziel: Bildung durchbricht den Kreis am dauerhaftesten, weil die Kinder später besser verdienen. Ergänzung auf dem AB unter Aufgabe 4."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Leben am Rand",
+   "bild": "img/sf_titel.jpg",
+   "heft": true,
+   "farbe": "pink",
+   "punkte": [
+    "Ein Migrant verlässt seine Heimat freiwillig, weil er sich ein besseres Leben erhofft.",
+    "Ein Flüchtling muss seine Heimat verlassen, weil er dort in Lebensgefahr ist (z. B. Krieg, Verfolgung). Wer im eigenen Land flieht, ist ein Binnenflüchtling.",
+    "Die meisten Flüchtlinge bleiben in einem Nachbarland, oft in armen Ländern.",
+    "Im Slum leben viele im Teufelskreis der Armut: Wer arm ist, kann nicht zur Schule gehen, findet keine gute Arbeit und bleibt arm."
+   ],
+   "notiz": "Merksätze ins Heft (= AB Aufgabe 5). Falls die Zeit knapp ist: Aufgabe 4 und 5 als Hausaufgabe."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/sf_titel.jpg",
+   "dim": 0.35,
+   "titel": "Mission geschafft!",
+   "unter": "+ Slums  + Flucht  + Teufelskreis der Armut",
+   "naechste": "Flucht: Woher und wohin?",
+   "notiz": "Ausblick. Falls die nächste Stunde ein anderes Thema hat, einfach überspringen."
+  }
+ ]
+}
