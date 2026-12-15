@@ -39,38 +39,15 @@
     ]
    ],
    "kasten": "Was ist der Unterschied?",
-   "notiz": "Ravi kennen die Schüler aus der Push-Pull-Stunde. Kurz vorlesen, 1 Minute Zuruf. Noch nicht auflösen. Dann: iPads raus, gleich wird abgestimmt."
-  },
-  {
-   "typ": "beitritt",
-   "bild": "img/sf_lager.jpg",
-   "dim": 0.78,
-   "kicker": "Leben am Rand",
-   "titel": "iPads raus!",
-   "unter": "QR-Code scannen und deinen Vornamen eingeben. Gleich kommt eine Frage.",
-   "notiz": "Die einzige Mitmach-Folie heute. Alle scannen und geben den Vornamen ein. Nicht auf alle warten."
-  },
-  {
-   "typ": "abst",
-   "kicker": "Leben am Rand · Einstieg",
-   "bild": "img/sf_duerre.jpg",
-   "frage": "Ravi oder Amal: Wer von beiden hatte eine Wahl?",
-   "optionen": [
-    "Ravi",
-    "Amal",
-    "beide",
-    "keiner von beiden"
-   ],
-   "richtig": 0,
-   "notiz": "Jeder tippt am iPad. Klick = Auflösung: Ravi hatte eine Wahl (Push und Pull). Amal nicht, sie war in Lebensgefahr. Noch keine Fachbegriffe, die kommen nach dem Gruppenpuzzle. Danach: iPads weg, das war die einzige iPad-Folie heute."
+   "notiz": "Ravi kennen die Schüler aus der Push-Pull-Stunde. Kurz vorlesen, 1–2 Minuten Zuruf: Was ist der Unterschied? Wer hatte eine Wahl? (Ravi ja, Amal nicht, sie war in Lebensgefahr.) Noch keine Fachbegriffe, die kommen nach der Gruppenarbeit."
   },
   {
    "typ": "text",
    "kicker": "Leben am Rand · Arbeitsphase",
    "bild": "img/sf_kibera.jpg",
    "dim": 0.8,
-   "titel": "Gruppenpuzzle: Vier Jugendliche erzählen",
-   "kasten": "iPads weg · Expertenkarte ziehen · Arbeitsblatt Aufgabe 1",
+   "titel": "Gruppenarbeit: Vier Jugendliche erzählen",
+   "kasten": "4 Gruppen · jede Gruppe bekommt eine Karte · Arbeitsblatt Aufgabe 1",
    "chips": [
     "A Priya · Indien",
     "B Joseph · Kenia",
@@ -78,11 +55,11 @@
     "D Abdi · Somalia"
    ],
    "punkte": [
-    "Expertenphase (10 min): Alle mit der gleichen Karte setzen sich zusammen, lesen und füllen ihre Spalte.",
-    "Stammgruppe (10 min): Jeder erklärt seine Person in 2 Minuten. Die anderen füllen die Tabelle.",
-    "Danach gemeinsam Aufgabe 2."
+    "Lest eure Karte gemeinsam und füllt die Spalte eurer Person aus (10 min).",
+    "Jede Gruppe stellt ihre Person vor (je 2 min). Alle füllen die übrigen Spalten.",
+    "Danach: Aufgabe 2."
    ],
-   "notiz": "Stammgruppen à 4, jeder zieht eine Karte A–D. Tipp: Karte C und D für stärkere Leser, A für schwächere. Bei kleiner Klasse Partnerarbeit mit zwei Karten. Nächste Folie zeigt die Tabelle vom Arbeitsblatt."
+   "notiz": "4 Gruppen (bei großer Klasse 8, Karten doppelt). Tipp: Karte C und D für stärkere Gruppen, A für schwächere. Nächste Folie zeigt die Tabelle vom Arbeitsblatt."
   },
   {
    "typ": "bild",
