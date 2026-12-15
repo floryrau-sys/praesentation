@@ -1,5 +1,6 @@
 [
  {"id":"geo10-grossstadt","titel":"Flüsse-Check + Probleme in Großstädten","fach":"Geographie · Klasse 10","datum":"Di 15.12.","klassen":[10]},
  {"id":"geo7-oasen-gefahr","titel":"Oasen in Gefahr: Versalzung + Oasen früher und heute","fach":"Geographie · Klasse 7 und 8","datum":"Di 15.12.","klassen":[7,8]},
- {"id":"nut7-fortbewegung-mobilitaet","titel":"Fortbewegung und Mobilität: Was ist der Unterschied?","fach":"Natur und Technik · Klasse 7","klassen":[7]}
+ {"id":"nut7-fortbewegung-mobilitaet","titel":"Stunde 1: Fortbewegung und Mobilität","fach":"Natur und Technik · Klasse 7","klassen":[7]},
+ {"id":"nut7-verkehrsmittel-verkehrstraeger","titel":"Stunde 2: Verkehrsmittel und Verkehrsträger","fach":"Natur und Technik · Klasse 7","klassen":[7]}
 ]
