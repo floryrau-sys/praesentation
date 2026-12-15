@@ -10,11 +10,11 @@
    "heft": true,
    "titel": "Leben am Rand: Slums und Flucht",
    "unter": "Probleme in Entwicklungsländern",
-   "notiz": "Neue Überschrift in den Hefter: „Leben am Rand: Slums und Flucht“. Rückblick in einem Satz: Letzte Stunde Probleme in Großstädten, Slum und Ghetto stehen schon im Heft. Heute: Wer landet im Slum, und warum kommen manche nie wieder heraus?"
+   "notiz": "Neue Überschrift ins Heft: „Leben am Rand: Slums und Flucht“. Rückblick: Letzte Stunde Probleme in Großstädten, Slum und Ghetto stehen schon im Heft. Heute: Wer landet im Slum, und warum kommen manche nie wieder heraus? Heute kein Arbeitsblatt, alles kommt ins Heft."
   },
   {
    "typ": "vergleich",
-   "kicker": "Leben am Rand · Einstieg",
+   "kicker": "Einstieg",
    "bild": "img/sf_lager.jpg",
    "dim": 0.72,
    "titel": "Beide verlassen ihr Zuhause",
@@ -38,40 +38,101 @@
      "pink"
     ]
    ],
-   "kasten": "Was ist der Unterschied?",
-   "notiz": "Ravi kennen die Schüler aus der Push-Pull-Stunde. Kurz vorlesen, 1–2 Minuten Zuruf: Was ist der Unterschied? Wer hatte eine Wahl? (Ravi ja, Amal nicht, sie war in Lebensgefahr.) Noch keine Fachbegriffe, die kommen nach der Gruppenarbeit."
+   "kasten": "Was ist der Unterschied? Wer hatte eine Wahl?",
+   "notiz": "Ravi kennen die Schüler aus der Push-Pull-Stunde. 1–2 Minuten Zuruf. Ravi hatte eine Wahl, Amal nicht, sie war in Lebensgefahr. Noch keine Fachbegriffe."
   },
   {
    "typ": "text",
-   "kicker": "Leben am Rand · Arbeitsphase",
+   "kicker": "Heftauftrag",
+   "heft": true,
    "bild": "img/sf_kibera.jpg",
    "dim": 0.8,
-   "titel": "Gruppenarbeit: Vier Jugendliche erzählen",
-   "kasten": "4 Gruppen · jede Gruppe bekommt eine Karte · Arbeitsblatt Aufgabe 1",
+   "titel": "Vier Jugendliche erzählen",
+   "kasten": "Lege im Heft eine Tabelle an. Die vier Namen kommen untereinander in die erste Spalte.",
    "chips": [
-    "A Priya · Indien",
-    "B Joseph · Kenia",
-    "C Amal · Sudan → Tschad",
-    "D Abdi · Somalia"
+    "Name",
+    "Wo lebt er/sie heute?",
+    "Warum weg?",
+    "freiwillig oder gezwungen?"
    ],
    "punkte": [
-    "Lest eure Karte gemeinsam und füllt die Spalte eurer Person aus (10 min).",
-    "Jede Gruppe stellt ihre Person vor (je 2 min). Alle füllen die übrigen Spalten.",
-    "Danach: Aufgabe 2."
+    "Gleich lesen wir vier Geschichten.",
+    "Partnerarbeit: Nach jeder Geschichte füllt ihr zu zweit die Zeile aus (2 Minuten)."
    ],
-   "notiz": "4 Gruppen (bei großer Klasse 8, Karten doppelt). Tipp: Karte C und D für stärkere Gruppen, A für schwächere. Nächste Folie zeigt die Tabelle vom Arbeitsblatt."
+   "notiz": "Tabelle mit 4 Spalten wie auf den Kärtchen, 4 Zeilen (Priya, Joseph, Amal, Abdi). Kurz an der Tafel vormachen. Danach jede Geschichte vorlesen lassen (ein Schüler liest), dann 2 Minuten Partnerarbeit."
   },
   {
-   "typ": "bild",
-   "kicker": "Arbeitsblatt · Aufgabe 1",
-   "bild": "img/sf_ab_tabelle.jpg",
-   "fit": "cover",
-   "titel": "Fülle die Tabelle aus",
-   "notiz": "Tabelle vom Arbeitsblatt zur Orientierung stehen lassen, solange die Gruppen arbeiten."
+   "typ": "text",
+   "kicker": "Geschichte A · Dharavi in Mumbai (Indien)",
+   "bild": "img/slum.jpg",
+   "dim": 0.8,
+   "titel": "Priya, 16",
+   "punkte": [
+    "Meine Eltern kamen vor 15 Jahren aus einem Dorf, weil es dort keine Arbeit gab.",
+    "Wir sind sechs Personen in einem einzigen Raum.",
+    "Wasser gibt es nur morgens zwei Stunden aus einem Hahn in der Gasse.",
+    "Eine Toilette teilen sich viele Familien.",
+    "Mein Vater sortiert Plastikmüll, zwölf Stunden am Tag, ohne Vertrag.",
+    "Mein kleiner Bruder (12) hilft ihm, statt zur Schule zu gehen."
+   ],
+   "fuss": "„Im Slum sind die Leute nicht faul. Hier arbeiten alle, sogar die Kinder.“",
+   "notiz": "Ein Schüler liest vor. Danach 2 Minuten Partnerarbeit: Zeile für Priya in der Tabelle ausfüllen. Kurz nachfragen: freiwillig oder gezwungen?"
+  },
+  {
+   "typ": "text",
+   "kicker": "Geschichte B · Kibera in Nairobi (Kenia)",
+   "bild": "img/sf_kibera.jpg",
+   "dim": 0.8,
+   "titel": "Joseph, 17",
+   "punkte": [
+    "Meine Eltern zogen vom Land in die Hauptstadt, weil die Ernte immer schlechter wurde.",
+    "Unsere Hütte ist aus Lehm und Wellblech.",
+    "Wasser kaufen wir in Kanistern, teurer als in den reichen Vierteln.",
+    "Abwasser und Müll landen im Bach, viele Kinder bekommen Durchfall.",
+    "Für die Schule fehlte das Geld, mit 15 habe ich aufgehört.",
+    "Jetzt mache ich Tagesjobs auf dem Bau."
+   ],
+   "fuss": "„Ohne Abschluss bekomme ich keine richtige Arbeit.“",
+   "notiz": "Ein Schüler liest vor. Danach 2 Minuten Partnerarbeit: Zeile für Joseph in der Tabelle ausfüllen. Kurz nachfragen: freiwillig oder gezwungen?"
+  },
+  {
+   "typ": "text",
+   "kicker": "Geschichte C · Flüchtlingslager im Tschad",
+   "bild": "img/sf_lager.jpg",
+   "dim": 0.8,
+   "titel": "Amal, 15",
+   "punkte": [
+    "Ich komme aus Darfur im Sudan, dort ist seit 2023 Krieg.",
+    "Eines Nachts haben bewaffnete Männer unser Dorf angezündet, mein Vater ist seitdem verschwunden.",
+    "Wir sind sofort losgelaufen, mehrere Tage zu Fuß, bis über die Grenze in den Tschad.",
+    "Jetzt leben wir in einem Zelt.",
+    "Essen bekommen wir von Hilfsorganisationen, es reicht oft nicht.",
+    "In der Zeltschule sind 80 Kinder in einer Klasse."
+   ],
+   "fuss": "„Ich möchte nach Hause. Aber dort ist Krieg.“",
+   "notiz": "Ein Schüler liest vor. Danach 2 Minuten Partnerarbeit: Zeile für Amal in der Tabelle ausfüllen. Kurz nachfragen: freiwillig oder gezwungen?"
+  },
+  {
+   "typ": "text",
+   "kicker": "Geschichte D · Lager am Stadtrand von Baidoa (Somalia)",
+   "bild": "img/sf_duerre.jpg",
+   "dim": 0.8,
+   "titel": "Abdi, 14",
+   "punkte": [
+    "Wir hatten Ziegen und Kamele.",
+    "Dann fiel mehrere Jahre der Regen aus, die Tiere sind verdurstet.",
+    "Wir hatten Hunger, dazu kamen bewaffnete Gruppen.",
+    "Wir mussten in die Stadt fliehen, Somalia haben wir aber nicht verlassen.",
+    "Jetzt wohnen wir in einer Hütte aus Ästen und Planen.",
+    "Aus dem Lager wird langsam ein Slum.",
+    "Ich sammle Plastikflaschen, zur Schule gehe ich nicht."
+   ],
+   "fuss": "„Auf dem Land hätten wir nicht überlebt.“",
+   "notiz": "Ein Schüler liest vor. Danach 2 Minuten Partnerarbeit: Zeile für Abdi in der Tabelle ausfüllen. Kurz nachfragen: freiwillig oder gezwungen?"
   },
   {
    "typ": "vergleich",
-   "kicker": "Leben am Rand · Auswertung",
+   "kicker": "Lösung Tabelle",
    "bild": "img/slum.jpg",
    "dim": 0.7,
    "titel": "Wo leben die vier heute?",
@@ -81,7 +142,7 @@
      [
       "Slum in Mumbai (Indien) und Nairobi (Kenia)",
       "Eltern kamen vom Land: keine Arbeit, schlechte Ernte",
-      "ein Raum für 6, Wasser kaufen, Schule abgebrochen"
+      "freiwillig"
      ],
      "teal"
     ],
@@ -90,17 +151,17 @@
      [
       "Flüchtlingslager im Tschad / Lager am Stadtrand in Somalia",
       "Krieg, Dorf angezündet / Dürre, Hunger, Gewalt",
-      "Zelt oder Planen, zu wenig Essen, keine Schule"
+      "gezwungen"
      ],
      "pink"
     ]
    ],
    "kasten": "Alle vier leben in großer Armut. Aber nur Priyas und Josephs Familien hatten eine Wahl.",
-   "notiz": "Gruppen nennen ihre Ergebnisse, Vergleich mit der Tabelle. Aufgabe 2b auflösen: freiwillig vs. gezwungen. Anknüpfen an die Einstiegsfrage."
+   "notiz": "Vergleich mit den Tabellen im Heft. Wer etwas anders hat, verbessert."
   },
   {
    "typ": "vergleich",
-   "kicker": "Leben am Rand · Tafelbild",
+   "kicker": "Tafelbild",
    "heft": true,
    "bild": "img/sf_duerre.jpg",
    "dim": 0.72,
@@ -126,11 +187,11 @@
     ]
    ],
    "kasten": "Aus vielen Flüchtlingslagern werden mit der Zeit Slums.",
-   "notiz": "Tafelbild ins Heft. Begriffe erklären: Migrant (freiwillig), Flüchtling (muss weg, Lebensgefahr), Binnenflüchtling (flieht im eigenen Land). Aufgabe 2c auflösen: Amal = Flüchtling, Abdi = Binnenflüchtling."
+   "notiz": "Tafelbild ins Heft. Begriffe erklären: Migrant (freiwillig), Flüchtling (muss weg, Lebensgefahr), Binnenflüchtling (flieht im eigenen Land)."
   },
   {
    "typ": "text",
-   "kicker": "Leben am Rand · Zahlen",
+   "kicker": "Zahlen",
    "bild": "img/sf_lager.jpg",
    "dim": 0.72,
    "titel": "Wie viele Menschen betrifft das?",
@@ -142,19 +203,29 @@
    ],
    "nacheinander": true,
    "fuss": "Die meisten Flüchtlinge leben in armen Ländern, nicht in Europa.",
-   "notiz": "Zahlen (UN-Bericht 2026, UNHCR Global Trends Juni 2026, gerundet): rund 1,16 Milliarden Menschen in Slums (2024), etwa jeder 4. Stadtbewohner. Ende 2025: 1 von 70 Menschen auf der Flucht, rund 42 Mio. Flüchtlinge und rund 69 Mio. Binnenflüchtlinge. 65 % der Flüchtlinge leben im Nachbarland, 68 % in Ländern mit niedrigem oder mittlerem Einkommen. Aufnahmeländer u. a. Kolumbien, Deutschland, Türkei, Uganda, Iran, Tschad, Pakistan. Zum Nachdenken: Der Tschad ist eines der ärmsten Länder der Welt und nimmt trotzdem sehr viele Menschen auf."
+   "notiz": "Zahlen (UN-Bericht 2026, UNHCR Global Trends Juni 2026, gerundet): rund 1,16 Milliarden Menschen in Slums (2024), etwa jeder 4. Stadtbewohner. Ende 2025: 1 von 70 Menschen auf der Flucht, rund 42 Mio. Flüchtlinge und rund 69 Mio. Binnenflüchtlinge. 65 % der Flüchtlinge leben im Nachbarland, 68 % in Ländern mit niedrigem oder mittlerem Einkommen. Aufnahmeländer u. a. Kolumbien, Deutschland, Türkei, Uganda, Iran, Tschad, Pakistan. Der Tschad ist eines der ärmsten Länder der Welt und nimmt trotzdem sehr viele Menschen auf."
   },
   {
-   "typ": "bild",
-   "kicker": "Arbeitsblatt · Aufgabe 3",
-   "bild": "img/sf_ab_faelle.jpg",
-   "fit": "cover",
-   "titel": "Migration oder Flucht? Kreuze an.",
-   "notiz": "Einzelarbeit, 2 Minuten. Nächste Folie = Lösung."
+   "typ": "text",
+   "kicker": "Partnerarbeit · Heft",
+   "bild": "img/sf_duerre.jpg",
+   "dim": 0.82,
+   "titel": "Ins Heft: freiwillig oder gezwungen?",
+   "punkte": [
+    "a  Lukas zieht für seine Ausbildung nach Jena.",
+    "b  Eine Familie flieht vor Bomben aus Syrien.",
+    "c  Ravi zieht nach Mumbai, weil er Arbeit sucht.",
+    "d  Ein Journalist wird verfolgt und flieht.",
+    "e  Eine Ärztin aus Polen nimmt eine Stelle in Erfurt an.",
+    "f  Eine Mutter flieht vor dem Krieg aus der Ukraine.",
+    "g  Rentner ziehen nach Spanien, weil es wärmer ist.",
+    "h  Hochwasser zerstört ein Dorf, alle müssen sofort weg."
+   ],
+   "notiz": "Partnerarbeit, 3 Minuten. Nur Buchstaben ins Heft, nicht abschreiben. Nächste Folie = Lösung."
   },
   {
    "typ": "vergleich",
-   "kicker": "Aufgabe 3 · Lösung",
+   "kicker": "Lösung",
    "bild": "img/sf_duerre.jpg",
    "dim": 0.75,
    "titel": "Migration oder Flucht?",
@@ -164,7 +235,7 @@
      [
       "a Lukas → Jena",
       "c Ravi → Mumbai",
-      "e Ärztin → Deutschland",
+      "e Ärztin → Erfurt",
       "g Rentner → Spanien"
      ],
      "teal"
@@ -184,16 +255,25 @@
    "notiz": "Zu h für Starke: Nach dem Völkerrecht (Genfer Flüchtlingskonvention) gelten Umwelt- und Klimaflüchtlinge nicht als Flüchtlinge, weil sie nicht verfolgt werden. Für uns reicht: gezwungen = Flucht."
   },
   {
-   "typ": "bild",
-   "kicker": "Arbeitsblatt · Aufgabe 4",
-   "bild": "img/sf_ab_kreis.jpg",
-   "fit": "cover",
+   "typ": "text",
+   "kicker": "Partnerarbeit · Denk mal!",
+   "bild": "img/slum.jpg",
+   "dim": 0.82,
    "titel": "Warum kommt man aus dem Slum so schwer heraus?",
-   "notiz": "Partnerarbeit, 5 Minuten: Kärtchen in die richtige Reihenfolge, Buchstaben in die Kästen. Kasten 1 ist vorgegeben. Danach Tafelbild auf der nächsten Folie Schritt für Schritt."
+   "kasten": "Bringt die sechs Kärtchen in die richtige Reihenfolge. Es ist ein Kreis! Kärtchen P ist der Anfang.",
+   "chips": [
+    "S  Ohne Schulabschluss keine Ausbildung",
+    "R  Man wird oft krank und kann nicht arbeiten",
+    "P  Die Familie hat sehr wenig Geld",
+    "W  Kein Geld für Wohnung, Wasser und Arzt",
+    "K  Die Kinder arbeiten statt Schule",
+    "J  Nur schlecht bezahlte Tagesjobs"
+   ],
+   "notiz": "Partnerarbeit, 3 Minuten. Nur die Buchstabenfolge auf einen Zettel oder ins Heft (Lösung: P K S J W R). Bezug: Priyas Bruder arbeitet statt Schule, Joseph hat die Schule abgebrochen. Danach Tafelbild auf der nächsten Folie."
   },
   {
    "typ": "kreislauf",
-   "kicker": "Leben am Rand · Tafelbild",
+   "kicker": "Tafelbild",
    "heft": true,
    "nacheinander": true,
    "bild": "img/slum.jpg",
@@ -225,11 +305,11 @@
     ]
    ],
    "fuss": "Wer arm ist, bleibt arm, und seine Kinder oft auch.",
-   "notiz": "Jeder Klick bringt einen Schritt, die Schüler sagen vorher, was kommt (Vergleich mit dem AB: P K S J W R). Bezug: Priyas Bruder arbeitet statt Schule, Joseph hat die Schule abgebrochen."
+   "notiz": "Jeder Klick bringt einen Schritt, die Paare sagen vorher, was kommt. Kreis ins Heft zeichnen (darf kurz sein: Stichworte)."
   },
   {
    "typ": "text",
-   "kicker": "Leben am Rand · Ausweg",
+   "kicker": "Ausweg",
    "bild": "img/sf_kibera.jpg",
    "dim": 0.72,
    "titel": "Wo kann man den Kreis durchbrechen?",
@@ -242,7 +322,7 @@
    ],
    "nacheinander": true,
    "fuss": "Bildung ist der wichtigste Ausweg aus der Armut.",
-   "notiz": "Kurzer Zuruf (2 Minuten), dann Kärtchen per Klick. Ziel: Bildung durchbricht den Kreis am dauerhaftesten, weil die Kinder später besser verdienen. Ergänzung auf dem AB unter Aufgabe 4."
+   "notiz": "Kurzer Zuruf (2 Minuten), dann Kärtchen per Klick. Ziel: Bildung durchbricht den Kreis am dauerhaftesten. Satz ‚Ausweg: Bildung‘ unter den Kreis ins Heft."
   },
   {
    "typ": "merke",
@@ -256,7 +336,7 @@
     "Die meisten Flüchtlinge bleiben in einem Nachbarland, oft in armen Ländern.",
     "Im Slum leben viele im Teufelskreis der Armut: Wer arm ist, kann nicht zur Schule gehen, findet keine gute Arbeit und bleibt arm."
    ],
-   "notiz": "Merksätze ins Heft (= AB Aufgabe 5). Falls die Zeit knapp ist: Aufgabe 4 und 5 als Hausaufgabe."
+   "notiz": "Merksätze ins Heft."
   },
   {
    "typ": "ende",
