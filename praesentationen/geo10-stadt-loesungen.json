@@ -1,0 +1,204 @@
+{
+ "titel": "Wie wird die Stadt besser? Lösungen",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/st_seilbahn.svg",
+   "dim": 0.5,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Wie wird die Stadt besser?",
+   "unter": "Lösungen für Probleme in Großstädten",
+   "notiz": "Neue Überschrift ins Heft: „Wie wird die Stadt besser?“. Wir kennen jetzt viele Probleme (Slums, Stau, Smog, Wassermangel). Heute schauen wir, was Städte dagegen tun, an echten Beispielen."
+  },
+  {
+   "typ": "beitritt",
+   "bild": "img/mumbai.jpg",
+   "dim": 0.78,
+   "kicker": "Wie wird die Stadt besser? · Einstieg",
+   "titel": "iPads raus!",
+   "unter": "QR-Code scannen und Vornamen eingeben. Gleich bist du Bürgermeister.",
+   "notiz": "Alle scannen den QR-Code und geben den Vornamen ein."
+  },
+  {
+   "typ": "wolke",
+   "kicker": "Wie wird die Stadt besser? · Einstieg",
+   "bild": "img/mumbai.jpg",
+   "frage": "Du bist Bürgermeister von Mumbai. Was machst du als Erstes?",
+   "max": 2,
+   "notiz": "Jeder schickt bis zu 2 Ideen. Freigeben am Handy. Danach sortieren: Welche Ideen helfen gegen Slums, welche gegen Stau, welche gegen Dreck? Die Ideen kommen in der Stunde wieder."
+  },
+  {
+   "typ": "text",
+   "kicker": "Wie wird die Stadt besser? · Rückblick",
+   "bild": "img/slum.jpg",
+   "dim": 0.82,
+   "titel": "Diese Probleme kennen wir schon",
+   "chips": [
+    "Slums",
+    "kein sauberes Wasser",
+    "Stau",
+    "Smog",
+    "Müll",
+    "keine Arbeit"
+   ],
+   "kasten": "Heute: vier Städte, die etwas dagegen tun. Ihr notiert im Heft immer: Stadt · Problem · Lösung.",
+   "notiz": "Kurz die Probleme aus der Stunde „Probleme in Großstädten“ wiederholen. Heftauftrag ansagen: Tabelle mit drei Spalten Stadt · Problem · Lösung, vier Zeilen."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Wie wird die Stadt besser? · Was würdest du tun?",
+   "bild": "img/slum.jpg",
+   "frage": "Ein Slum wächst immer weiter. Was ist besser?",
+   "optionen": [
+    "Abreißen und die Menschen wegschicken",
+    "Bleiben lassen und verbessern (Wasser, Toiletten, Wege)",
+    "Nichts tun"
+   ],
+   "notiz": "Keine richtige Antwort vorgegeben, erst abstimmen, dann begründen lassen. Abreißen klingt einfach, aber: Wohin sollen die Menschen? Sie bauen am nächsten Tag woanders neue Hütten. Arbeit und Schule sind in der Nähe. Darum setzen viele Städte heute auf Verbessern. Das zeigt die nächste Folie."
+  },
+  {
+   "typ": "text",
+   "kicker": "Wie wird die Stadt besser? · Beispiel 1: Rio de Janeiro (Brasilien)",
+   "bild": "img/slum.jpg",
+   "dim": 0.82,
+   "titel": "Die Favela wird verbessert",
+   "kasten": "Problem: Hunderttausende leben in Favelas ohne Wasser, Abwasser und richtige Wege.",
+   "punkte": [
+    "Die Stadt baut Wasserleitungen, Abwasserkanäle und Toiletten.",
+    "Wege werden befestigt, es gibt Straßenlicht, Kitas und Sportplätze.",
+    "Die Menschen dürfen bleiben und reparieren ihre Häuser selbst."
+   ],
+   "fuss": "Lösung: Slum verbessern statt abreißen.",
+   "nacheinander": true,
+   "notiz": "Programm „Favela-Bairro“ (ab 1994, „aus der Favela wird ein Stadtviertel“). Ins Heft: Rio de Janeiro · Slums ohne Wasser und Wege · Slum verbessern statt abreißen. Ähnliches gibt es in Indien (Toiletten-Programm)."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Wie wird die Stadt besser? · Beispiel 2: Medellín (Kolumbien)",
+   "bild": "img/st_seilbahn.svg",
+   "fit": "contain",
+   "titel": "Mit der Seilbahn zur Arbeit",
+   "notiz": "Bild erst wirken lassen: Was ist das? Eine Seilbahn wie im Skigebiet, aber mitten in der Stadt. Die armen Viertel liegen in Medellín oben an steilen Hängen, Busse kommen kaum hinauf."
+  },
+  {
+   "typ": "text",
+   "kicker": "Wie wird die Stadt besser? · Beispiel 2: Medellín (Kolumbien)",
+   "bild": "img/st_seilbahn.svg",
+   "dim": 0.84,
+   "titel": "Die Seilbahn verbindet Arm und Reich",
+   "kasten": "Problem: Die armen Viertel liegen weit oben am Hang. Der Weg zur Arbeit in der Stadt dauert sehr lange.",
+   "punkte": [
+    "Seit 2004 fährt eine Seilbahn vom Hang hinunter zur U-Bahn.",
+    "Sie zählt wie ein Bus, ein Fahrschein für alles.",
+    "Die Menschen kommen viel schneller zur Arbeit und zur Schule.",
+    "An den Stationen entstanden Bibliotheken, Parks und Läden."
+   ],
+   "fuss": "Lösung: Bus und Bahn auch für die armen Viertel.",
+   "nacheinander": true,
+   "notiz": "Metrocable, erste Linie 2004. Ins Heft: Medellín · lange Wege aus den Hang-Vierteln · Seilbahn verbindet die Viertel mit der Stadt."
+  },
+  {
+   "typ": "text",
+   "kicker": "Wie wird die Stadt besser? · Beispiel 3: Curitiba (Brasilien)",
+   "bild": "img/mumbai.jpg",
+   "dim": 0.84,
+   "titel": "Der Bus, der wie eine U-Bahn fährt",
+   "kasten": "Problem: Zu viele Autos, Stau und Abgase. Eine U-Bahn ist viel zu teuer.",
+   "punkte": [
+    "Die Busse haben eigene Spuren, sie stehen nie im Stau.",
+    "Man bezahlt vorher in einer Röhren-Haltestelle, dann geht das Einsteigen schnell.",
+    "Lange Gelenkbusse fahren alle paar Minuten.",
+    "Viele lassen deshalb das Auto stehen."
+   ],
+   "fuss": "Lösung: schneller, billiger Bus statt Auto.",
+   "nacheinander": true,
+   "notiz": "Curitiba hat das Schnellbus-System schon ab 1974 aufgebaut, viele Städte haben es kopiert (z. B. Bogotá, Lagos). Ins Heft: Curitiba · Stau und Abgase · Schnellbusse auf eigenen Spuren."
+  },
+  {
+   "typ": "text",
+   "kicker": "Wie wird die Stadt besser? · Beispiel 4: Kopenhagen (Dänemark)",
+   "bild": "img/st_europa.svg",
+   "dim": 0.84,
+   "titel": "Die Fahrradstadt",
+   "kasten": "Problem: Lärm, Abgase und zu wenig Platz für Autos.",
+   "punkte": [
+    "Breite Radwege, getrennt von den Autos, und eigene Fahrrad-Brücken.",
+    "Ampeln sind so geschaltet, dass Radfahrer grüne Welle haben.",
+    "Fast die Hälfte fährt mit dem Rad zur Arbeit oder Schule.",
+    "Mehr Parks und Grün in der Stadt."
+   ],
+   "fuss": "Lösung: Fahrrad und Grün statt Auto.",
+   "nacheinander": true,
+   "notiz": "Kopenhagen als europäisches Beispiel, das zeigt: Auch reiche Städte haben Probleme (Stau, Luft). Ins Heft: Kopenhagen · Lärm, Abgase · Radwege und Parks. Fachwort, falls jemand fragt: nachhaltige Stadt = Stadt, die auch für die Kinder und Enkel noch gut ist."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Wie wird die Stadt besser? · Lösung Heft",
+   "heft": true,
+   "titel": "Ins Heft: Probleme und Lösungen",
+   "spalten": [
+    [
+     "Problem",
+     [
+      "Rio: Slums ohne Wasser und Wege",
+      "Medellín: lange Wege aus den Hang-Vierteln",
+      "Curitiba: Stau und Abgase",
+      "Kopenhagen: Lärm und Abgase"
+     ],
+     "pink"
+    ],
+    [
+     "Lösung",
+     [
+      "Slum verbessern statt abreißen",
+      "Seilbahn verbindet mit der Stadt",
+      "Schnellbusse auf eigenen Spuren",
+      "Radwege und mehr Grün"
+     ],
+     "teal"
+    ]
+   ],
+   "notiz": "Mit der eigenen Tabelle vergleichen, Fehlendes ergänzen. Zurück zur Wortwolke: Welche eurer Bürgermeister-Ideen tauchen hier auf?"
+  },
+  {
+   "typ": "text",
+   "kicker": "Wie wird die Stadt besser? · Partnerarbeit",
+   "bild": "img/st_europa.svg",
+   "dim": 0.84,
+   "titel": "Und in Schleiz?",
+   "kasten": "Partnerarbeit (3 Minuten): Was würdet ihr in Schleiz besser machen? Schreibt zwei Ideen auf.",
+   "chips": [
+    "Bus und Bahn",
+    "Radwege",
+    "Grün und Parks",
+    "Wohnungen",
+    "Treffpunkte für Jugendliche"
+   ],
+   "notiz": "Die Chips sind nur Anregungen. 3 Minuten, dann 3–4 Paare vorlesen lassen. Rückbezug Push/Pull: Wenn Schleiz attraktiver ist, ziehen weniger Junge weg."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Wie wird die Stadt besser?",
+   "bild": "img/st_seilbahn.svg",
+   "heft": true,
+   "farbe": "teal",
+   "punkte": [
+    "Städte können ihre Probleme lösen, wenn sie für alle Bewohner planen, auch für die Armen.",
+    "Slums werden heute oft verbessert statt abgerissen: Wasser, Toiletten, Wege und Strom.",
+    "Gegen Stau und Abgase helfen Bus und Bahn, Radwege und mehr Grün in der Stadt."
+   ],
+   "notiz": "Drei Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/st_seilbahn.svg",
+   "dim": 0.4,
+   "titel": "Mission geschafft!",
+   "unter": "+ Lösungen für Großstädte",
+   "naechste": "Abschluss: Verstädterung, alles zusammen",
+   "notiz": "Ausblick: Nächste Stunde wiederholen wir das ganze Thema, auch als Vorbereitung für die mündliche Prüfung."
+  }
+ ]
+}
