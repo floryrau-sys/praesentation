@@ -15,7 +15,6 @@
   {
    "typ": "abst",
    "kicker": "Einstieg",
-   "bild": "img/mw_hafen.jpg",
    "frage": "Dein Handy wurde in China gebaut. Wie kam es höchstwahrscheinlich nach Deutschland?",
    "optionen": [
     "Flugzeug",
@@ -43,20 +42,12 @@
    "notiz": "400 m = 4 Fußballfelder hintereinander. Ein Container (12 m) passt auf Schiff, Zug und Lkw, ohne umzupacken. Der Transport einer Jeans von China nach Deutschland kostet nur wenige Cent, deshalb lohnt sich Herstellung in Asien. Hinweis auf die Global-City-/Industrialisierungsstunden: so hängt die Welt zusammen."
   },
   {
-   "typ": "karte",
+   "typ": "bild",
    "kicker": "Wichtige Seewege",
-   "titel": "Nadelöhre des Welthandels",
    "bild": "img/d_handel.jpg",
-   "farbe": "pink",
-   "liste": [
-    "1 Suezkanal",
-    "2 Bab al-Mandab",
-    "3 Straße von Malakka",
-    "4 Straße von Hormus",
-    "5 Panamakanal",
-    "6 Straße von Gibraltar"
-   ],
-   "notiz": "Rote Linie: Weg Shanghai–Rotterdam durch den Suezkanal. Gestrichelt: Umweg um Afrika (Kap der Guten Hoffnung). Blau: über den Pazifik und durch den Panamakanal nach New York. Orange: über den Atlantik. Hormus (4): Ausgang des Persischen Golfs, hier fahren die Öltanker. Klick = Namen. Die Namen der Meerengen müssen nicht für die Prüfung gelernt werden."
+   "fit": "contain",
+   "titel": "",
+   "notiz": "Rote Linie: Weg Shanghai–Rotterdam durch den Suezkanal. Gestrichelt: Umweg um Afrika (Kap der Guten Hoffnung). Blau: über den Pazifik und durch den Panamakanal nach New York. Orange: über den Atlantik. Straße von Hormus: Ausgang des Persischen Golfs, hier fahren die Öltanker. Atlas: die Meerengen suchen lassen. Die Namen der Meerengen müssen nicht für die Prüfung gelernt werden."
   },
   {
    "typ": "vergleich",
@@ -130,7 +121,7 @@
     "Viele Reedereien schicken ihre Schiffe seitdem um ganz Afrika herum."
    ],
    "nacheinander": true,
-   "notiz": "Bild: Ein Schiff so lang wie 4 Fußballfelder, quer im Kanal. Huthi-Angriffe am Bab al-Mandab (2 auf der Karte). Überleitung: Was bedeutet das für uns in Schleiz?"
+   "notiz": "Bild: Ein Schiff so lang wie 4 Fußballfelder, quer im Kanal. Huthi-Angriffe am Bab al-Mandab (Karte von vorhin). Überleitung: Was bedeutet das für uns in Schleiz?"
   },
   {
    "typ": "text",

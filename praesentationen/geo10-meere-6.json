@@ -186,13 +186,9 @@
    "typ": "karte",
    "kicker": "Topo-Check",
    "titel": "Wer kennt sie noch?",
-   "bild": "img/m_nebenmeere.jpg",
+   "bild": "img/m_nm_asien.jpg",
    "farbe": "pink",
    "liste": [
-    "6 Karibisches Meer",
-    "7 Golf von Mexiko",
-    "8 Hudson Bay",
-    "9 Labradorsee",
     "10 Beringmeer",
     "11 Japanisches Meer",
     "12 Südchinesisches Meer",
@@ -202,7 +198,24 @@
     "16 Rotes Meer",
     "17 Tasmansee"
    ],
-   "notiz": "Schnelle Abfrage: Nummer nennen, Schüler antworten, Klick zeigt alle Namen. Optional danach die Europa-Karte aus Stunde 1."
+   "notiz": "Schnelle Abfrage: Nummer nennen, Schüler antworten, Klick zeigt alle Namen."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Topo-Check",
+   "titel": "Und in Europa?",
+   "bild": "img/m_europa.jpg",
+   "farbe": "ora",
+   "liste": [
+    "18 Europäisches Nordmeer",
+    "19 Nordsee",
+    "20 Ostsee",
+    "21 Mittelmeer",
+    "22 Adriatisches Meer",
+    "23 Ägäisches Meer",
+    "24 Schwarzes Meer"
+   ],
+   "notiz": "Schnelle Abfrage wie eben. Hinweis: Alle Meere 1–24 sind Prüfungsstoff."
   },
   {
    "typ": "merke",

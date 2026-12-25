@@ -15,7 +15,6 @@
   {
    "typ": "abst",
    "kicker": "Einstieg",
-   "bild": "img/mw_fisch.jpg",
    "frage": "Wie oft isst du Fisch? (auch Fischstäbchen, Thunfisch-Pizza, Sushi)",
    "optionen": [
     "fast nie",

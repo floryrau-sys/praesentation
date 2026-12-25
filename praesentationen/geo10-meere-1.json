@@ -15,7 +15,6 @@
   {
    "typ": "abst",
    "kicker": "Einstieg",
-   "bild": "img/mw_titel.jpg",
    "frage": "Wie viel der Erdoberfläche ist von Meer bedeckt?",
    "optionen": [
     "etwa 30 %",
@@ -109,14 +108,24 @@
   {
    "typ": "karte",
    "kicker": "Topografie · Nebenmeere",
-   "titel": "Nebenmeere der Welt",
-   "bild": "img/m_nebenmeere.jpg",
+   "titel": "Nebenmeere: Amerika",
+   "bild": "img/m_nm_amerika.jpg",
    "farbe": "pink",
    "liste": [
     "6 Karibisches Meer",
     "7 Golf von Mexiko",
     "8 Hudson Bay",
-    "9 Labradorsee",
+    "9 Labradorsee"
+   ],
+   "notiz": "Klick = Namen. Golf von Mexiko: dort mündet der Mississippi. Karibisches Meer: zwischen Mittelamerika, Südamerika und den Karibikinseln (Kuba). Hudson Bay: riesige Bucht in Kanada, im Winter zugefroren. Labradorsee: zwischen Kanada und Grönland."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Topografie · Nebenmeere",
+   "titel": "Nebenmeere: Asien und Australien",
+   "bild": "img/m_nm_asien.jpg",
+   "farbe": "pink",
+   "liste": [
     "10 Beringmeer",
     "11 Japanisches Meer",
     "12 Südchinesisches Meer",
@@ -126,7 +135,7 @@
     "16 Rotes Meer",
     "17 Tasmansee"
    ],
-   "notiz": "Klick = Namen. Eselsbrücken: Golf von Mexiko, dort mündet der Mississippi. Persischer Golf: viel Erdöl (kommt in Stunde 4). Rotes Meer: Weg zum Suezkanal (Stunde 2). Beringmeer: zwischen Russland und Alaska, hier wird der Fisch für Fischstäbchen gefangen (Stunde 3). Tasmansee zwischen Australien und Neuseeland."
+   "notiz": "Klick = Namen. Persischer Golf: viel Erdöl (kommt in Stunde 4). Rotes Meer: Weg zum Suezkanal (Stunde 2). Beringmeer: zwischen Russland und Alaska, hier wird der Fisch für Fischstäbchen gefangen (Stunde 3). Golf von Bengalen: dort mündet der Ganges. Tasmansee zwischen Australien und Neuseeland."
   },
   {
    "typ": "karte",
