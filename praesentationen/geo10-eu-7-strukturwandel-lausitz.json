@@ -13,19 +13,19 @@
    "notiz": "Überschrift ins Heft. Wiederholung: Was ist der JTF? (Hilfe für Kohleregionen)."
   },
   {
-   "typ": "tipp",
-   "kicker": "Einstieg",
-   "frage": "Wo liegt Cottbus, die größte Stadt der Lausitz?",
-   "bild": "img/eu_stumm.svg",
-   "ratio": 1.003,
-   "ziel": [
-    52.25,
-    52.61
+   "typ": "text",
+   "kicker": "Einstieg · Atlas",
+   "bild": "img/eu_staaten.svg",
+   "dim": 0.85,
+   "titel": "Wo liegt Cottbus, die größte Stadt der Lausitz?",
+   "kasten": "Atlasarbeit zu zweit: Sucht den Ort im Atlas (Europa, politische Karte). Wer ihn zuerst hat, zeigt ihn dem Partner.",
+   "punkte": [
+    "In welchem Land liegt er?",
+    "Welche Nachbarländer und Meere sind in der Nähe?"
    ],
-   "radius": 4,
-   "name": "Cottbus (Lausitz)",
-   "info": "Die Lausitz liegt im Osten Deutschlands in Brandenburg und Sachsen, an der Grenze zu Polen. Von Schleiz sind es etwa 3 Stunden mit dem Auto.",
-   "notiz": "Schüler tippen auf der Karte. Hilfe: an der Grenze zu Polen, südöstlich von Berlin. Danach im Atlas die Lausitz suchen (Deutschland, Bodenschätze/Wirtschaft)."
+   "fuss": "Die Lausitz liegt im Osten Deutschlands in Brandenburg und Sachsen, an der Grenze zu Polen. Von Schleiz sind es etwa 3 Stunden mit dem Auto.",
+   "nacheinander": true,
+   "notiz": "Atlas aufschlagen lassen. Wer zuerst fündig ist, steht kurz auf. Dann ein Schüler zeigt vorne an der Europakarte. Hilfe: an der Grenze zu Polen, südöstlich von Berlin. Danach im Atlas die Lausitz suchen (Deutschland, Bodenschätze/Wirtschaft)."
   },
   {
    "typ": "text",
@@ -116,61 +116,53 @@
    "notiz": "Lehrplan: Wirtschaftsentwicklung als Zusammenspiel verschiedener Akteure. Ins Heft. Akteur = jemand, der handelt und entscheidet. Der Bund gibt den Kohleregionen bis 2038 insgesamt bis zu 40 Mrd. Euro, rund 17 Mrd. für die Lausitz."
   },
   {
-   "typ": "zuord",
-   "kicker": "Arbeitsphase",
-   "frage": "Wer entscheidet das?",
-   "kategorien": [
+   "typ": "text",
+   "kicker": "Arbeitsphase · Partnerarbeit",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.86,
+   "titel": "Wer entscheidet das?",
+   "chips": [
+    "Politik",
+    "Firmen",
+    "Menschen vor Ort"
+   ],
+   "punkte": [
+    "1. Der Bundestag beschließt den Kohleausstieg",
+    "2. Die Bahn baut ein ICE-Werk in Cottbus",
+    "3. Ein Kumpel macht eine Umschulung zum Elektriker",
+    "4. Die EU gibt Geld aus dem JTF",
+    "5. Ein Batteriehersteller baut eine Fabrik",
+    "6. Eine junge Familie bleibt und baut ein Haus",
+    "7. Brandenburg gründet eine Medizin-Uni",
+    "8. Ein Paar eröffnet eine Pension am See"
+   ],
+   "notiz": "Partnerarbeit ohne Geräte: Die Überschriften kommen als Spalten ins Heft, die Sätze werden mit ihrer Nummer einsortiert (5 Minuten). Danach Vergleich mit dem Nachbarpaar, Lösung auf der nächsten Folie. Partner sortieren. Auflösung. Die Pension: Menschen vor Ort, auch wenn es eine kleine Firma ist. Zusammenhang betonen: Nur wenn alle mitmachen, klappt der Strukturwandel."
+  },
+  {
+   "typ": "mindmap",
+   "kicker": "Lösung",
+   "heft": true,
+   "titel": "Wer entscheidet das?",
+   "mitte": "Lösung",
+   "aeste": [
     [
      "Politik",
-     "EU, Bund, Land",
+     "Nr. 1 und 4 und 7",
      "teal"
     ],
     [
      "Firmen",
-     "Unternehmen",
+     "Nr. 2 und 5",
      "ora"
     ],
     [
      "Menschen vor Ort",
-     "Bürger",
+     "Nr. 3 und 6 und 8",
      "pink"
     ]
    ],
-   "karten": [
-    [
-     "Der Bundestag beschließt den Kohleausstieg",
-     0
-    ],
-    [
-     "Die EU gibt Geld aus dem JTF",
-     0
-    ],
-    [
-     "Brandenburg gründet eine Medizin-Uni",
-     0
-    ],
-    [
-     "Die Bahn baut ein ICE-Werk in Cottbus",
-     1
-    ],
-    [
-     "Ein Batteriehersteller baut eine Fabrik",
-     1
-    ],
-    [
-     "Ein Kumpel macht eine Umschulung zum Elektriker",
-     2
-    ],
-    [
-     "Eine junge Familie bleibt und baut ein Haus",
-     2
-    ],
-    [
-     "Ein Paar eröffnet eine Pension am See",
-     2
-    ]
-   ],
-   "notiz": "Partner sortieren. Auflösung. Die Pension: Menschen vor Ort, auch wenn es eine kleine Firma ist. Zusammenhang betonen: Nur wenn alle mitmachen, klappt der Strukturwandel."
+   "notiz": "Vergleichen und verbessern. Die Sätze stehen auf der Folie davor (Pfeil links). Strittige Fälle kurz begründen lassen."
   },
   {
    "typ": "text",

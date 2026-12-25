@@ -13,17 +13,23 @@
    "notiz": "Neue Einheit, neue große Überschrift ins Heft: „Die Europäische Union“. Darunter kleiner: „27 Staaten, eine Gemeinschaft“. Kurz sagen, worum es in den nächsten Wochen geht: Was ist die EU, offene Grenzen, Euro, wie Autos in ganz Europa gebaut werden, arm und reich in Europa, wie die EU hilft."
   },
   {
-   "typ": "abst",
+   "typ": "text",
    "kicker": "Einstieg",
-   "frage": "Wie viele Staaten gehören heute zur EU?",
-   "optionen": [
-    "12",
-    "19",
-    "27",
-    "44"
+   "titel": "Wie viele Staaten gehören heute zur EU?",
+   "chips": [
+    "A: 12",
+    "B: 19",
+    "C: 27",
+    "D: 44"
    ],
-   "richtig": 2,
-   "notiz": "Schüler stimmen mit Handy/iPad ab (QR mit Q). Auflösung: 27 Staaten. 44 wäre ungefähr ganz Europa, 12 sind die Sterne auf der Flagge (die Zahl 12 steht für Vollständigkeit, nicht für Länder), 19 waren es beim Euro bis 2022."
+   "punkte": [
+    "Abstimmung per Handzeichen: Wer ist für A, wer für B …? Zählt laut mit."
+   ],
+   "nacheinander": true,
+   "notiz": "Abstimmung per Handzeichen: Wer ist für A, wer für B …? Zählt laut mit. Auflösung: 27 Staaten. 44 wäre ungefähr ganz Europa, 12 sind die Sterne auf der Flagge (die Zahl 12 steht für Vollständigkeit, nicht für Länder), 19 waren es beim Euro bis 2022.",
+   "fuss": "Lösung: C: 27",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85
   },
   {
    "typ": "text",
@@ -41,6 +47,45 @@
    "nacheinander": true,
    "fuss": "2012 bekam die EU den Friedensnobelpreis.",
    "notiz": "Punkte nacheinander aufdecken. Fragen: Wer von euren Großeltern hat noch Krieg erlebt? Zusammenhang deutlich machen: Länder, die voneinander abhängig sind (Handel), haben kein Interesse an Krieg. Gründer 1957: Deutschland (West), Frankreich, Italien, Belgien, Niederlande, Luxemburg (Römische Verträge)."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Einstieg",
+   "bild": "img/eu_flagge.svg",
+   "fit": "contain",
+   "titel": "Was bedeutet diese Flagge?",
+   "notiz": "Erst nur die Flagge zeigen, Zuruf: Wer kennt sie? Wo habt ihr sie schon gesehen? (Autokennzeichen, Ausweis, Euro-Scheine, Rathaus, Schilder an Baustellen). Frage: Warum 12 Sterne, wenn es doch 27 Länder sind? Erst raten lassen, Auflösung auf der nächsten Folie."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Symbole der EU",
+   "heft": true,
+   "bild": "img/eu_flagge.svg",
+   "dim": 0.82,
+   "titel": "Die Symbole der EU",
+   "spalten": [
+    [
+     "Flagge",
+     [
+      "12 goldene Sterne im Kreis auf blauem Grund",
+      "Kreis = Einheit und Zusammenhalt",
+      "12 = Zahl der Vollkommenheit, nicht die Zahl der Länder"
+     ],
+     "yel"
+    ],
+    [
+     "Weitere Symbole",
+     [
+      "Hymne: „Ode an die Freude“ von Beethoven (ohne Text)",
+      "Motto: „In Vielfalt geeint“",
+      "Europatag: 9. Mai",
+      "Währung: der Euro (€)"
+     ],
+     "teal"
+    ]
+   ],
+   "kasten": "Die Zahl der Sterne bleibt immer 12, egal wie viele Länder dabei sind.",
+   "notiz": "Ins Heft, Flagge dazu klein zeichnen (Kreis aus 12 Sternen). Hintergrund: Die Flagge stammt von 1955 (Europarat), die EU nutzt sie seit 1985/86. 12 steht wie 12 Monate oder 12 Stunden auf der Uhr für Vollständigkeit. Hymne: Melodie aus Beethovens 9. Sinfonie, kurz vorspielen (z. B. 30 Sekunden vom Handy). Motto seit 2000: Die Länder sind verschieden (Sprachen, Kultur), halten aber zusammen. 9. Mai: 1950 schlug der französische Außenminister Robert Schuman die Zusammenarbeit vor, das war der Startschuss."
   },
   {
    "typ": "bild",
@@ -125,25 +170,25 @@
     "Hauptsitz: Brüssel"
    ],
    "punkte": [
-    "Flagge: 12 goldene Sterne auf Blau",
-    "Europatag: 9. Mai"
+    "Größtes Land: Frankreich, meiste Einwohner: Deutschland",
+    "Kleinstes Land: Malta"
    ],
-   "notiz": "Steckbrief ins Heft. Zahl: Eurostat 1.1.2026 rund 452 Mio. Einwohner, zum Vergleich Deutschland 83 Mio. Die 12 Sterne stehen für Einheit und Vollständigkeit, nicht für die Zahl der Länder. Brüssel ist Sitz der EU-Kommission, das Parlament tagt auch in Straßburg."
+   "notiz": "Steckbrief ins Heft. Zahl: Eurostat 1.1.2026 rund 452 Mio. Einwohner, zum Vergleich Deutschland 83 Mio. Brüssel ist Sitz der EU-Kommission, das Parlament tagt auch in Straßburg."
   },
   {
-   "typ": "tipp",
-   "kicker": "Arbeitsphase",
-   "frage": "Wo liegt Brüssel, der Hauptsitz der EU?",
-   "bild": "img/eu_stumm.svg",
-   "ratio": 1.003,
-   "ziel": [
-    34.93,
-    54.5
+   "typ": "text",
+   "kicker": "Arbeitsphase · Atlas",
+   "bild": "img/eu_staaten.svg",
+   "dim": 0.85,
+   "titel": "Wo liegt Brüssel, der Hauptsitz der EU?",
+   "kasten": "Atlasarbeit zu zweit: Sucht den Ort im Atlas (Europa, politische Karte). Wer ihn zuerst hat, zeigt ihn dem Partner.",
+   "punkte": [
+    "In welchem Land liegt er?",
+    "Welche Nachbarländer und Meere sind in der Nähe?"
    ],
-   "radius": 4,
-   "name": "Brüssel",
-   "info": "Brüssel ist die Hauptstadt von Belgien. Hier sitzen die EU-Kommission und der Rat der EU.",
-   "notiz": "Schüler tippen auf ihrem Gerät auf die Karte (ohne Namen). Erst nur die Anzahl, mit Weiter-Klick alle Punkte und die Lösung. Wer nah dran war?"
+   "fuss": "Brüssel ist die Hauptstadt von Belgien. Hier sitzen die EU-Kommission und der Rat der EU.",
+   "nacheinander": true,
+   "notiz": "Atlas aufschlagen lassen. Wer zuerst fündig ist, steht kurz auf. Dann ein Schüler zeigt vorne an der Europakarte. Wer nah dran war?"
   },
   {
    "typ": "text",

@@ -30,16 +30,22 @@
    "notiz": "Geschichte vorlesen, Punkte nacheinander. Frage: Was davon wäre ohne EU anders? Danach Abstimmung."
   },
   {
-   "typ": "abst",
+   "typ": "text",
    "kicker": "Einstieg",
-   "frage": "Was braucht Familie Müller an der Grenze zu Österreich?",
-   "optionen": [
-    "Reisepass und Visum",
-    "Nichts, es gibt meist keine Kontrolle (Ausweis aber dabeihaben)",
-    "Eine Zollerklärung für das Gepäck"
+   "titel": "Was braucht Familie Müller an der Grenze zu Österreich?",
+   "chips": [
+    "A: Reisepass und Visum",
+    "B: Nichts, es gibt meist keine Kontrolle (Ausweis aber dabeihaben)",
+    "C: Eine Zollerklärung für das Gepäck"
    ],
-   "richtig": 1,
-   "notiz": "Auflösung: Im Schengen-Raum gibt es meist keine Kontrolle. Den Personalausweis muss man trotzdem dabeihaben, weil es Stichproben gibt. Deutschland kontrolliert seit 2024 zeitweise wieder an seinen Grenzen, das ist aber eine Ausnahme."
+   "punkte": [
+    "Abstimmung per Handzeichen: Wer ist für A, wer für B …? Zählt laut mit."
+   ],
+   "nacheinander": true,
+   "notiz": "Abstimmung per Handzeichen: Wer ist für A, wer für B …? Zählt laut mit. Auflösung: Im Schengen-Raum gibt es meist keine Kontrolle. Den Personalausweis muss man trotzdem dabeihaben, weil es Stichproben gibt. Deutschland kontrolliert seit 2024 zeitweise wieder an seinen Grenzen, das ist aber eine Ausnahme.",
+   "fuss": "Lösung: B: Nichts, es gibt meist keine Kontrolle (Ausweis aber dabeihaben)",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85
   },
   {
    "typ": "mindmap",
@@ -72,66 +78,59 @@
    "notiz": "Tafelbild ins Heft, Ast für Ast. Zu jedem Ast ein Beispiel aus dem Alltag erfragen: Personen = polnische Pflegekraft im Altenheim in Schleiz; Waren = Paprika aus Spanien im Supermarkt; Dienstleistungen = tschechische Baufirma baut in Bayern; Kapital = Oma überweist Geld nach Italien ohne Gebühren."
   },
   {
-   "typ": "zuord",
-   "kicker": "Arbeitsphase",
-   "frage": "Welche Freiheit steckt dahinter?",
-   "kategorien": [
+   "typ": "text",
+   "kicker": "Arbeitsphase · Partnerarbeit",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.86,
+   "titel": "Welche Freiheit steckt dahinter?",
+   "chips": [
+    "Personen",
+    "Waren",
+    "Dienstleistungen",
+    "Kapital"
+   ],
+   "punkte": [
+    "1. Max macht ein Praktikum in Österreich",
+    "2. Der Supermarkt verkauft Tomaten aus Spanien",
+    "3. Eine polnische Spedition fährt Pakete in Deutschland aus",
+    "4. Ein Rentner überweist Geld auf sein Konto in Spanien",
+    "5. Eine Ärztin aus Rumänien arbeitet in Gera",
+    "6. Ein Thüringer Betrieb liefert Fenster nach Frankreich",
+    "7. Ein Handwerker aus Tschechien repariert ein Dach in Plauen",
+    "8. Eine deutsche Firma kauft Anteile an einer Fabrik in Polen"
+   ],
+   "notiz": "Partnerarbeit ohne Geräte: Die Überschriften kommen als Spalten ins Heft, die Sätze werden mit ihrer Nummer einsortiert (5 Minuten). Danach Vergleich mit dem Nachbarpaar, Lösung auf der nächsten Folie. Schwierige Karten besprechen: Spedition und Handwerker = Dienstleistung, weil sie eine Arbeit erledigen und keine Ware verkaufen."
+  },
+  {
+   "typ": "mindmap",
+   "kicker": "Lösung",
+   "heft": true,
+   "titel": "Welche Freiheit steckt dahinter?",
+   "mitte": "Lösung",
+   "aeste": [
     [
      "Personen",
-     "wohnen, arbeiten",
+     "Nr. 1 und 5",
      "pink"
     ],
     [
      "Waren",
-     "Dinge kaufen",
+     "Nr. 2 und 6",
      "ora"
     ],
     [
      "Dienstleistungen",
-     "Arbeit von Firmen",
+     "Nr. 3 und 7",
      "teal"
     ],
     [
      "Kapital",
-     "Geld",
+     "Nr. 4 und 8",
      "yel"
     ]
    ],
-   "karten": [
-    [
-     "Max macht ein Praktikum in Österreich",
-     0
-    ],
-    [
-     "Eine Ärztin aus Rumänien arbeitet in Gera",
-     0
-    ],
-    [
-     "Der Supermarkt verkauft Tomaten aus Spanien",
-     1
-    ],
-    [
-     "Ein Thüringer Betrieb liefert Fenster nach Frankreich",
-     1
-    ],
-    [
-     "Eine polnische Spedition fährt Pakete in Deutschland aus",
-     2
-    ],
-    [
-     "Ein Handwerker aus Tschechien repariert ein Dach in Plauen",
-     2
-    ],
-    [
-     "Ein Rentner überweist Geld auf sein Konto in Spanien",
-     3
-    ],
-    [
-     "Eine deutsche Firma kauft Anteile an einer Fabrik in Polen",
-     3
-    ]
-   ],
-   "notiz": "Partner sortieren auf einem Gerät. Auflösung zeigt Prozent richtig je Karte. Schwierige Karten besprechen: Spedition und Handwerker = Dienstleistung, weil sie eine Arbeit erledigen und keine Ware verkaufen."
+   "notiz": "Vergleichen und verbessern. Die Sätze stehen auf der Folie davor (Pfeil links). Strittige Fälle kurz begründen lassen."
   },
   {
    "typ": "text",

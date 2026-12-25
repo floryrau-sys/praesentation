@@ -13,16 +13,22 @@
    "notiz": "Überschrift ins Heft. Wiederholung: Die vier Freiheiten des Binnenmarkts."
   },
   {
-   "typ": "abst",
+   "typ": "text",
    "kicker": "Einstieg",
-   "frage": "Aus wie vielen Einzelteilen besteht ein Auto ungefähr?",
-   "optionen": [
-    "ca. 500",
-    "ca. 3.000",
-    "ca. 10.000"
+   "titel": "Aus wie vielen Einzelteilen besteht ein Auto ungefähr?",
+   "chips": [
+    "A: ca. 500",
+    "B: ca. 3.000",
+    "C: ca. 10.000"
    ],
-   "richtig": 2,
-   "notiz": "Auflösung: Ein Auto hat rund 10.000 Einzelteile (je nach Zählweise mehr). Die meisten baut der Autohersteller nicht selbst, sondern Zulieferfirmen."
+   "punkte": [
+    "Abstimmung per Handzeichen: Wer ist für A, wer für B …? Zählt laut mit."
+   ],
+   "nacheinander": true,
+   "notiz": "Abstimmung per Handzeichen: Wer ist für A, wer für B …? Zählt laut mit. Auflösung: Ein Auto hat rund 10.000 Einzelteile (je nach Zählweise mehr). Die meisten baut der Autohersteller nicht selbst, sondern Zulieferfirmen.",
+   "fuss": "Lösung: C: ca. 10.000",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85
   },
   {
    "typ": "text",
@@ -74,16 +80,22 @@
    "notiz": "Definition ins Heft."
   },
   {
-   "typ": "abst",
+   "typ": "text",
    "kicker": "Arbeitsphase",
-   "frage": "Der LKW mit den Sitzen steht 5 Stunden im Stau an einer Grenzkontrolle. Was passiert im Werk?",
-   "optionen": [
-    "Nichts, das Werk nimmt Sitze aus dem Lager",
-    "Das Band steht still, kein Auto wird fertig",
-    "Die Autos werden ohne Sitze verkauft"
+   "titel": "Der LKW mit den Sitzen steht 5 Stunden im Stau an einer Grenzkontrolle. Was passiert im Werk?",
+   "chips": [
+    "A: Nichts, das Werk nimmt Sitze aus dem Lager",
+    "B: Das Band steht still, kein Auto wird fertig",
+    "C: Die Autos werden ohne Sitze verkauft"
    ],
-   "richtig": 1,
-   "notiz": "Auflösung: Ohne Lager steht das Band still, Hunderte Arbeiter können nicht weiterarbeiten. Echte Beispiele: Frühjahr 2020 (Corona) wurden Grenzen geschlossen, viele Autowerke in Deutschland standen still. 2021 fehlten Computerchips aus Asien, auch Eisenach musste die Produktion unterbrechen."
+   "punkte": [
+    "Aufstehen-Runde: Wer A denkt, steht auf. Dann B, dann C. Zwei Schüler begründen ihre Wahl."
+   ],
+   "nacheinander": true,
+   "notiz": "Aufstehen-Runde: Wer A denkt, steht auf. Dann B, dann C. Zwei Schüler begründen ihre Wahl. Auflösung: Ohne Lager steht das Band still, Hunderte Arbeiter können nicht weiterarbeiten. Echte Beispiele: Frühjahr 2020 (Corona) wurden Grenzen geschlossen, viele Autowerke in Deutschland standen still. 2021 fehlten Computerchips aus Asien, auch Eisenach musste die Produktion unterbrechen.",
+   "fuss": "Lösung: B: Das Band steht still, kein Auto wird fertig",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85
   },
   {
    "typ": "vergleich",
