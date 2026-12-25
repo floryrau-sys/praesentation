@@ -1,0 +1,233 @@
+{
+ "titel": "Arm und Reich in einer Stadt",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/st_zwei_welten.svg",
+   "dim": 0.55,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Arm und Reich in einer Stadt",
+   "unter": "Europäische Stadt und Stadt im Entwicklungsland",
+   "notiz": "Neue Überschrift ins Heft: „Arm und Reich in einer Stadt“. Rückblick in einem Satz: Letzte Stunden Probleme in Großstädten und Slums. Heute schauen wir, wie eine Stadt in Europa aufgebaut ist und wie eine Stadt in einem Entwicklungsland, und wo die Reichen und die Armen wohnen."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Arm und Reich in der Stadt · Einstieg",
+   "bild": "img/st_zwei_welten.svg",
+   "fit": "contain",
+   "titel": "Was siehst du?",
+   "notiz": "Bild 1 Minute wirken lassen, dann Zuruf: Was siehst du? Links Hochhäuser mit Pool auf dem Balkon, rechts Hütten am Hang, dazwischen nur eine Mauer. So sieht es z. B. in São Paulo (Brasilien) aus: Das reiche Viertel Morumbi grenzt direkt an die Favela Paraisópolis. Frage: Würde es so etwas in Schleiz oder Gera geben? Warum nicht?"
+  },
+  {
+   "typ": "text",
+   "kicker": "Arm und Reich in der Stadt · Einstieg",
+   "bild": "img/st_zwei_welten.svg",
+   "dim": 0.82,
+   "titel": "Reich und arm, Tür an Tür",
+   "kasten": "In vielen Städten in Entwicklungs- und Schwellenländern wohnen sehr Reiche und sehr Arme direkt nebeneinander.",
+   "punkte": [
+    "Die Reichen schützen sich mit Mauern, Zäunen und Wachleuten.",
+    "Die Armen wohnen in Slums, oft am Hang, am Fluss oder an der Müllkippe.",
+    "Die beiden Gruppen leben getrennt, obwohl sie Nachbarn sind."
+   ],
+   "nacheinander": true,
+   "notiz": "Punkte nacheinander zeigen und kurz besprechen. Noch nicht abschreiben, die Begriffe kommen gleich."
+  },
+  {
+   "typ": "text",
+   "kicker": "Definitionen",
+   "heft": true,
+   "bild": "img/st_zwei_welten.svg",
+   "dim": 0.86,
+   "titel": "Gated Community",
+   "kasten": "Gated Community = abgeschlossene Wohnsiedlung für Reiche mit Mauer, Tor und Wachdienst.",
+   "chips": [
+    "Mauer und Zaun",
+    "Wachmann am Tor",
+    "eigener Pool, Park, Laden",
+    "Schutz vor Kriminalität"
+   ],
+   "notiz": "Abschreiben lassen. Übersetzung: gated = mit Tor, community = Gemeinschaft. Wer nicht dort wohnt, kommt nicht rein. Beispiele: São Paulo, Johannesburg, Mexiko-Stadt, auch in den USA."
+  },
+  {
+   "typ": "text",
+   "kicker": "Definitionen",
+   "heft": true,
+   "bild": "img/st_zwei_welten.svg",
+   "dim": 0.86,
+   "titel": "Segregation",
+   "kasten": "Segregation = Arme und Reiche (oder verschiedene Gruppen) wohnen in getrennten Vierteln.",
+   "punkte": [
+    "Wie auf dem Pausenhof: Jede Gruppe steht in ihrer eigenen Ecke und man mischt sich nicht.",
+    "In der Stadt: Die Reichen wohnen in der Gated Community, die Armen im Slum."
+   ],
+   "notiz": "Abschreiben lassen. Das Pausenhof-Beispiel hilft, das Fremdwort zu merken (lat. segregare = absondern, trennen). Slum und Ghetto stehen schon im Heft, Ghetto ist eine Form von Segregation."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Arm und Reich in der Stadt · Modell 1",
+   "bild": "img/st_entwicklung.svg",
+   "fit": "contain",
+   "titel": "So ist eine Stadt im Entwicklungsland aufgebaut",
+   "notiz": "Von links (Zentrum) nach rechts (Stadtrand) gemeinsam lesen. Modernes Zentrum mit Banken und Hochhäusern, dann Villen der Reichen hinter Mauern, Mittelschicht und Industrie, und am Rand die Slums. Die Slums wachsen am schnellsten, weil jeden Tag neue Menschen vom Land kommen (Push/Pull). Beispiele: Mumbai, Lagos, Rio de Janeiro."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Arm und Reich in der Stadt · Modell 2",
+   "bild": "img/st_europa.svg",
+   "fit": "contain",
+   "titel": "So ist eine europäische Stadt aufgebaut",
+   "notiz": "Wieder von links nach rechts. Altstadt mit Kirche, Rathaus und Markt (wie in Schleiz!), dann Mietshäuser um 1900 aus der Zeit der Industrialisierung, Plattenbau und Fabriken, am Rand Einfamilienhäuser. Fast alle Häuser haben Wasser, Strom und Toilette. Die Stadt wächst langsam. Frage: Wo wohnt ihr? Wer wohnt im Neubaugebiet am Rand?"
+  },
+  {
+   "typ": "text",
+   "kicker": "Arm und Reich in der Stadt · Partnerarbeit",
+   "bild": "img/st_europa.svg",
+   "dim": 0.84,
+   "titel": "Findet die Unterschiede!",
+   "kasten": "Partnerarbeit (5 Minuten): Vergleicht die beiden Modelle. Legt im Heft eine Tabelle an.",
+   "chips": [
+    "Merkmal",
+    "Europäische Stadt",
+    "Stadt im Entwicklungsland"
+   ],
+   "punkte": [
+    "Was steht im Zentrum?",
+    "Wo wohnen die Reichen, wo die Armen?",
+    "Wie schnell wächst die Stadt?",
+    "Haben alle Wasser, Strom und Toilette?"
+   ],
+   "notiz": "Tabelle mit drei Spalten. Die vier Fragen sind die Merkmale (Zeilen). Bei Bedarf zwischen den Folien 6 und 7 hin- und herspringen (Zahl + Enter). Nächste Folie = Lösung."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Arm und Reich in der Stadt · Lösung",
+   "heft": true,
+   "titel": "Ins Heft: Der Vergleich",
+   "spalten": [
+    [
+     "Europäische Stadt",
+     [
+      "Zentrum: Altstadt mit Kirche, Rathaus, Markt",
+      "Reiche oft am Stadtrand im eigenen Haus",
+      "wächst langsam",
+      "fast alle haben Wasser, Strom, Toilette"
+     ],
+     "teal"
+    ],
+    [
+     "Stadt im Entwicklungsland",
+     [
+      "Zentrum: Hochhäuser, Banken",
+      "Reiche in Gated Communities, Arme in Slums",
+      "wächst sehr schnell",
+      "viele ohne Wasser, Strom, Toilette"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "In Entwicklungsländern liegen Reichtum und Armut oft direkt nebeneinander.",
+   "notiz": "Mit der eigenen Tabelle vergleichen und ergänzen. Den gelben Satz unten unbedingt mit ins Heft."
+  },
+  {
+   "typ": "beitritt",
+   "bild": "img/st_entwicklung.svg",
+   "dim": 0.8,
+   "kicker": "Arm und Reich in der Stadt · Check",
+   "titel": "iPads raus!",
+   "unter": "QR-Code scannen und Vornamen eingeben. Gleich wird sortiert.",
+   "notiz": "Einzige iPad-Phase der Stunde. Alle scannen und geben den Vornamen ein."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Arm und Reich in der Stadt · Check",
+   "frage": "Wo passt das am besten?",
+   "kategorien": [
+    [
+     "Europäische Stadt",
+     "z. B. Leipzig, Erfurt",
+     "teal"
+    ],
+    [
+     "Stadt im Entwicklungsland",
+     "z. B. Mumbai, Lagos",
+     "pink"
+    ]
+   ],
+   "karten": [
+    [
+     "Altstadt mit Kirche und Marktplatz",
+     0
+    ],
+    [
+     "Hütten aus Wellblech am Hang",
+     1
+    ],
+    [
+     "Villen hinter Mauern mit Wachmann",
+     1
+    ],
+    [
+     "Mietshäuser aus der Zeit um 1900",
+     0
+    ],
+    [
+     "Jeden Tag ziehen Tausende neu in die Stadt",
+     1
+    ],
+    [
+     "Fast jede Wohnung hat ein Bad",
+     0
+    ],
+    [
+     "Hochhäuser direkt neben dem Slum",
+     1
+    ],
+    [
+     "Straßenbahn fährt durch die Altstadt",
+     0
+    ]
+   ],
+   "notiz": "Jeder sortiert die 8 Karten (ca. 3 Minuten). Weiter-Klick zeigt die Auflösung mit Prozent richtig. Bei Karten mit wenig Prozent kurz nachfragen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Arm und Reich in der Stadt · Und bei uns?",
+   "bild": "img/st_europa.svg",
+   "dim": 0.84,
+   "titel": "Gibt es das auch bei uns?",
+   "kasten": "Auch in deutschen Städten gibt es teure und billige Viertel. Aber: Fast alle haben ein festes Dach, Wasser und Strom.",
+   "punkte": [
+    "BONUS Gentrifizierung: Ein altes, billiges Viertel wird schick saniert.",
+    "Wohlhabende ziehen hin, die Mieten steigen.",
+    "Wer wenig Geld hat, muss wegziehen (z. B. Leipzig-Plagwitz, Berlin-Prenzlauer Berg)."
+   ],
+   "nacheinander": true,
+   "notiz": "Nur wenn Zeit ist. Gentrifizierung ist ein gutes Prüfungswort, muss aber nicht ins Heft. Frage an die Klasse: Kennt ihr ein Viertel in Gera, Jena oder Leipzig, das „schick“ geworden ist?"
+  },
+  {
+   "typ": "merke",
+   "kicker": "Arm und Reich in der Stadt",
+   "bild": "img/st_zwei_welten.svg",
+   "heft": true,
+   "farbe": "teal",
+   "punkte": [
+    "In der europäischen Stadt steht im Zentrum die Altstadt mit Kirche, Rathaus und Markt. Sie wächst langsam.",
+    "In der Stadt im Entwicklungsland stehen im Zentrum Hochhäuser. Sie wächst sehr schnell, am Rand entstehen Slums.",
+    "Die Reichen schützen sich in Gated Communities. Arm und Reich wohnen getrennt: Das nennt man Segregation."
+   ],
+   "notiz": "Drei Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/st_usa.svg",
+   "dim": 0.4,
+   "titel": "Mission geschafft!",
+   "unter": "+ Stadtmodelle  + Gated Community  + Segregation",
+   "naechste": "Raus aus der Stadt: Suburbanisierung in den USA",
+   "notiz": "Ausblick: Nächste Stunde fliegen wir in die USA. Dort wohnen die Reichen nicht im Zentrum, sondern draußen in den Vororten."
+  }
+ ]
+}
