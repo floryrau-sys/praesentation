@@ -13,17 +13,23 @@
    "notiz": "Überschrift ins Heft. Wiederholung: Was bedeutet Just in Time? Warum kommen viele Autoteile aus Osteuropa? (niedrigere Löhne) Das ist die Brücke zu heute."
   },
   {
-   "typ": "abst",
+   "typ": "text",
    "kicker": "Einstieg · Schätzfrage",
-   "frage": "Ein Mensch in Luxemburg erwirtschaftet im Schnitt wie viel mehr als ein Mensch in Bulgarien?",
-   "optionen": [
-    "gleich viel",
-    "doppelt so viel",
-    "dreieinhalbmal so viel",
-    "zehnmal so viel"
+   "titel": "Ein Mensch in Luxemburg erwirtschaftet im Schnitt wie viel mehr als ein Mensch in Bulgarien?",
+   "chips": [
+    "A: gleich viel",
+    "B: doppelt so viel",
+    "C: dreieinhalbmal so viel",
+    "D: zehnmal so viel"
    ],
-   "richtig": 2,
-   "notiz": "Auflösung: Wirtschaftskraft je Einwohner (BIP in Kaufkraft, EU = 100, Eurostat 2025): Luxemburg 239, Bulgarien und Griechenland 68. Das ist etwa das Dreieinhalbfache. Deutschland: 115."
+   "punkte": [
+    "Abstimmung per Handzeichen: Wer ist für A, wer für B …? Zählt laut mit."
+   ],
+   "nacheinander": true,
+   "notiz": "Abstimmung per Handzeichen: Wer ist für A, wer für B …? Zählt laut mit. Auflösung: Wirtschaftskraft je Einwohner (BIP in Kaufkraft, EU = 100, Eurostat 2025): Luxemburg 239, Bulgarien und Griechenland 68. Das ist etwa das Dreieinhalbfache. Deutschland: 115.",
+   "fuss": "Lösung: C: dreieinhalbmal so viel",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85
   },
   {
    "typ": "bild",
@@ -101,56 +107,47 @@
    "notiz": "Ganz konkret halten. Erst fragen: Wo würdet ihr eure Fabrik bauen, in Schleiz oder bei Frankfurt? Warum? Ursachen: Lage, Verkehr, Fachkräfte, Geschichte. Zusammenhang Push/Pull: Junge Leute ziehen von armen in reiche Regionen, dadurch wird der Unterschied noch größer."
   },
   {
-   "typ": "zuord",
-   "kicker": "Arbeitsphase",
-   "frage": "Macht das eine Region eher reich oder eher arm?",
-   "kategorien": [
+   "typ": "text",
+   "kicker": "Arbeitsphase · Partnerarbeit",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.86,
+   "titel": "Macht das eine Region eher reich oder eher arm?",
+   "chips": [
+    "Eher reich",
+    "Eher arm"
+   ],
+   "punkte": [
+    "1. Autobahn und ICE-Bahnhof in der Nähe",
+    "2. Junge Leute ziehen weg",
+    "3. Große Universität in der Stadt",
+    "4. Lage weit am Rand, schlechte Straßen",
+    "5. Viele Firmen und Fachkräfte",
+    "6. Nur Landwirtschaft, kaum Industrie",
+    "7. Lage in der Mitte Europas",
+    "8. Die einzige große Fabrik schließt"
+   ],
+   "notiz": "Partnerarbeit ohne Geräte: Die Überschriften kommen als Spalten ins Heft, die Sätze werden mit ihrer Nummer einsortiert (5 Minuten). Danach Vergleich mit dem Nachbarpaar, Lösung auf der nächsten Folie. Auflösung besprechen. Überleitung: Wenn eine Region ärmer wird, ziehen junge Leute weg, dann ziehen auch Firmen weg: ein Teufelskreis."
+  },
+  {
+   "typ": "mindmap",
+   "kicker": "Lösung",
+   "heft": true,
+   "titel": "Macht das eine Region eher reich oder eher arm?",
+   "mitte": "Lösung",
+   "aeste": [
     [
      "Eher reich",
-     "Region wächst",
+     "Nr. 1 und 3 und 5 und 7",
      "teal"
     ],
     [
      "Eher arm",
-     "Region schrumpft",
+     "Nr. 2 und 4 und 6 und 8",
      "pink"
     ]
    ],
-   "karten": [
-    [
-     "Autobahn und ICE-Bahnhof in der Nähe",
-     0
-    ],
-    [
-     "Große Universität in der Stadt",
-     0
-    ],
-    [
-     "Viele Firmen und Fachkräfte",
-     0
-    ],
-    [
-     "Lage in der Mitte Europas",
-     0
-    ],
-    [
-     "Junge Leute ziehen weg",
-     1
-    ],
-    [
-     "Lage weit am Rand, schlechte Straßen",
-     1
-    ],
-    [
-     "Nur Landwirtschaft, kaum Industrie",
-     1
-    ],
-    [
-     "Die einzige große Fabrik schließt",
-     1
-    ]
-   ],
-   "notiz": "Partner sortieren auf einem Gerät. Auflösung besprechen. Überleitung: Wenn eine Region ärmer wird, ziehen junge Leute weg, dann ziehen auch Firmen weg: ein Teufelskreis."
+   "notiz": "Vergleichen und verbessern. Die Sätze stehen auf der Folie davor (Pfeil links). Strittige Fälle kurz begründen lassen."
   },
   {
    "typ": "text",

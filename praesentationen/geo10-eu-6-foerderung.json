@@ -13,17 +13,23 @@
    "notiz": "Überschrift ins Heft. Wiederholung: Was sind räumliche Disparitäten? Wo liegen die ärmeren Regionen der EU?"
   },
   {
-   "typ": "abst",
+   "typ": "text",
    "kicker": "Einstieg",
-   "frage": "Woher hat die EU ihr Geld?",
-   "optionen": [
-    "Sie druckt es selbst",
-    "Die Mitgliedstaaten zahlen ein",
-    "Von Spenden",
-    "Von Banken"
+   "titel": "Woher hat die EU ihr Geld?",
+   "chips": [
+    "A: Sie druckt es selbst",
+    "B: Die Mitgliedstaaten zahlen ein",
+    "C: Von Spenden",
+    "D: Von Banken"
    ],
-   "richtig": 1,
-   "notiz": "Auflösung: Den größten Teil zahlen die Mitgliedstaaten, reiche Länder mehr als arme, dazu kommen Zölle an den Außengrenzen. Deutschland zahlt am meisten ein. Gedruckt wird der Euro von den Zentralbanken, das ist aber kein Geld für den EU-Haushalt."
+   "punkte": [
+    "Abstimmung per Handzeichen: Wer ist für A, wer für B …? Zählt laut mit."
+   ],
+   "nacheinander": true,
+   "notiz": "Abstimmung per Handzeichen: Wer ist für A, wer für B …? Zählt laut mit. Auflösung: Den größten Teil zahlen die Mitgliedstaaten, reiche Länder mehr als arme, dazu kommen Zölle an den Außengrenzen. Deutschland zahlt am meisten ein. Gedruckt wird der Euro von den Zentralbanken, das ist aber kein Geld für den EU-Haushalt.",
+   "fuss": "Lösung: B: Die Mitgliedstaaten zahlen ein",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85
   },
   {
    "typ": "kreislauf",
@@ -91,57 +97,52 @@
    "notiz": "Hausaufgabe/Auftrag bis nächste Woche: Wer findet in Schleiz oder im Heimatort ein EU-Schild? Foto machen. Viele Thüringer Schulen hatten ESF-Projekte zur Berufsorientierung."
   },
   {
-   "typ": "zuord",
-   "kicker": "Arbeitsphase",
-   "frage": "Aus welchem Topf kommt das Geld?",
-   "kategorien": [
+   "typ": "text",
+   "kicker": "Arbeitsphase · Partnerarbeit",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.86,
+   "titel": "Aus welchem Topf kommt das Geld?",
+   "chips": [
+    "EFRE",
+    "ESF+",
+    "JTF"
+   ],
+   "punkte": [
+    "1. Glasfaser für ein Gewerbegebiet",
+    "2. Ein Bewerbungstraining für Jugendliche",
+    "3. Umschulung für einen Kohle-Kumpel",
+    "4. Neue Maschinen für eine Tischlerei",
+    "5. Ein Sprachkurs für Arbeitssuchende",
+    "6. Neue Firma statt Kraftwerk in der Lausitz",
+    "7. Ein neuer Radweg"
+   ],
+   "notiz": "Partnerarbeit ohne Geräte: Die Überschriften kommen als Spalten ins Heft, die Sätze werden mit ihrer Nummer einsortiert (5 Minuten). Danach Vergleich mit dem Nachbarpaar, Lösung auf der nächsten Folie. Partner sortieren. Auflösung besprechen. Die Umschulung könnte auch ESF+ sein, in einer Kohleregion zahlt das oft der JTF."
+  },
+  {
+   "typ": "mindmap",
+   "kicker": "Lösung",
+   "heft": true,
+   "titel": "Aus welchem Topf kommt das Geld?",
+   "mitte": "Lösung",
+   "aeste": [
     [
      "EFRE",
-     "Straßen, Internet, Firmen",
+     "Nr. 1 und 4 und 7",
      "teal"
     ],
     [
      "ESF+",
-     "Ausbildung, Arbeit",
+     "Nr. 2 und 5",
      "yel"
     ],
     [
      "JTF",
-     "Kohleregionen",
+     "Nr. 3 und 6",
      "pink"
     ]
    ],
-   "karten": [
-    [
-     "Glasfaser für ein Gewerbegebiet",
-     0
-    ],
-    [
-     "Neue Maschinen für eine Tischlerei",
-     0
-    ],
-    [
-     "Ein neuer Radweg",
-     0
-    ],
-    [
-     "Ein Bewerbungstraining für Jugendliche",
-     1
-    ],
-    [
-     "Ein Sprachkurs für Arbeitssuchende",
-     1
-    ],
-    [
-     "Umschulung für einen Kohle-Kumpel",
-     2
-    ],
-    [
-     "Neue Firma statt Kraftwerk in der Lausitz",
-     2
-    ]
-   ],
-   "notiz": "Partner sortieren. Auflösung besprechen. Die Umschulung könnte auch ESF+ sein, in einer Kohleregion zahlt das oft der JTF."
+   "notiz": "Vergleichen und verbessern. Die Sätze stehen auf der Folie davor (Pfeil links). Strittige Fälle kurz begründen lassen."
   },
   {
    "typ": "text",
