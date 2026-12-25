@@ -1,0 +1,209 @@
+{
+ "titel": "Weltmeere 2: Meere als Handelsweg",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/mw_hafen.jpg",
+   "dim": 0.35,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Meere als Handelsweg",
+   "unter": "Wie kommt dein Handy nach Schleiz?",
+   "notiz": "Überschrift ins Heft. Rückblick: Ozeane und Nebenmeere (kurz 3 Meere an der Karte zeigen lassen)."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Einstieg",
+   "bild": "img/mw_hafen.jpg",
+   "frage": "Dein Handy wurde in China gebaut. Wie kam es höchstwahrscheinlich nach Deutschland?",
+   "optionen": [
+    "Flugzeug",
+    "Containerschiff",
+    "Güterzug",
+    "Lkw"
+   ],
+   "richtig": 1,
+   "notiz": "Klick löst auf. Die meisten Waren aus Asien kommen mit dem Containerschiff. Manche teuren, eiligen Geräte fliegen, ein kleiner Teil fährt mit dem Zug über Russland/Kasachstan. Frage: Was in eurem Zimmer kam wohl auch per Schiff? (Kleidung, Schuhe, Spielkonsole, Möbel, Bananen …)"
+  },
+  {
+   "typ": "text",
+   "kicker": "Das Containerschiff",
+   "bild": "img/mw_hafen.jpg",
+   "dim": 0.72,
+   "titel": "Ein Riese auf dem Meer",
+   "chips": [
+    "400 m lang",
+    "24.000 Container",
+    "6 Wochen Shanghai–Hamburg",
+    "Transport: Cent pro Jeans"
+   ],
+   "nacheinander": true,
+   "fuss": "Etwa 80 % aller Waren der Welt reisen mit dem Schiff.",
+   "notiz": "400 m = 4 Fußballfelder hintereinander. Ein Container (12 m) passt auf Schiff, Zug und Lkw, ohne umzupacken. Der Transport einer Jeans von China nach Deutschland kostet nur wenige Cent, deshalb lohnt sich Herstellung in Asien. Hinweis auf die Global-City-/Industrialisierungsstunden: so hängt die Welt zusammen."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Wichtige Seewege",
+   "titel": "Nadelöhre des Welthandels",
+   "bild": "img/d_handel.jpg",
+   "farbe": "pink",
+   "liste": [
+    "1 Suezkanal",
+    "2 Bab al-Mandab",
+    "3 Straße von Malakka",
+    "4 Straße von Hormus",
+    "5 Panamakanal",
+    "6 Straße von Gibraltar"
+   ],
+   "notiz": "Rote Linie: Weg Shanghai–Rotterdam durch den Suezkanal. Gestrichelt: Umweg um Afrika (Kap der Guten Hoffnung). Blau: über den Pazifik und durch den Panamakanal nach New York. Orange: über den Atlantik. Hormus (4): Ausgang des Persischen Golfs, hier fahren die Öltanker. Klick = Namen. Die Namen der Meerengen müssen nicht für die Prüfung gelernt werden."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Ins Heft",
+   "heft": true,
+   "bild": "img/mw_hafen.jpg",
+   "dim": 0.78,
+   "titel": "Meerenge oder Kanal?",
+   "spalten": [
+    [
+     "Meerenge",
+     [
+      "natürliche, schmale Wasserstraße",
+      "zwischen zwei Landmassen",
+      "z. B. Straße von Gibraltar"
+     ],
+     "teal"
+    ],
+    [
+     "Kanal",
+     [
+      "künstlich gebaute Wasserstraße",
+      "verbindet zwei Meere",
+      "z. B. Suezkanal, Panamakanal"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Meerengen und Kanäle sind Abkürzungen. Ohne sie wären Schiffe viel länger unterwegs.",
+   "notiz": "Abschreiben lassen."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Zwei Abkürzungen",
+   "bild": "img/mw_hafen.jpg",
+   "dim": 0.78,
+   "titel": "Suezkanal und Panamakanal",
+   "spalten": [
+    [
+     "Suezkanal (Ägypten)",
+     [
+      "verbindet Mittelmeer und Rotes Meer",
+      "193 km lang, seit 1869",
+      "spart den Umweg um Afrika"
+     ],
+     "pink"
+    ],
+    [
+     "Panamakanal (Panama)",
+     [
+      "verbindet Atlantik und Pazifik",
+      "82 km lang, seit 1914",
+      "spart den Umweg um Südamerika"
+     ],
+     "teal"
+    ]
+   ],
+   "kasten": "Mit dem Suezkanal ist ein Schiff von China nach Europa etwa 10 Tage schneller.",
+   "notiz": "Atlas: beide Kanäle suchen lassen. Panama hat Schleusen, die Schiffe werden 26 m angehoben. Dafür braucht man Süßwasser aus einem See; 2023 war es so trocken, dass weniger Schiffe durchfahren durften."
+  },
+  {
+   "typ": "text",
+   "kicker": "Wenn der Weg versperrt ist",
+   "bild": "img/mw_hafen.jpg",
+   "dim": 0.8,
+   "titel": "Was passiert, wenn eine Meerenge zu ist?",
+   "punkte": [
+    "März 2021: Das Containerschiff „Ever Given“ steckt 6 Tage quer im Suezkanal fest.",
+    "Über 400 Schiffe stauen sich vor dem Kanal.",
+    "Seit Ende 2023 greifen Rebellen aus dem Jemen Schiffe im Roten Meer an.",
+    "Viele Reedereien schicken ihre Schiffe seitdem um ganz Afrika herum."
+   ],
+   "nacheinander": true,
+   "notiz": "Bild: Ein Schiff so lang wie 4 Fußballfelder, quer im Kanal. Huthi-Angriffe am Bab al-Mandab (2 auf der Karte). Überleitung: Was bedeutet das für uns in Schleiz?"
+  },
+  {
+   "typ": "text",
+   "kicker": "Partnerarbeit · Heft",
+   "heft": true,
+   "bild": "img/mw_hafen.jpg",
+   "dim": 0.82,
+   "titel": "Bringt die Kette in die richtige Reihenfolge",
+   "kasten": "Schreibt die Kette mit Pfeilen ins Heft. Karte A ist der Anfang.",
+   "chips": [
+    "D Transport wird teurer",
+    "A Der Suezkanal ist gesperrt",
+    "E Waren im Laden werden teurer oder fehlen",
+    "B Schiffe fahren um Afrika",
+    "C 2 Wochen länger, mehr Treibstoff"
+   ],
+   "notiz": "Zu zweit ordnen, als Pfeilkette ins Heft (ca. 4 Minuten). Lösung: A → B → C → D → E."
+  },
+  {
+   "typ": "text",
+   "kicker": "Lösung · Tafelbild",
+   "heft": true,
+   "bild": "img/mw_hafen.jpg",
+   "dim": 0.82,
+   "titel": "Eine Sperrung trifft auch uns",
+   "nacheinander": true,
+   "punkte": [
+    "Der Suezkanal ist gesperrt.",
+    "↓ Die Schiffe fahren um Afrika herum.",
+    "↓ Sie brauchen 2 Wochen länger und mehr Treibstoff.",
+    "↓ Der Transport wird teurer.",
+    "↓ Waren im Laden werden teurer oder fehlen."
+   ],
+   "fuss": "Alles hängt zusammen: Was im Roten Meer passiert, merken wir in Schleiz.",
+   "notiz": "Vergleichen. Beispiel 2021: Fahrradteile, Möbel und Spielkonsolen kamen verspätet. Wer möchte, ergänzt: Der Treibstoff verschmutzt zusätzlich die Luft."
+  },
+  {
+   "typ": "text",
+   "kicker": "Deutschlands Tor zur Welt",
+   "bild": "img/mw_hafen.jpg",
+   "dim": 0.75,
+   "titel": "Der Hamburger Hafen",
+   "chips": [
+    "größter Hafen Deutschlands",
+    "rund 8 Mio. Container im Jahr",
+    "an der Elbe, 100 km vor der Nordsee",
+    "größter Hafen Europas: Rotterdam"
+   ],
+   "nacheinander": true,
+   "notiz": "Atlas: Hamburg an der Elbe suchen (Flüsse-Wiederholung). Von Hamburg geht es mit Zug und Lkw weiter, z. B. über die A9 bis zu uns nach Schleiz."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Meere als Handelsweg",
+   "bild": "img/mw_hafen.jpg",
+   "heft": true,
+   "farbe": "pink",
+   "punkte": [
+    "Etwa 80 % aller Waren der Welt werden mit Schiffen transportiert, meistens in Containern.",
+    "Der Transport mit dem Schiff ist billig. Deshalb lohnt es sich, Waren weit entfernt (z. B. in China) herzustellen.",
+    "Meerengen und Kanäle (Suezkanal, Panamakanal) sind wichtige Abkürzungen.",
+    "Wird ein Seeweg gesperrt, werden Waren auch bei uns später geliefert und teurer."
+   ],
+   "notiz": "Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/mw_hafen.jpg",
+   "dim": 0.35,
+   "titel": "Mission geschafft!",
+   "unter": "+ Containerschiffe  + Meerengen und Kanäle  + Welthandel",
+   "naechste": "Meere als Nahrungsquelle: Fischerei und Überfischung",
+   "notiz": "Ausblick auf die nächste Stunde."
+  }
+ ]
+}
