@@ -1,0 +1,215 @@
+{
+ "titel": "EU 8: EU-Check – Wiederholung der Einheit",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.45,
+   "kicker": "Wiederholung",
+   "titel": "EU-Check",
+   "unter": "Stunde 8: Alles zur Europäischen Union",
+   "notiz": "Wiederholungsstunde vor der Leistungskontrolle oder als Abschluss. Heute keine neue Überschrift. Hefter offen lassen, alle Begriffe stehen im Heft. Mehr Mitmach-Folien als sonst, einzelne kann man überspringen (Zahl + Enter)."
+  },
+  {
+   "typ": "beitritt",
+   "titel": "Alle rein!",
+   "unter": "QR-Code scannen, Vornamen eingeben",
+   "notiz": "Alle verbinden sich. Es folgen mehrere Fragen."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Topografie",
+   "titel": "EU-Staaten 1–14",
+   "bild": "img/eu_staaten.svg",
+   "farbe": "teal",
+   "liste": [
+    "1 Belgien",
+    "2 Bulgarien",
+    "3 Dänemark",
+    "4 Deutschland",
+    "5 Estland",
+    "6 Finnland",
+    "7 Frankreich",
+    "8 Griechenland",
+    "9 Irland",
+    "10 Italien",
+    "11 Kroatien",
+    "12 Lettland",
+    "13 Litauen",
+    "14 Luxemburg"
+   ],
+   "notiz": "Teil 1 der Liste."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Topografie",
+   "titel": "EU-Staaten 15–27",
+   "bild": "img/eu_staaten.svg",
+   "farbe": "pink",
+   "liste": [
+    "15 Malta",
+    "16 Niederlande",
+    "17 Österreich",
+    "18 Polen",
+    "19 Portugal",
+    "20 Rumänien",
+    "21 Schweden",
+    "22 Slowakei",
+    "23 Slowenien",
+    "24 Spanien",
+    "25 Tschechien",
+    "26 Ungarn",
+    "27 Zypern"
+   ],
+   "notiz": "Partner fragen sich gegenseitig ab: Einer nennt eine Nummer, der andere das Land. 3 Minuten. Mit Klick kommen die Namen."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Frage 1",
+   "frage": "Warum wurde die EU (damals EWG) gegründet?",
+   "optionen": [
+    "Damit alle den Euro haben",
+    "Damit es in Europa keinen Krieg mehr gibt",
+    "Damit man ohne Pass reisen kann"
+   ],
+   "richtig": 1,
+   "notiz": "Euro und Reisen kamen später. Ursprüngliche Idee: Frieden durch Zusammenarbeit."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Frage 2",
+   "frage": "Welcher Begriff passt?",
+   "kategorien": [
+    [
+     "Binnenmarkt",
+     "",
+     "teal"
+    ],
+    [
+     "Schengen-Raum",
+     "",
+     "ora"
+    ],
+    [
+     "Eurozone",
+     "",
+     "pink"
+    ]
+   ],
+   "karten": [
+    [
+     "Wein aus Österreich ohne Zoll",
+     0
+    ],
+    [
+     "Polnische Pflegekraft arbeitet in Schleiz",
+     0
+    ],
+    [
+     "Keine Kontrolle an der Grenze zu Tschechien",
+     1
+    ],
+    [
+     "Norwegen gehört dazu, Irland nicht",
+     1
+    ],
+    [
+     "In Kroatien bezahlen wir wie zu Hause",
+     2
+    ],
+    [
+     "Bulgarien kam 2026 dazu",
+     2
+    ]
+   ],
+   "notiz": "Auflösung zeigt, wo es noch hakt. Norwegen/Irland: Schengen. Bulgarien: Euro seit 1.1.2026 (Schengen schon seit 2025)."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Frage 3",
+   "frage": "Just in Time bedeutet …",
+   "optionen": [
+    "Die Teile werden in einem großen Lager gesammelt",
+    "Die Teile kommen genau dann, wenn sie am Band gebraucht werden",
+    "Die Autos werden besonders schnell gefahren"
+   ],
+   "richtig": 1,
+   "notiz": "Nachfragen: Warum klappt das in der EU gut? (Binnenmarkt, Schengen, Autobahnen). Was ist der Nachteil? (Stau legt Band lahm)."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Frage 4",
+   "frage": "Wo liegen die ärmeren Regionen der EU vor allem?",
+   "optionen": [
+    "Im Nordwesten",
+    "In der Mitte",
+    "Im Süden und Osten"
+   ],
+   "richtig": 2,
+   "bild": "img/eu_reich_arm.svg",
+   "notiz": "Begriff: räumliche Disparitäten. Zentrum und Peripherie."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Frage 5",
+   "frage": "Was ist das Ziel der EU-Regionalförderung?",
+   "optionen": [
+    "Reiche Regionen noch reicher machen",
+    "Unterschiede zwischen Regionen verkleinern",
+    "Den Euro einführen"
+   ],
+   "richtig": 1,
+   "notiz": "Kreislauf wiederholen: alle zahlen ein, schwächere Regionen bekommen Geld, holen auf."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Frage 6",
+   "frage": "Was ist Strukturwandel?",
+   "optionen": [
+    "Ein Gebäude wird umgebaut",
+    "Die Wirtschaft einer Region verändert sich grundlegend",
+    "Eine Stadt bekommt einen neuen Bürgermeister"
+   ],
+   "richtig": 1,
+   "notiz": "Beispiele: Lausitz (Kohle → Bahn, Uni, Seen), Jena (Carl Zeiss → Optik-Firmen). Akteure nennen lassen: EU, Bund, Land, Firmen, Menschen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Fachbegriffe",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85,
+   "titel": "Diese Begriffe musst du erklären können",
+   "chips": [
+    "Europäische Union",
+    "Binnenmarkt",
+    "Schengen-Raum",
+    "Eurozone"
+   ],
+   "punkte": [
+    "Just in Time",
+    "räumliche Disparitäten",
+    "EU-Regionalförderung",
+    "Strukturwandel"
+   ],
+   "notiz": "Partnerarbeit: Einer zieht (zeigt) einen Begriff, der andere erklärt ihn ohne ins Heft zu schauen. Dann wechseln. Das sind genau die Fachbegriffe aus dem Lehrplan."
+  },
+  {
+   "typ": "exit",
+   "kicker": "Exit-Ticket",
+   "frage": "Wie sicher fühlst du dich beim Thema EU?",
+   "satz": "Das muss ich noch einmal üben:",
+   "notiz": "Ampel + ein Satz. Die Sätze siehst nur du am Handy. Daraus die Wiederholung für die nächste Stunde planen."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.5,
+   "titel": "Einheit geschafft!",
+   "unter": "+ Die Europäische Union komplett",
+   "naechste": "Nach Lehrplan: Das Bundesland Thüringen oder Amerika",
+   "notiz": "Abschluss der Einheit Europäische Union."
+  }
+ ]
+}

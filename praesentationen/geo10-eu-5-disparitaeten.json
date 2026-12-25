@@ -1,0 +1,193 @@
+{
+ "titel": "EU 5: Arm und reich in Europa – räumliche Disparitäten",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/eu_reich_arm.svg",
+   "dim": 0.55,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Arm und reich in Europa",
+   "unter": "Stunde 5: Räumliche Disparitäten",
+   "notiz": "Überschrift ins Heft. Wiederholung: Was bedeutet Just in Time? Warum kommen viele Autoteile aus Osteuropa? (niedrigere Löhne) Das ist die Brücke zu heute."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Einstieg · Schätzfrage",
+   "frage": "Ein Mensch in Luxemburg erwirtschaftet im Schnitt wie viel mehr als ein Mensch in Bulgarien?",
+   "optionen": [
+    "gleich viel",
+    "doppelt so viel",
+    "dreieinhalbmal so viel",
+    "zehnmal so viel"
+   ],
+   "richtig": 2,
+   "notiz": "Auflösung: Wirtschaftskraft je Einwohner (BIP in Kaufkraft, EU = 100, Eurostat 2025): Luxemburg 239, Bulgarien und Griechenland 68. Das ist etwa das Dreieinhalbfache. Deutschland: 115."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Karte",
+   "bild": "img/eu_reich_arm.svg",
+   "fit": "contain",
+   "titel": "Wirtschaftskraft in der EU",
+   "notiz": "Legende erklären: EU-Durchschnitt = 100. Grün = über dem Durchschnitt, Gelb/Orange/Rot = darunter. Nächste Folie: Partnerauftrag."
+  },
+  {
+   "typ": "text",
+   "kicker": "Partnerarbeit · 4 Minuten",
+   "bild": "img/eu_reich_arm.svg",
+   "dim": 0.85,
+   "titel": "Wertet die Karte aus",
+   "punkte": [
+    "1. Nennt drei sehr reiche Länder.",
+    "2. Nennt drei ärmere Länder.",
+    "3. Beschreibt: Wo liegen die reichen, wo die ärmeren Länder?"
+   ],
+   "notiz": "Mündlich zu zweit, dann auf Zuruf. Lösung nächste Folie. Hinweis: Irland ist ein Sonderfall (sehr reich, weil große US-Firmen wie Apple und Google dort ihren Sitz haben)."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Lösung",
+   "heft": true,
+   "bild": "img/eu_reich_arm.svg",
+   "dim": 0.78,
+   "titel": "Reiche Mitte, ärmerer Rand",
+   "spalten": [
+    [
+     "Reichere Länder",
+     [
+      "z. B. Luxemburg, Niederlande, Dänemark, Deutschland",
+      "liegen eher im Nordwesten und in der Mitte"
+     ],
+     "teal"
+    ],
+    [
+     "Ärmere Länder",
+     [
+      "z. B. Bulgarien, Griechenland, Lettland, Ungarn",
+      "liegen eher im Süden und Osten, am Rand der EU"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Fachleute sagen: Zentrum und Peripherie (Rand).",
+   "notiz": "Ins Heft. Peripherie = Rand. Merkhilfe: Je weiter vom Zentrum, desto ärmer (mit Ausnahmen wie Irland und Finnland)."
+  },
+  {
+   "typ": "text",
+   "kicker": "Definition",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85,
+   "titel": "Räumliche Disparitäten",
+   "kasten": "Räumliche Disparitäten sind große Unterschiede zwischen Räumen, z. B. beim Einkommen, bei Arbeitsplätzen oder bei Straßen und Schulen.",
+   "notiz": "Definition ins Heft. Disparität = Ungleichheit."
+  },
+  {
+   "typ": "text",
+   "kicker": "Warum gibt es die Unterschiede?",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.82,
+   "titel": "Stell dir vor, du gründest eine Firma",
+   "punkte": [
+    "Wo baust du deine Fabrik? Da, wo viele Kunden in der Nähe sind.",
+    "Da, wo es Autobahnen, Bahn und einen Hafen gibt.",
+    "Da, wo es gut ausgebildete Fachkräfte und Unis gibt.",
+    "Osteuropa musste nach 1990 neu anfangen: Bis dahin gab es dort Planwirtschaft (Ostblock).",
+    "Wo Firmen sind, gibt es Arbeit und Geld. Dorthin ziehen die Menschen."
+   ],
+   "nacheinander": true,
+   "notiz": "Ganz konkret halten. Erst fragen: Wo würdet ihr eure Fabrik bauen, in Schleiz oder bei Frankfurt? Warum? Ursachen: Lage, Verkehr, Fachkräfte, Geschichte. Zusammenhang Push/Pull: Junge Leute ziehen von armen in reiche Regionen, dadurch wird der Unterschied noch größer."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Arbeitsphase",
+   "frage": "Macht das eine Region eher reich oder eher arm?",
+   "kategorien": [
+    [
+     "Eher reich",
+     "Region wächst",
+     "teal"
+    ],
+    [
+     "Eher arm",
+     "Region schrumpft",
+     "pink"
+    ]
+   ],
+   "karten": [
+    [
+     "Autobahn und ICE-Bahnhof in der Nähe",
+     0
+    ],
+    [
+     "Große Universität in der Stadt",
+     0
+    ],
+    [
+     "Viele Firmen und Fachkräfte",
+     0
+    ],
+    [
+     "Lage in der Mitte Europas",
+     0
+    ],
+    [
+     "Junge Leute ziehen weg",
+     1
+    ],
+    [
+     "Lage weit am Rand, schlechte Straßen",
+     1
+    ],
+    [
+     "Nur Landwirtschaft, kaum Industrie",
+     1
+    ],
+    [
+     "Die einzige große Fabrik schließt",
+     1
+    ]
+   ],
+   "notiz": "Partner sortieren auf einem Gerät. Auflösung besprechen. Überleitung: Wenn eine Region ärmer wird, ziehen junge Leute weg, dann ziehen auch Firmen weg: ein Teufelskreis."
+  },
+  {
+   "typ": "text",
+   "kicker": "Und bei uns?",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.82,
+   "titel": "Disparitäten in Deutschland",
+   "punkte": [
+    "Auch in Deutschland gibt es Unterschiede: Ost und West, Stadt und Land.",
+    "Im Osten verdienen Menschen im Schnitt noch immer weniger als im Westen.",
+    "Viele junge Leute aus dem Saale-Orla-Kreis ziehen nach Jena, Leipzig oder München.",
+    "Städte wie Jena wachsen, viele Dörfer schrumpfen."
+   ],
+   "nacheinander": true,
+   "notiz": "Lebensweltbezug, kurz im Gespräch. Bezug zur Push-Pull-Stunde (Ravi in Mumbai, und bei uns in Schleiz)."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Merke",
+   "bild": "img/eu_stumm_eu.svg",
+   "heft": true,
+   "farbe": "pink",
+   "punkte": [
+    "In der EU gibt es große Unterschiede zwischen reichen und ärmeren Regionen (räumliche Disparitäten).",
+    "Reiche Regionen liegen eher in der Mitte und im Nordwesten, ärmere eher im Süden und Osten.",
+    "Wo es Verkehrswege, Firmen und Fachkräfte gibt, entstehen Arbeit und Wohlstand."
+   ],
+   "notiz": "Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.5,
+   "titel": "Mission geschafft!",
+   "unter": "+ Arm und reich in Europa  + Disparitäten",
+   "naechste": "Die EU hilft: Regionalförderung",
+   "notiz": "Ausblick: Was tut die EU gegen die Unterschiede? Nächste Stunde: EU-Förderung."
+  }
+ ]
+}

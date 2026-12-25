@@ -1,0 +1,156 @@
+{
+ "titel": "EU 4: Just in Time – ein Auto aus ganz Europa",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/eu_lieferwege.svg",
+   "dim": 0.55,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Just in Time: Ein Auto aus ganz Europa",
+   "unter": "Stunde 4: Verflechtung im Binnenmarkt",
+   "notiz": "Überschrift ins Heft. Wiederholung: Die vier Freiheiten des Binnenmarkts."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Einstieg",
+   "frage": "Aus wie vielen Einzelteilen besteht ein Auto ungefähr?",
+   "optionen": [
+    "ca. 500",
+    "ca. 3.000",
+    "ca. 10.000"
+   ],
+   "richtig": 2,
+   "notiz": "Auflösung: Ein Auto hat rund 10.000 Einzelteile (je nach Zählweise mehr). Die meisten baut der Autohersteller nicht selbst, sondern Zulieferfirmen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Beispiel aus Thüringen",
+   "bild": "img/eu_lieferwege.svg",
+   "dim": 0.82,
+   "titel": "Das Opel-Werk in Eisenach",
+   "punkte": [
+    "In Eisenach werden seit über 125 Jahren Autos gebaut, zu DDR-Zeiten der Wartburg.",
+    "Heute gehört das Werk zu Opel (Konzern Stellantis).",
+    "Hier wird der Opel Grandland gebaut, auch als Elektroauto.",
+    "Viele Teile kommen von Zulieferern aus Deutschland und ganz Europa."
+   ],
+   "nacheinander": true,
+   "notiz": "Eisenach: Fahrzeugfabrik seit 1896, Wartburg bis 1991, Opel-Werk seit 1992. Seit 2024 wird der neue Grandland gebaut. Fragen: Wer kennt jemanden, der bei einem Autozulieferer arbeitet? In Thüringen gibt es sehr viele Zulieferer."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Karte",
+   "bild": "img/eu_lieferwege.svg",
+   "fit": "contain",
+   "titel": "Teile aus ganz Europa (Beispiel)",
+   "notiz": "Die Karte ist ein vereinfachtes Beispiel, die genauen Lieferanten sind Firmengeheimnis. Typisch: Sitze, Elektronik, Reifen, Scheiben, Kabelbäume aus Osteuropa (dort sind Löhne niedriger), Getriebe und Motorteile aus Frankreich, Spanien, Italien. Frage: Warum kommen viele Teile aus Polen, Tschechien, Ungarn? (Nah, gute Autobahnen, niedrigere Löhne, kein Zoll)."
+  },
+  {
+   "typ": "text",
+   "kicker": "So läuft es im Werk",
+   "bild": "img/eu_lieferwege.svg",
+   "dim": 0.82,
+   "titel": "Die Sitze kommen genau rechtzeitig",
+   "punkte": [
+    "Das Werk hat fast kein Lager.",
+    "Ein Computer bestellt die Sitze, sobald ein Auto aufs Band kommt.",
+    "Der LKW bringt sie wenige Stunden später, schon in der richtigen Reihenfolge und Farbe.",
+    "Die Sitze gehen direkt vom LKW ans Band."
+   ],
+   "nacheinander": true,
+   "fuss": "Die Straße ist das Lager.",
+   "notiz": "Konkret machen: Wie beim Pizza-Lieferdienst, die Pizza kommt genau dann, wenn man Hunger hat, man lagert keine Pizzen im Kühlschrank. Frage: Warum macht das Werk das? (Lager kostet Platz, Geld und Personal)."
+  },
+  {
+   "typ": "text",
+   "kicker": "Definition",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85,
+   "titel": "Just in Time (genau rechtzeitig)",
+   "kasten": "Bei Just in Time liefern die Zulieferer ihre Teile genau dann, wenn sie am Band gebraucht werden. Das Werk braucht kaum ein Lager und spart Kosten.",
+   "notiz": "Definition ins Heft."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Arbeitsphase",
+   "frage": "Der LKW mit den Sitzen steht 5 Stunden im Stau an einer Grenzkontrolle. Was passiert im Werk?",
+   "optionen": [
+    "Nichts, das Werk nimmt Sitze aus dem Lager",
+    "Das Band steht still, kein Auto wird fertig",
+    "Die Autos werden ohne Sitze verkauft"
+   ],
+   "richtig": 1,
+   "notiz": "Auflösung: Ohne Lager steht das Band still, Hunderte Arbeiter können nicht weiterarbeiten. Echte Beispiele: Frühjahr 2020 (Corona) wurden Grenzen geschlossen, viele Autowerke in Deutschland standen still. 2021 fehlten Computerchips aus Asien, auch Eisenach musste die Produktion unterbrechen."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Tafelbild",
+   "heft": true,
+   "bild": "img/eu_lieferwege.svg",
+   "dim": 0.75,
+   "titel": "Just in Time",
+   "spalten": [
+    [
+     "Vorteile",
+     [
+      "kaum Lager nötig, das spart Geld",
+      "Teile sind immer frisch und passend",
+      "Firma kann schnell auf Bestellungen reagieren"
+     ],
+     "teal"
+    ],
+    [
+     "Nachteile",
+     [
+      "Stau, Streik oder Grenzkontrolle legen das Band lahm",
+      "viel LKW-Verkehr, Abgase und volle Autobahnen",
+      "Werk ist von vielen Zulieferern abhängig"
+     ],
+     "pink"
+    ]
+   ],
+   "notiz": "Partnerarbeit 2 Minuten: Findet je einen Vorteil und einen Nachteil. Dann vergleichen und ins Heft."
+  },
+  {
+   "typ": "text",
+   "kicker": "Zusammenhang",
+   "heft": true,
+   "bild": "img/eu_lieferwege.svg",
+   "dim": 0.85,
+   "titel": "Warum klappt Just in Time in der EU?",
+   "chips": [
+    "Binnenmarkt: kein Zoll",
+    "Schengen: kein Warten an der Grenze",
+    "gute Autobahnen",
+    "Just in Time klappt"
+   ],
+   "fuss": "Ohne Binnenmarkt und Schengen-Raum gäbe es diese Verflechtung nicht.",
+   "notiz": "Als Pfeilkette ins Heft: Binnenmarkt → Schengen → Autobahnen → Just in Time. Rückbezug auf Stunde 2."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Merke",
+   "bild": "img/eu_stumm_eu.svg",
+   "heft": true,
+   "farbe": "pink",
+   "punkte": [
+    "Autos werden aus Teilen aus ganz Europa gebaut, die Wirtschaft der EU-Länder ist eng verflochten.",
+    "Bei Just in Time kommen die Teile genau dann, wenn sie gebraucht werden.",
+    "Das geht nur, weil es im Binnenmarkt keine Zölle und kaum Grenzkontrollen gibt."
+   ],
+   "notiz": "Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.5,
+   "titel": "Mission geschafft!",
+   "unter": "+ Opel Eisenach  + Just in Time",
+   "naechste": "Arm und reich in Europa",
+   "notiz": "Ausblick: Warum kommen so viele Teile aus Osteuropa? Nächste Stunde: Arm und reich in Europa."
+  }
+ ]
+}

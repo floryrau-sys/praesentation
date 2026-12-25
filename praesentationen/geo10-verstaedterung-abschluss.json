@@ -1,0 +1,228 @@
+{
+ "titel": "Verstädterung: alles zusammen (Wiederholung + Prüfungstraining)",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/mumbai.jpg",
+   "dim": 0.45,
+   "kicker": "Abschluss",
+   "titel": "Verstädterung: alles zusammen",
+   "unter": "Wiederholung und Training für die Prüfung",
+   "notiz": "Heute keine neue Überschrift nötig, wir wiederholen das ganze Thema. Wer will, schreibt „Wiederholung Verstädterung“ ins Heft. Hefte offen lassen zum Nachschauen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Verstädterung: alles zusammen · Der rote Faden",
+   "bild": "img/mumbai.jpg",
+   "dim": 0.84,
+   "heft": true,
+   "titel": "Wie hängt alles zusammen?",
+   "punkte": [
+    "1. Die Weltbevölkerung wächst, vor allem in Afrika und Asien.",
+    "2. Früher zogen die Menschen wegen der Fabriken in die Städte (Industrialisierung).",
+    "3. Heute ziehen sie aus Not und Hoffnung in die Städte (Push und Pull).",
+    "4. So entstehen Megacitys, die meisten in Entwicklungs- und Schwellenländern.",
+    "5. Die Städte wachsen zu schnell: Slums, Stau, Smog, Arm und Reich getrennt.",
+    "6. Lösungen: Slums verbessern, Bus und Bahn, mehr Grün."
+   ],
+   "nacheinander": true,
+   "notiz": "Das ist der Zusammenhang, mit dem sich die Klasse schwertut. Jeden Punkt einzeln aufdecken und fragen: Was hat das mit dem vorigen Punkt zu tun? Erst dann den nächsten zeigen. Ins Heft als Kette (Pfeile zwischen den Punkten)."
+  },
+  {
+   "typ": "beitritt",
+   "bild": "img/mumbai.jpg",
+   "dim": 0.8,
+   "kicker": "Verstädterung: alles zusammen · Quiz",
+   "titel": "iPads raus!",
+   "unter": "QR-Code scannen und Vornamen eingeben. Gleich kommt das Quiz.",
+   "notiz": "Alle scannen den QR-Code. Danach 8 Quizfragen, jeweils ca. 30 Sekunden."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Verstädterung: alles zusammen · Quiz 1/8",
+   "frage": "Wie nennt man eine Stadt mit mehr als 10 Millionen Einwohnern?",
+   "optionen": [
+    "Global City",
+    "Megacity",
+    "Kleinstadt",
+    "Hauptstadt"
+   ],
+   "richtig": 1,
+   "notiz": "Ca. 30 Sekunden, dann Weiter-Klick löst auf. Megacity = mehr als 10 Millionen Einwohner. Die meisten liegen in Asien."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Verstädterung: alles zusammen · Quiz 2/8",
+   "frage": "Was ist der Verstädterungsgrad?",
+   "optionen": [
+    "Wie schnell eine Stadt wächst",
+    "Anteil der Stadtbevölkerung an allen Einwohnern eines Landes in %",
+    "Zahl der Städte in einem Land",
+    "Fläche einer Stadt"
+   ],
+   "richtig": 1,
+   "notiz": "Ca. 30 Sekunden, dann Weiter-Klick löst auf. Beispiel Deutschland: 78 % wohnen in Städten."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Verstädterung: alles zusammen · Quiz 3/8",
+   "frage": "Ravi zieht vom Dorf nach Mumbai, weil es dort Arbeit gibt. „Arbeit in der Stadt“ ist ein …",
+   "optionen": [
+    "Push-Faktor",
+    "Pull-Faktor",
+    "Slum",
+    "Sektor"
+   ],
+   "richtig": 1,
+   "notiz": "Ca. 30 Sekunden, dann Weiter-Klick löst auf. Pull = zieht in die Stadt. Push = drückt vom Land weg (z. B. Dürre, keine Arbeit)."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Verstädterung: alles zusammen · Quiz 4/8",
+   "frage": "Warum zogen im 19. Jahrhundert in Deutschland viele Menschen in die Städte?",
+   "optionen": [
+    "Wegen der Fabriken (Industrialisierung)",
+    "Wegen der Seilbahnen",
+    "Wegen der Suburbs",
+    "Wegen der Global Cities"
+   ],
+   "richtig": 0,
+   "notiz": "Ca. 30 Sekunden, dann Weiter-Klick löst auf. Industrialisierung: Arbeit in den Fabriken, z. B. Ruhrgebiet, Jena (Zeiss)."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Verstädterung: alles zusammen · Quiz 5/8",
+   "frage": "Was ist ein Slum?",
+   "optionen": [
+    "Ein reiches Viertel mit Mauer",
+    "Ein Elendsviertel mit Hütten, oft ohne Wasser und Strom",
+    "Ein Vorort mit Einfamilienhäusern",
+    "Ein Bürozentrum"
+   ],
+   "richtig": 1,
+   "notiz": "Ca. 30 Sekunden, dann Weiter-Klick löst auf. Andere Namen: Favela (Brasilien), Township (Südafrika)."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Verstädterung: alles zusammen · Quiz 6/8",
+   "frage": "Familien ziehen aus der Stadt in Vororte mit Haus und Garten. Das nennt man …",
+   "optionen": [
+    "Urbanisierung",
+    "Segregation",
+    "Suburbanisierung",
+    "Landflucht"
+   ],
+   "richtig": 2,
+   "notiz": "Ca. 30 Sekunden, dann Weiter-Klick löst auf. Suburbanisierung, besonders stark in den USA. Voraussetzung: Auto."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Verstädterung: alles zusammen · Quiz 7/8",
+   "frage": "Arme und Reiche wohnen in getrennten Vierteln. Das nennt man …",
+   "optionen": [
+    "Segregation",
+    "Gentrifizierung",
+    "Industrialisierung",
+    "Migration"
+   ],
+   "richtig": 0,
+   "notiz": "Ca. 30 Sekunden, dann Weiter-Klick löst auf. Segregation, z. B. Gated Community neben dem Slum."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Verstädterung: alles zusammen · Quiz 8/8",
+   "frage": "Wo wachsen die Städte heute am schnellsten?",
+   "optionen": [
+    "In Europa",
+    "In Nordamerika",
+    "In Afrika und Asien",
+    "In Australien"
+   ],
+   "richtig": 2,
+   "notiz": "Ca. 30 Sekunden, dann Weiter-Klick löst auf. In Entwicklungs- und Schwellenländern, vor allem in Afrika und Asien."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Verstädterung: alles zusammen · Prüfungstraining",
+   "bild": "img/st_entwicklung.svg",
+   "fit": "contain",
+   "titel": "Material: So ist eine Stadt im Entwicklungsland aufgebaut",
+   "notiz": "Übergang zur mündlichen Prüfung: Dort bekommt man ein Material (Karte, Bild, Diagramm) und drei Aufgaben. Wir üben das jetzt einmal mit dem Stadtmodell."
+  },
+  {
+   "typ": "text",
+   "kicker": "Verstädterung: alles zusammen · Prüfungstraining · Partnerarbeit",
+   "bild": "img/st_entwicklung.svg",
+   "dim": 0.86,
+   "titel": "So läuft die mündliche Prüfung",
+   "kasten": "Partnerarbeit: A erklärt, B hört zu und hakt ab. Dann wechseln (je 3 Minuten).",
+   "punkte": [
+    "Aufgabe 1 (Wissen): Beschreibe den Aufbau der Stadt vom Zentrum bis zum Rand.",
+    "Aufgabe 2 (Erklären): Erkläre, warum am Stadtrand Slums entstehen.",
+    "Aufgabe 3 (Bewerten): Vergleiche mit einer europäischen Stadt und beurteile: Abreißen oder verbessern?"
+   ],
+   "notiz": "A beantwortet Aufgabe 1 und 2, B Aufgabe 3, dann umgekehrt. Ruhig mit Fachwörtern: Push/Pull, Landflucht, Slum, Gated Community, Segregation. Nächste Folie = Erwartungshorizont zum Abhaken."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Verstädterung: alles zusammen · Prüfungstraining · Lösung",
+   "titel": "Das sollte drin sein",
+   "spalten": [
+    [
+     "Aufgabe 1 und 2",
+     [
+      "Zentrum: Hochhäuser, Banken",
+      "Reiche: Gated Communities",
+      "Slums am Rand, Hang, Fluss",
+      "Landflucht: Push und Pull",
+      "wächst schneller, als gebaut wird"
+     ],
+     "teal"
+    ],
+    [
+     "Aufgabe 3",
+     [
+      "Europa: Altstadt, wächst langsam",
+      "hier: Arm und Reich getrennt (Segregation)",
+      "Meinung + Begründung mit „weil“"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Tipp: Fachwörter benutzen und immer mit „weil“ begründen.",
+   "notiz": "B hakt beim Partner ab, was genannt wurde. Kurz fragen: Was hat am häufigsten gefehlt? Meist die Begründung bei Aufgabe 3."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Verstädterung: alles zusammen · Lernzettel",
+   "bild": "img/mumbai.jpg",
+   "farbe": "yel",
+   "punkte": [
+    "Verstädterung, Verstädterungsgrad, Urbanisierung",
+    "Megacity (mehr als 10 Mio.) und Global City (steuert die Weltwirtschaft)",
+    "Industrieland, Schwellenland, Entwicklungsland",
+    "Landflucht, Push- und Pull-Faktoren",
+    "Slum, Segregation, Gated Community, Suburbanisierung"
+   ],
+   "notiz": "Diese Wörter muss man für die Prüfung erklären können. Hausaufgabe/Lernauftrag: Jeden Begriff im Heft suchen und einem Partner in einem Satz erklären können."
+  },
+  {
+   "typ": "exit",
+   "kicker": "Verstädterung: alles zusammen · Exit-Ticket",
+   "bild": "img/mumbai.jpg",
+   "frage": "Wie fit bist du im Thema Verstädterung?",
+   "satz": "Das muss ich noch üben:",
+   "notiz": "Zum Schluss: Ampel antippen und einen Satz schreiben. Die Sätze siehst nur du am Handy. So weißt du, was vor der Prüfung noch einmal drankommen sollte."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/mumbai.jpg",
+   "dim": 0.35,
+   "titel": "Thema geschafft!",
+   "unter": "+ Verstädterung komplett",
+   "naechste": "Neues Thema",
+   "notiz": "Thema Verstädterung abgeschlossen."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "titel": "EU 6: Die EU hilft – Regionalförderung",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/eu_reich_arm.svg",
+   "dim": 0.6,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Die EU hilft: Regionalförderung",
+   "unter": "Stunde 6: Förderung schwächerer Regionen",
+   "notiz": "Überschrift ins Heft. Wiederholung: Was sind räumliche Disparitäten? Wo liegen die ärmeren Regionen der EU?"
+  },
+  {
+   "typ": "abst",
+   "kicker": "Einstieg",
+   "frage": "Woher hat die EU ihr Geld?",
+   "optionen": [
+    "Sie druckt es selbst",
+    "Die Mitgliedstaaten zahlen ein",
+    "Von Spenden",
+    "Von Banken"
+   ],
+   "richtig": 1,
+   "notiz": "Auflösung: Den größten Teil zahlen die Mitgliedstaaten, reiche Länder mehr als arme, dazu kommen Zölle an den Außengrenzen. Deutschland zahlt am meisten ein. Gedruckt wird der Euro von den Zentralbanken, das ist aber kein Geld für den EU-Haushalt."
+  },
+  {
+   "typ": "kreislauf",
+   "kicker": "So funktioniert es",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85,
+   "mitte": "EU-Haushalt",
+   "schritte": [
+    [
+     "Alle Staaten zahlen ein, reiche mehr",
+     "teal"
+    ],
+    [
+     "Die EU gibt Geld an schwächere Regionen",
+     "yel"
+    ],
+    [
+     "Dort entstehen Straßen, Schulen, Firmen",
+     "ora"
+    ],
+    [
+     "Die Region holt auf und zahlt später selbst mehr ein",
+     "pink"
+    ]
+   ],
+   "nacheinander": true,
+   "fuss": "Ziel: Die Unterschiede zwischen den Regionen sollen kleiner werden.",
+   "notiz": "Kreislauf Schritt für Schritt aufdecken und ins Heft zeichnen. Rund ein Drittel des EU-Haushalts geht in die Regionalförderung (Kohäsionspolitik)."
+  },
+  {
+   "typ": "text",
+   "kicker": "Die Fördertöpfe",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85,
+   "titel": "Drei wichtige EU-Töpfe",
+   "chips": [
+    "EFRE: Straßen, Internet, Firmen",
+    "ESF+: Ausbildung und Arbeit",
+    "JTF: Hilfe für Kohleregionen"
+   ],
+   "punkte": [
+    "EFRE = Europäischer Fonds für regionale Entwicklung",
+    "ESF+ = Europäischer Sozialfonds",
+    "JTF = Fonds für einen gerechten Übergang (Kohleausstieg)"
+   ],
+   "notiz": "Abkürzungen nur ins Heft, nicht auswendig lernen lassen. Wichtig ist, was man damit macht. Thüringen bekommt Geld aus allen drei Töpfen (JTF z. B. für das Altenburger Land wegen Kohle), Sachsen-Anhalt, Sachsen und Brandenburg vor allem für die Kohleregionen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Gibt es das auch bei uns?",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.82,
+   "titel": "EU-Geld in Thüringen",
+   "punkte": [
+    "Schnelles Internet im Gewerbegebiet",
+    "Neue Maschinen für kleine Firmen",
+    "Radwege und Hochwasserschutz",
+    "Berufsorientierung und Praktika an Schulen",
+    "Kurse für Menschen, die Arbeit suchen"
+   ],
+   "nacheinander": true,
+   "fuss": "Achtet mal auf Schilder: „Gefördert durch die Europäische Union“.",
+   "notiz": "Hausaufgabe/Auftrag bis nächste Woche: Wer findet in Schleiz oder im Heimatort ein EU-Schild? Foto machen. Viele Thüringer Schulen hatten ESF-Projekte zur Berufsorientierung."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Arbeitsphase",
+   "frage": "Aus welchem Topf kommt das Geld?",
+   "kategorien": [
+    [
+     "EFRE",
+     "Straßen, Internet, Firmen",
+     "teal"
+    ],
+    [
+     "ESF+",
+     "Ausbildung, Arbeit",
+     "yel"
+    ],
+    [
+     "JTF",
+     "Kohleregionen",
+     "pink"
+    ]
+   ],
+   "karten": [
+    [
+     "Glasfaser für ein Gewerbegebiet",
+     0
+    ],
+    [
+     "Neue Maschinen für eine Tischlerei",
+     0
+    ],
+    [
+     "Ein neuer Radweg",
+     0
+    ],
+    [
+     "Ein Bewerbungstraining für Jugendliche",
+     1
+    ],
+    [
+     "Ein Sprachkurs für Arbeitssuchende",
+     1
+    ],
+    [
+     "Umschulung für einen Kohle-Kumpel",
+     2
+    ],
+    [
+     "Neue Firma statt Kraftwerk in der Lausitz",
+     2
+    ]
+   ],
+   "notiz": "Partner sortieren. Auflösung besprechen. Die Umschulung könnte auch ESF+ sein, in einer Kohleregion zahlt das oft der JTF."
+  },
+  {
+   "typ": "text",
+   "kicker": "Definition",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85,
+   "titel": "EU-Regionalförderung",
+   "kasten": "Die EU gibt Geld an Regionen, die wirtschaftlich schwächer sind. So sollen die Unterschiede (Disparitäten) zwischen den Regionen kleiner werden.",
+   "notiz": "Definition ins Heft."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Klappt das?",
+   "bild": "img/eu_reich_arm.svg",
+   "dim": 0.78,
+   "titel": "Beispiel Polen",
+   "spalten": [
+    [
+     "2004 (EU-Beitritt)",
+     [
+      "Wirtschaftskraft: etwa halb so viel wie der EU-Durchschnitt",
+      "schlechte Straßen, alte Fabriken"
+     ],
+     "pink"
+    ],
+    [
+     "Heute",
+     [
+      "Wirtschaftskraft: über 80 % des EU-Durchschnitts",
+      "neue Autobahnen, viele Firmen, auch Zulieferer für Eisenach"
+     ],
+     "teal"
+    ]
+   ],
+   "kasten": "Polen hat stark aufgeholt, auch mit viel Geld von der EU.",
+   "notiz": "Polen bekam von allen EU-Staaten das meiste Fördergeld. BIP je Einwohner in Kaufkraft: 2004 etwa 50 %, 2025 81 % des EU-Durchschnitts (Eurostat). Rückbezug auf Stunde 4 (Zulieferer) und 5 (Karte). Gegenstimme: Kritiker sagen, das Geld wird manchmal verschwendet oder es kommt nicht bei den Menschen an."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Merke",
+   "bild": "img/eu_stumm_eu.svg",
+   "heft": true,
+   "farbe": "teal",
+   "punkte": [
+    "Alle EU-Staaten zahlen in den EU-Haushalt ein, reiche Länder mehr.",
+    "Mit dem Geld fördert die EU schwächere Regionen: Straßen, Internet, Firmen, Ausbildung.",
+    "So sollen die Unterschiede zwischen armen und reichen Regionen kleiner werden."
+   ],
+   "notiz": "Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.5,
+   "titel": "Mission geschafft!",
+   "unter": "+ EU-Haushalt  + Regionalförderung",
+   "naechste": "Strukturwandel: Die Lausitz nach der Kohle",
+   "notiz": "Ausblick: Was passiert mit einer Region, wenn die Kohle wegfällt? Nächste Stunde: die Lausitz."
+  }
+ ]
+}

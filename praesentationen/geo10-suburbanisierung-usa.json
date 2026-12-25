@@ -1,0 +1,193 @@
+{
+ "titel": "Raus aus der Stadt: Suburbanisierung in den USA",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/st_usa.svg",
+   "dim": 0.5,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Raus aus der Stadt: Suburbanisierung",
+   "unter": "Die Stadt in den USA",
+   "notiz": "Neue Überschrift ins Heft: „Raus aus der Stadt: Suburbanisierung“. Rückblick: In der Stadt im Entwicklungsland wohnen die Armen am Rand. In den USA ist es fast umgekehrt."
+  },
+  {
+   "typ": "beitritt",
+   "bild": "img/st_usa.svg",
+   "dim": 0.8,
+   "kicker": "Suburbanisierung in den USA · Einstieg",
+   "titel": "iPads raus!",
+   "unter": "QR-Code scannen und Vornamen eingeben. Gleich kommt eine Schätzfrage.",
+   "notiz": "Alle scannen den QR-Code. Das ist die einzige iPad-Phase heute."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Suburbanisierung in den USA · Schätzfrage",
+   "bild": "img/st_usa.svg",
+   "frage": "Wie viele Kilometer fährt ein Autofahrer in den USA im Durchschnitt pro Tag?",
+   "optionen": [
+    "etwa 5 km",
+    "etwa 15 km",
+    "etwa 50 km",
+    "etwa 150 km"
+   ],
+   "richtig": 2,
+   "notiz": "Auflösung: knapp 50 km am Tag (AAA Foundation, American Driving Survey: rund 30 Meilen pro Fahrer und Tag). Warum so viel? Weil viele weit draußen wohnen und alles mit dem Auto erledigen: Arbeit, Schule, Einkaufen. Darum geht es heute."
+  },
+  {
+   "typ": "text",
+   "kicker": "Suburbanisierung in den USA · Familie Miller",
+   "bild": "img/st_usa.svg",
+   "dim": 0.82,
+   "titel": "Familie Miller zieht um",
+   "kasten": "Chicago, 1960: Familie Miller wohnt in einer kleinen Mietwohnung in der Innenstadt.",
+   "punkte": [
+    "„Es ist laut, eng und die Luft ist schlecht.“",
+    "„Nachts trauen wir uns kaum auf die Straße.“",
+    "„Draußen vor der Stadt gibt es billiges Land.“",
+    "„Dort bekommen wir ein eigenes Haus mit Garten und Garage.“",
+    "„Mit dem neuen Highway ist Papa in 30 Minuten im Büro.“"
+   ],
+   "nacheinander": true,
+   "notiz": "Ein Schüler liest vor. Frage: Was davon ist ein Push-Faktor (drückt aus der Stadt weg), was ein Pull-Faktor (zieht in den Vorort)? Push und Pull kennen sie schon. Partnerarbeit 2 Minuten, dann nächste Folie."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Suburbanisierung in den USA · Lösung",
+   "heft": true,
+   "titel": "Warum ziehen die Millers raus?",
+   "spalten": [
+    [
+     "Push: weg aus der Innenstadt",
+     [
+      "Lärm, Enge, schlechte Luft",
+      "Kriminalität",
+      "teure, kleine Wohnungen"
+     ],
+     "pink"
+    ],
+    [
+     "Pull: hin in den Vorort",
+     [
+      "billiges Land, eigenes Haus mit Garten",
+      "Ruhe und Grün",
+      "mit Auto und Highway schnell in der Stadt"
+     ],
+     "teal"
+    ]
+   ],
+   "kasten": "Wie bei der Landflucht: Push-Faktoren drücken weg, Pull-Faktoren ziehen an.",
+   "notiz": "Ins Heft als Tabelle. Hinweis: Das Auto und die Highways waren die Voraussetzung, ohne Auto kein Leben im Vorort."
+  },
+  {
+   "typ": "text",
+   "kicker": "Definitionen",
+   "heft": true,
+   "bild": "img/st_usa.svg",
+   "dim": 0.86,
+   "titel": "Suburbanisierung",
+   "kasten": "Suburbanisierung = Menschen ziehen aus der Stadt in die Vororte am Stadtrand (Suburbs). Später folgen Geschäfte und Firmen.",
+   "chips": [
+    "sub = unter, nahe",
+    "urbs = Stadt",
+    "Suburb = Vorort"
+   ],
+   "notiz": "Definition abschreiben. Das Wort zerlegen hilft beim Merken. Suburbanisierung gibt es auch in Europa, in den USA war sie aber besonders stark (ab etwa 1950)."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Suburbanisierung in den USA · Modell",
+   "bild": "img/st_usa.svg",
+   "fit": "contain",
+   "titel": "So ist eine Stadt in den USA aufgebaut",
+   "notiz": "Von links nach rechts lesen. Downtown: Wolkenkratzer mit Büros und Banken, abends leer. Innenstadt-Ring: alte Häuser, viele stehen leer, hier wohnen die, die sich kein Haus und kein Auto leisten können. Suburbs: endlose Einfamilienhaus-Siedlungen. Ganz außen: Shopping Mall und Bürozentren, weil die Kunden ja draußen wohnen. Vergleich zur letzten Stunde: In der Stadt im Entwicklungsland wohnen die Armen am Rand, in den USA eher innen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Suburbanisierung in den USA · Folgen",
+   "bild": "img/st_usa.svg",
+   "dim": 0.84,
+   "titel": "Was passiert mit der Stadt?",
+   "punkte": [
+    "Die Stadt wächst immer weiter in die Fläche, Felder und Wald verschwinden.",
+    "Ohne Auto geht nichts: Stau, Abgase, lange Wege.",
+    "Läden und Firmen ziehen hinterher, die Innenstadt verödet.",
+    "Zurück bleiben die Armen, die Stadt hat weniger Steuern.",
+    "Arme innen, Reiche außen: wieder Segregation."
+   ],
+   "nacheinander": true,
+   "notiz": "Nacheinander aufdecken. Fachwort für das Ausfransen der Stadt: Zersiedelung (engl. urban sprawl), muss nicht ins Heft. Rückbezug: Segregation kennen sie aus der letzten Stunde."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Suburbanisierung in den USA · Beispiel Detroit",
+   "bild": "img/st_usa.svg",
+   "dim": 0.78,
+   "titel": "Detroit: Die Stadt schrumpft",
+   "unter": "Einwohner der Kernstadt (ohne Vororte)",
+   "spalten": [
+    [
+     "1950",
+     [
+      "1,85 Millionen Einwohner",
+      "Autostadt: Ford, General Motors",
+      "volle Innenstadt"
+     ],
+     "teal"
+    ],
+    [
+     "2020",
+     [
+      "0,64 Millionen Einwohner",
+      "viele Häuser leer und verfallen",
+      "die meisten wohnen in den Suburbs"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Fast zwei Drittel der Einwohner sind weggezogen, viele davon in die Vororte.",
+   "notiz": "Zahlen: US Census 1950 (1.849.568) und 2020 (639.111). Die Region Detroit insgesamt ist nicht geschrumpft, die Menschen sind nur aus der Kernstadt in die Suburbs gezogen. Dazu kamen Fabrikschließungen. Frage: Wer zieht als Erstes weg? (Die, die es sich leisten können.)"
+  },
+  {
+   "typ": "text",
+   "kicker": "Suburbanisierung in den USA · Und bei uns?",
+   "bild": "img/st_europa.svg",
+   "dim": 0.84,
+   "titel": "Gibt es das auch in Thüringen?",
+   "kasten": "Ja! Auch bei uns ziehen Familien an den Stadtrand oder ins Umland.",
+   "chips": [
+    "Neubaugebiet am Ortsrand",
+    "Supermarkt auf der grünen Wiese",
+    "Pendeln mit dem Auto nach Jena oder Gera"
+   ],
+   "punkte": [
+    "Nach 1990 zogen viele aus Leipzig und Erfurt ins Umland in ein eigenes Haus.",
+    "Aber: Unsere Innenstädte sind nicht so verödet wie Detroit, es gibt Bus und Bahn und die Altstadt."
+   ],
+   "notiz": "Konkret machen: Wo ist in Schleiz das neueste Baugebiet? Wo ist der große Supermarkt? Wer von euch wird morgens mit dem Auto gebracht? Suburbanisierung ist also kein reines USA-Thema."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Suburbanisierung in den USA",
+   "bild": "img/st_usa.svg",
+   "heft": true,
+   "farbe": "yel",
+   "punkte": [
+    "Suburbanisierung: Menschen ziehen aus der Stadt in die Vororte (Suburbs). Später folgen Geschäfte und Firmen.",
+    "Gründe: Haus mit Garten, Ruhe und billiges Land (Pull), Lärm, Enge und Kriminalität in der Stadt (Push). Voraussetzung ist das Auto.",
+    "Folgen: Die Stadt wächst in die Fläche, es gibt viel Autoverkehr, die Innenstadt verödet und Arme bleiben dort zurück."
+   ],
+   "notiz": "Drei Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/mumbai.jpg",
+   "dim": 0.35,
+   "titel": "Mission geschafft!",
+   "unter": "+ Suburbanisierung  + Stadt in den USA",
+   "naechste": "Wie wird die Stadt besser? Lösungen",
+   "notiz": "Ausblick: Wir kennen jetzt viele Probleme der Städte. Nächste Stunde suchen wir Lösungen."
+  }
+ ]
+}

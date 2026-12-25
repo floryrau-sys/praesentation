@@ -1,0 +1,213 @@
+{
+ "titel": "EU 7: Strukturwandel – die Lausitz nach der Kohle",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.5,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Strukturwandel: Die Lausitz nach der Kohle",
+   "unter": "Stunde 7: Eine Region in Deutschland verändert sich",
+   "notiz": "Überschrift ins Heft. Wiederholung: Was ist der JTF? (Hilfe für Kohleregionen)."
+  },
+  {
+   "typ": "tipp",
+   "kicker": "Einstieg",
+   "frage": "Wo liegt Cottbus, die größte Stadt der Lausitz?",
+   "bild": "img/eu_stumm.svg",
+   "ratio": 1.003,
+   "ziel": [
+    52.25,
+    52.61
+   ],
+   "radius": 4,
+   "name": "Cottbus (Lausitz)",
+   "info": "Die Lausitz liegt im Osten Deutschlands in Brandenburg und Sachsen, an der Grenze zu Polen. Von Schleiz sind es etwa 3 Stunden mit dem Auto.",
+   "notiz": "Schüler tippen auf der Karte. Hilfe: an der Grenze zu Polen, südöstlich von Berlin. Danach im Atlas die Lausitz suchen (Deutschland, Bodenschätze/Wirtschaft)."
+  },
+  {
+   "typ": "text",
+   "kicker": "Die Lausitz früher",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.82,
+   "titel": "Das Land der Braunkohle",
+   "punkte": [
+    "Riesige Tagebaue: Bagger holen Braunkohle aus der Erde.",
+    "Große Kraftwerke machen daraus Strom, z. B. Jänschwalde und Schwarze Pumpe.",
+    "1989 arbeiteten rund 80.000 Menschen in der Kohle.",
+    "Nach 1990 schlossen viele Tagebaue, Zehntausende verloren ihre Arbeit.",
+    "Viele junge Leute zogen weg, ganze Dörfer wurden für die Kohle abgebaggert."
+   ],
+   "nacheinander": true,
+   "notiz": "Heute arbeiten noch weniger als 10.000 Menschen direkt in der Lausitzer Braunkohle (LEAG und Kraftwerke). Ganz konkret: Stellt euch vor, in Schleiz würde der größte Arbeitgeber schließen. Was passiert mit den Familien, den Geschäften, der Schule?"
+  },
+  {
+   "typ": "text",
+   "kicker": "Definition",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85,
+   "titel": "Strukturwandel",
+   "kasten": "Strukturwandel bedeutet: Die Wirtschaft einer Region verändert sich grundlegend. Alte Branchen (z. B. Kohle) verschwinden, neue entstehen (z. B. neue Industrie, Forschung, Tourismus).",
+   "notiz": "Definition ins Heft. Bezug zur Industrialisierung: Auch damals gab es einen Strukturwandel, vom Dorf in die Fabrik."
+  },
+  {
+   "typ": "text",
+   "kicker": "Jetzt kommt der Kohleausstieg",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.82,
+   "titel": "Schluss mit Kohle bis 2038",
+   "punkte": [
+    "Kohlekraftwerke stoßen viel CO₂ aus, das schadet dem Klima.",
+    "Deutschland hat 2020 beschlossen: Spätestens 2038 geht das letzte Kohlekraftwerk vom Netz.",
+    "Dann fallen in der Lausitz die letzten Kohle-Arbeitsplätze weg."
+   ],
+   "nacheinander": true,
+   "fuss": "Was soll aus der Region werden?",
+   "notiz": "Frage an die Klasse (Zuruf): Was braucht die Lausitz jetzt? Ideen sammeln, dann nächste Folie."
+  },
+  {
+   "typ": "text",
+   "kicker": "Das Neue",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.82,
+   "titel": "Was in der Lausitz entsteht",
+   "chips": [
+    "ICE-Werk der Bahn in Cottbus: 1.200 Arbeitsplätze",
+    "Medizin-Universität in Cottbus (seit 2024)",
+    "Industriepark Schwarze Pumpe: über 100 Firmen",
+    "Lausitzer Seenland: Urlaub in alten Tagebauen"
+   ],
+   "punkte": [
+    "Dazu: Batteriefabrik in Kamenz, Forschungszentren in Görlitz"
+   ],
+   "notiz": "Die alten Tagebaue werden geflutet, so entsteht das größte künstliche Seengebiet Europas (Tourismus). Das ICE-Instandhaltungswerk der Deutschen Bahn in Cottbus ist ein Vorzeigeprojekt. Medizinische Universität Lausitz – Carl Thiem seit 2024."
+  },
+  {
+   "typ": "mindmap",
+   "kicker": "Tafelbild · Wer macht mit?",
+   "heft": true,
+   "titel": "Akteure im Strukturwandel",
+   "mitte": "Strukturwandel Lausitz",
+   "aeste": [
+    [
+     "EU",
+     "gibt Geld aus dem JTF-Topf",
+     "yel"
+    ],
+    [
+     "Bund",
+     "bis zu 17 Mrd. Euro für die Lausitz, z. B. ICE-Werk",
+     "teal"
+    ],
+    [
+     "Länder Brandenburg und Sachsen",
+     "planen, gründen Hochschulen",
+     "ora"
+    ],
+    [
+     "Firmen und Menschen",
+     "Firmen siedeln sich an, Menschen schulen um, bleiben oder ziehen weg",
+     "pink"
+    ]
+   ],
+   "notiz": "Lehrplan: Wirtschaftsentwicklung als Zusammenspiel verschiedener Akteure. Ins Heft. Akteur = jemand, der handelt und entscheidet. Der Bund gibt den Kohleregionen bis 2038 insgesamt bis zu 40 Mrd. Euro, rund 17 Mrd. für die Lausitz."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Arbeitsphase",
+   "frage": "Wer entscheidet das?",
+   "kategorien": [
+    [
+     "Politik",
+     "EU, Bund, Land",
+     "teal"
+    ],
+    [
+     "Firmen",
+     "Unternehmen",
+     "ora"
+    ],
+    [
+     "Menschen vor Ort",
+     "Bürger",
+     "pink"
+    ]
+   ],
+   "karten": [
+    [
+     "Der Bundestag beschließt den Kohleausstieg",
+     0
+    ],
+    [
+     "Die EU gibt Geld aus dem JTF",
+     0
+    ],
+    [
+     "Brandenburg gründet eine Medizin-Uni",
+     0
+    ],
+    [
+     "Die Bahn baut ein ICE-Werk in Cottbus",
+     1
+    ],
+    [
+     "Ein Batteriehersteller baut eine Fabrik",
+     1
+    ],
+    [
+     "Ein Kumpel macht eine Umschulung zum Elektriker",
+     2
+    ],
+    [
+     "Eine junge Familie bleibt und baut ein Haus",
+     2
+    ],
+    [
+     "Ein Paar eröffnet eine Pension am See",
+     2
+    ]
+   ],
+   "notiz": "Partner sortieren. Auflösung. Die Pension: Menschen vor Ort, auch wenn es eine kleine Firma ist. Zusammenhang betonen: Nur wenn alle mitmachen, klappt der Strukturwandel."
+  },
+  {
+   "typ": "text",
+   "kicker": "Und in Thüringen?",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.82,
+   "titel": "Strukturwandel in Jena",
+   "punkte": [
+    "Zu DDR-Zeiten arbeiteten Zehntausende im großen Betrieb Carl Zeiss Jena.",
+    "Nach 1990 brach vieles weg, viele verloren ihre Arbeit.",
+    "Aus dem alten Betrieb entstanden Zeiss, Jenoptik und viele kleine Optik-Firmen.",
+    "Heute ist Jena eine wachsende Stadt mit Forschung, Uni und vielen Arbeitsplätzen."
+   ],
+   "nacheinander": true,
+   "notiz": "Positives Beispiel aus Thüringen, das die Schüler kennen. Auch hier haben Politik (Land Thüringen, Treuhand), Firmen und Menschen zusammengewirkt. Wer war schon in Jena? Wer will dort mal arbeiten oder studieren?"
+  },
+  {
+   "typ": "merke",
+   "kicker": "Merke",
+   "bild": "img/eu_stumm_eu.svg",
+   "heft": true,
+   "farbe": "ora",
+   "punkte": [
+    "Strukturwandel: Alte Branchen wie die Kohle verschwinden, neue entstehen.",
+    "In der Lausitz endet die Kohle spätestens 2038, neue Arbeitsplätze entstehen bei Bahn, Uni, Industrie und Tourismus.",
+    "Der Wandel klappt nur, wenn EU, Bund, Länder, Firmen und Menschen zusammenarbeiten."
+   ],
+   "notiz": "Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.5,
+   "titel": "Mission geschafft!",
+   "unter": "+ Strukturwandel  + Akteure",
+   "naechste": "EU-Check: Wiederholung",
+   "notiz": "Ausblick: Nächste Stunde wiederholen wir die ganze Einheit."
+  }
+ ]
+}
