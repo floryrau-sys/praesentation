@@ -1,0 +1,218 @@
+{
+ "titel": "Weltmeere 1: Die Meere der Erde im Überblick",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/mw_titel.jpg",
+   "dim": 0.35,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Die Weltmeere",
+   "unter": "Neue Einheit · Stunde 1: Die Meere der Erde im Überblick",
+   "notiz": "Neue Einheit „Die Weltmeere“. Überschrift ins Heft. Plan der Einheit: Überblick (heute), Handelsweg, Fischerei, Rohstoffe und Energie, Meere in Gefahr, Meere schützen. Die Meere 1–24 heute stehen alle auf der Prüfungsliste für die mündliche Prüfung."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Einstieg",
+   "frage": "Wie viel der Erdoberfläche ist von Meer bedeckt?",
+   "optionen": [
+    "etwa 30 %",
+    "etwa 50 %",
+    "etwa 70 %",
+    "etwa 90 %"
+   ],
+   "richtig": 2,
+   "notiz": "Alle tippen am iPad. Klick löst auf: 71 % der Erde sind Meer, deshalb „blauer Planet“. Wer vom Weltall auf die Erde schaut, sieht vor allem Wasser."
+  },
+  {
+   "typ": "text",
+   "kicker": "Der blaue Planet",
+   "bild": "img/mw_titel.jpg",
+   "dim": 0.72,
+   "titel": "Die Erde ist ein Wasserplanet",
+   "chips": [
+    "71 % Meer",
+    "97 % des Wassers ist salzig",
+    "5 Ozeane",
+    "11.000 m tief"
+   ],
+   "nacheinander": true,
+   "fuss": "Alle Ozeane hängen zusammen. Eigentlich gibt es nur ein großes Weltmeer.",
+   "notiz": "Chips nacheinander. 11.000 m: Marianengraben im Pazifik, der Mount Everest (8.849 m) würde komplett darin verschwinden. Nur 3 % des Wassers ist Süßwasser, und davon ist das meiste Eis."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Ins Heft",
+   "heft": true,
+   "bild": "img/mw_titel.jpg",
+   "dim": 0.75,
+   "titel": "Ozean oder Nebenmeer?",
+   "spalten": [
+    [
+     "Ozean",
+     [
+      "riesige Wasserfläche zwischen den Kontinenten",
+      "sehr tief (oft über 4.000 m)",
+      "Beispiel: Atlantischer Ozean"
+     ],
+     "teal"
+    ],
+    [
+     "Nebenmeer",
+     [
+      "Teil eines Ozeans",
+      "teilweise von Land oder Inseln umgeben",
+      "Beispiel: Nordsee, Mittelmeer"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Merke: Jedes Nebenmeer gehört zu einem Ozean. Die Nordsee gehört zum Atlantik.",
+   "notiz": "Abschreiben lassen. Konkret: Die Nordsee ist wie ein Zimmer im großen Haus Atlantik, mit offener Tür nach Norden."
+  },
+  {
+   "typ": "text",
+   "kicker": "Heftauftrag",
+   "heft": true,
+   "bild": "img/mw_titel.jpg",
+   "dim": 0.8,
+   "titel": "Lege im Heft drei Spalten an",
+   "chips": [
+    "Ozeane (1–5)",
+    "Nebenmeere der Welt (6–17)",
+    "Meere Europas (18–24)"
+   ],
+   "punkte": [
+    "Wir gehen die Karten der Reihe nach durch.",
+    "Schreibe immer Nummer und Namen auf.",
+    "Suche jedes Meer zusätzlich im Atlas."
+   ],
+   "notiz": "Drei Spalten im Heft, Querformat oder Doppelseite. Atlas bereitlegen lassen (Weltkarte physisch)."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Topografie · Ozeane",
+   "titel": "Die 5 Ozeane",
+   "bild": "img/m_ozeane.jpg",
+   "farbe": "teal",
+   "liste": [
+    "1 Pazifischer Ozean",
+    "2 Atlantischer Ozean",
+    "3 Indischer Ozean",
+    "4 Nordpolarmeer",
+    "5 Südpolarmeer"
+   ],
+   "notiz": "Erst raten lassen („Wer kennt die Namen?“), Klick zeigt die Namen, dann ins Heft. Pazifik = größter Ozean, größer als alle Kontinente zusammen. Der Pazifik erscheint links und rechts, weil die Karte ihn in der Mitte durchschneidet. Südpolarmeer rund um die Antarktis (Karte endet vorher)."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Topografie · Nebenmeere",
+   "titel": "Nebenmeere: Amerika",
+   "bild": "img/m_nm_amerika.jpg",
+   "farbe": "pink",
+   "liste": [
+    "6 Karibisches Meer",
+    "7 Golf von Mexiko",
+    "8 Hudson Bay",
+    "9 Labradorsee"
+   ],
+   "notiz": "Klick = Namen. Golf von Mexiko: dort mündet der Mississippi. Karibisches Meer: zwischen Mittelamerika, Südamerika und den Karibikinseln (Kuba). Hudson Bay: riesige Bucht in Kanada, im Winter zugefroren. Labradorsee: zwischen Kanada und Grönland."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Topografie · Nebenmeere",
+   "titel": "Nebenmeere: Asien und Australien",
+   "bild": "img/m_nm_asien.jpg",
+   "farbe": "pink",
+   "liste": [
+    "10 Beringmeer",
+    "11 Japanisches Meer",
+    "12 Südchinesisches Meer",
+    "13 Golf von Bengalen",
+    "14 Arabisches Meer",
+    "15 Persischer Golf",
+    "16 Rotes Meer",
+    "17 Tasmansee"
+   ],
+   "notiz": "Klick = Namen. Persischer Golf: viel Erdöl (kommt in Stunde 4). Rotes Meer: Weg zum Suezkanal (Stunde 2). Beringmeer: zwischen Russland und Alaska, hier wird der Fisch für Fischstäbchen gefangen (Stunde 3). Golf von Bengalen: dort mündet der Ganges. Tasmansee zwischen Australien und Neuseeland."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Topografie · Europa",
+   "titel": "Meere Europas",
+   "bild": "img/m_europa.jpg",
+   "farbe": "ora",
+   "liste": [
+    "18 Europäisches Nordmeer",
+    "19 Nordsee",
+    "20 Ostsee",
+    "21 Mittelmeer",
+    "22 Adriatisches Meer",
+    "23 Ägäisches Meer",
+    "24 Schwarzes Meer"
+   ],
+   "notiz": "Deutschland grenzt an Nordsee und Ostsee. Adria: zwischen Italien und Kroatien (Urlaub). Ägäis: zwischen Griechenland und Türkei. Schwarzes Meer: dort mündet die Donau. Das Europäische Nordmeer liegt nördlich von Großbritannien vor Norwegen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Partnerarbeit · Atlas",
+   "heft": true,
+   "bild": "img/mw_titel.jpg",
+   "dim": 0.82,
+   "titel": "Meer-Detektive: Welches Meer bin ich?",
+   "punkte": [
+    "a  Ich bin der größte Ozean der Erde.",
+    "b  Ich trenne Europa von Afrika.",
+    "c  Ich liege zwischen Afrika und der Arabischen Halbinsel.",
+    "d  Ich liege rund um den Nordpol.",
+    "e  Ich liege zwischen Italien und Kroatien.",
+    "f  Zwischen Iran und Arabien, unter mir liegt viel Erdöl.",
+    "g  Ich liege zwischen Australien und Neuseeland.",
+    "h  An mich grenzt Deutschland im Osten."
+   ],
+   "notiz": "Zu zweit mit Atlas, Antworten ins Heft (nur Buchstabe + Name). Ca. 6 Minuten. Wer fertig ist: selbst ein Rätsel für den Nachbarn ausdenken."
+  },
+  {
+   "typ": "text",
+   "kicker": "Lösung",
+   "bild": "img/mw_titel.jpg",
+   "dim": 0.82,
+   "titel": "Lösung: Meer-Detektive",
+   "chips": [
+    "a Pazifischer Ozean",
+    "b Mittelmeer",
+    "c Rotes Meer",
+    "d Nordpolarmeer",
+    "e Adriatisches Meer",
+    "f Persischer Golf",
+    "g Tasmansee",
+    "h Ostsee"
+   ],
+   "notiz": "Vergleichen, Fehler verbessern."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Die Weltmeere",
+   "bild": "img/mw_titel.jpg",
+   "heft": true,
+   "farbe": "teal",
+   "punkte": [
+    "Gut 70 % der Erdoberfläche sind von Meer bedeckt.",
+    "Es gibt 5 Ozeane: Pazifik, Atlantik, Indischer Ozean, Nordpolarmeer und Südpolarmeer. Der Pazifik ist der größte.",
+    "Nebenmeere sind Teile eines Ozeans, die teilweise von Land umgeben sind, z. B. Nordsee, Mittelmeer, Rotes Meer.",
+    "Deutschland grenzt an die Nordsee und die Ostsee."
+   ],
+   "notiz": "Merksätze ins Heft. Hausaufgabe/Üben: Meere 1–24 lernen (Prüfungsliste Nr. 1–25)."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/mw_titel.jpg",
+   "dim": 0.35,
+   "titel": "Mission geschafft!",
+   "unter": "+ 5 Ozeane  + 12 Nebenmeere  + 7 Meere Europas",
+   "naechste": "Meere als Handelsweg: Wie kommt dein Handy nach Schleiz?",
+   "notiz": "Ausblick auf die nächste Stunde."
+  }
+ ]
+}

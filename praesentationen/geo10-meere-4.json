@@ -1,0 +1,192 @@
+{
+ "titel": "Weltmeere 4: Rohstoffe und Energie aus dem Meer",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/mw_energie.jpg",
+   "dim": 0.35,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Schatzkammer Meer",
+   "unter": "Rohstoffe und Energie aus dem Meer",
+   "notiz": "Überschrift ins Heft. Rückblick: Was bedeutet Überfischung?"
+  },
+  {
+   "typ": "wolke",
+   "kicker": "Einstieg",
+   "bild": "img/mw_energie.jpg",
+   "frage": "Was holen Menschen außer Fisch noch aus dem Meer?",
+   "max": 3,
+   "freigabe": true,
+   "notiz": "Jeder schickt bis zu 3 Wörter, du gibst sie am Handy frei. Erwartbar: Öl, Salz, Sand, Muscheln, Strom/Wind, Gas. Klick beendet die Eingabe."
+  },
+  {
+   "typ": "text",
+   "kicker": "Schätze im Meer",
+   "bild": "img/mw_energie.jpg",
+   "dim": 0.75,
+   "titel": "Was das Meer uns liefert",
+   "chips": [
+    "Erdöl und Erdgas",
+    "Strom aus Wind",
+    "Sand und Kies",
+    "Salz"
+   ],
+   "nacheinander": true,
+   "fuss": "Und ganz tief unten: Manganknollen mit Metallen für Akkus.",
+   "notiz": "Sand und Kies: für Beton, Häuser und Straßen, z. B. aus der Nordsee. Salz: Meerwasser verdunstet in flachen Becken (Salzgärten in Südeuropa)."
+  },
+  {
+   "typ": "text",
+   "kicker": "Rohstoff 1",
+   "bild": "img/mw_energie.jpg",
+   "dim": 0.8,
+   "titel": "Erdöl und Erdgas aus dem Meer",
+   "nacheinander": true,
+   "punkte": [
+    "Bohrinseln stehen mitten im Meer und bohren tief in den Meeresboden.",
+    "In der Nordsee fördern vor allem Norwegen und Großbritannien.",
+    "Rund um den Persischen Golf liegt das meiste Erdöl der Welt.",
+    "Ein Teil unseres Benzins und Heizgases kommt aus der Nordsee."
+   ],
+   "fuss": "Gefahr: 2010 explodierte eine Bohrinsel im Golf von Mexiko. 87 Tage lang floss Öl ins Meer.",
+   "notiz": "Persischer Golf = 15, Golf von Mexiko = 7 (Wiederholung Topografie). Deutschland hat eine eigene Bohrinsel im Wattenmeer (Mittelplate vor Schleswig-Holstein). Deepwater Horizon: 11 Arbeiter starben, Strände und Vögel voller Öl."
+  },
+  {
+   "typ": "text",
+   "kicker": "Energie",
+   "bild": "img/mw_energie.jpg",
+   "dim": 0.8,
+   "titel": "Strom vom Meer: Offshore-Windparks",
+   "nacheinander": true,
+   "punkte": [
+    "In Nord- und Ostsee stehen schon rund 1.700 Windräder.",
+    "Auf dem Meer weht der Wind stärker und gleichmäßiger als an Land.",
+    "Kabel am Meeresboden bringen den Strom an Land.",
+    "Neue Leitungen bringen ihn nach Süddeutschland, eine davon (SuedLink) führt durch Thüringen."
+   ],
+   "fuss": "„Offshore“ heißt „vor der Küste“, also auf dem Meer.",
+   "notiz": "Bis 2030 sollen es viel mehr werden. Problem: Bau ist teuer, Schweinswale werden vom Baulärm gestört. SuedLink verläuft durch Westthüringen (Wartburgkreis)."
+  },
+  {
+   "typ": "text",
+   "kicker": "Rohstoff der Zukunft?",
+   "bild": "img/mw_fisch.jpg",
+   "dim": 0.82,
+   "titel": "Manganknollen in der Tiefsee",
+   "nacheinander": true,
+   "punkte": [
+    "Klumpen so groß wie Kartoffeln liegen in 4.000 bis 6.000 m Tiefe, z. B. im Pazifik.",
+    "Sie enthalten Kupfer, Nickel und Kobalt, die man für Akkus in Handys und E-Autos braucht.",
+    "Riesige Maschinen müssten den Meeresboden absaugen.",
+    "Die Tiere dort wachsen sehr langsam, der Boden bräuchte Hunderte Jahre zur Erholung."
+   ],
+   "fuss": "Ob abgebaut werden darf, ist weltweit umstritten.",
+   "notiz": "Bezug zur Lebenswelt: Akku im eigenen Handy. Bisher gibt es keinen großen Abbau, aber mehrere Länder und Firmen wollen anfangen. Später Waage dazu."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Wem gehört das Meer?",
+   "heft": true,
+   "bild": "img/d_seerecht.jpg",
+   "fit": "contain",
+   "titel": "",
+   "notiz": "Seerecht der UN. Ins Heft als Skizze: Land | 12 Seemeilen Küstenmeer | bis 200 Seemeilen Wirtschaftszone | Hohe See. Eine Seemeile = 1,852 km. Im Küstenmeer gelten die Gesetze des Staates wie an Land. In der Wirtschaftszone darf nur dieser Staat fischen, bohren und Windparks bauen, Schiffe dürfen aber durchfahren. Die Hohe See gehört niemandem."
+  },
+  {
+   "typ": "text",
+   "kicker": "Partnerarbeit · Heft",
+   "heft": true,
+   "bild": "img/mw_energie.jpg",
+   "dim": 0.84,
+   "titel": "Erlaubt oder nicht erlaubt?",
+   "punkte": [
+    "a  Norwegen bohrt 100 km vor seiner Küste nach Erdöl.",
+    "b  Ein fremdes Fischerboot fischt 5 km vor der Küste Marokkos ohne Erlaubnis.",
+    "c  Ein deutsches Schiff fischt mitten im Atlantik.",
+    "d  Deutschland baut einen Windpark 80 km vor der Insel Sylt.",
+    "e  Ein Containerschiff fährt durch die Wirtschaftszone Frankreichs.",
+    "f  Ein anderes Land bohrt 300 km vor Norwegens Küste nach Öl."
+   ],
+   "notiz": "Zu zweit mit der Seerechts-Skizze, Antwort mit Begründung ins Heft (ja/nein + Zone). Tipp: 12 Seemeilen = 22 km, 200 Seemeilen = 370 km."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Lösung",
+   "bild": "img/mw_energie.jpg",
+   "dim": 0.8,
+   "titel": "Erlaubt oder nicht erlaubt?",
+   "spalten": [
+    [
+     "Erlaubt",
+     [
+      "a Norwegen: eigene Wirtschaftszone",
+      "c Hohe See: gehört allen",
+      "d Deutschland: eigene Wirtschaftszone",
+      "e Durchfahren ist erlaubt"
+     ],
+     "teal"
+    ],
+    [
+     "Nicht erlaubt",
+     [
+      "b Küstenmeer von Marokko",
+      "f Wirtschaftszone von Norwegen (300 km < 370 km)"
+     ],
+     "pink"
+    ]
+   ],
+   "notiz": "Fall f ist die Falle: 300 km liegen noch innerhalb der 370 km."
+  },
+  {
+   "typ": "waage",
+   "kicker": "Arbeitsphase · Meinung",
+   "bild": "img/mw_fisch.jpg",
+   "dim": 0.82,
+   "frage": "Sollen Manganknollen in der Tiefsee abgebaut werden?",
+   "eigene": true,
+   "links": [
+    "Dafür",
+    "Gründe für den Abbau"
+   ],
+   "rechts": [
+    "Dagegen",
+    "Gründe gegen den Abbau"
+   ],
+   "args": [
+    "Metalle für Handy- und E-Auto-Akkus",
+    "Lebewesen am Meeresboden sterben",
+    "weniger Bergwerke an Land nötig",
+    "Schlamm verteilt sich kilometerweit",
+    "neue Arbeitsplätze",
+    "Erholung dauert Hunderte Jahre",
+    "Länder werden unabhängiger von China",
+    "Man kennt die Tiefsee noch kaum"
+   ],
+   "notiz": "Jeder entscheidet am iPad bei jedem Begriff: dafür oder dagegen und wie wichtig (1–3). Eigene Argumente nach Freigabe. Klick = Waage kippt. Gespräch: Wo war die Klasse uneinig? Gibt es Alternativen? (Recycling alter Handys!)"
+  },
+  {
+   "typ": "merke",
+   "kicker": "Schatzkammer Meer",
+   "bild": "img/mw_energie.jpg",
+   "heft": true,
+   "farbe": "ora",
+   "punkte": [
+    "Aus dem Meer gewinnt man Erdöl, Erdgas, Sand, Kies und Salz. In der Tiefsee liegen Manganknollen mit wertvollen Metallen.",
+    "Offshore-Windparks in Nord- und Ostsee erzeugen Strom, der auch nach Süddeutschland fließt.",
+    "Seerecht: Bis 12 Seemeilen gehört das Meer dem Küstenstaat (Küstenmeer). Bis 200 Seemeilen darf nur er fischen und Rohstoffe fördern (Wirtschaftszone). Dahinter beginnt die Hohe See, sie gehört niemandem."
+   ],
+   "notiz": "Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/mw_energie.jpg",
+   "dim": 0.35,
+   "titel": "Mission geschafft!",
+   "unter": "+ Erdöl und Erdgas  + Offshore-Wind  + Seerecht",
+   "naechste": "Meere in Gefahr: Plastik, Öl und Klimawandel",
+   "notiz": "Ausblick auf die nächste Stunde."
+  }
+ ]
+}

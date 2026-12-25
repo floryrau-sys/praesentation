@@ -1,0 +1,243 @@
+{
+ "titel": "Weltmeere 5: Meere in Gefahr",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/mw_plastik.jpg",
+   "dim": 0.35,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Meere in Gefahr",
+   "unter": "Plastik, Öl und Klimawandel",
+   "notiz": "Überschrift ins Heft. Rückblick: Wem gehört die Hohe See?"
+  },
+  {
+   "typ": "abst",
+   "kicker": "Einstieg",
+   "frage": "Wie lange braucht eine Plastikflasche im Meer, bis sie zerfallen ist?",
+   "optionen": [
+    "etwa 5 Jahre",
+    "etwa 50 Jahre",
+    "etwa 450 Jahre",
+    "sie verschwindet nie ganz"
+   ],
+   "richtig": 2,
+   "notiz": "Klick löst auf: etwa 450 Jahre. Aber: Sie zerfällt nur in immer kleinere Stücke. Diese Krümel (Mikroplastik) bleiben. Antwort 4 ist also auch nicht falsch, gut zur Diskussion."
+  },
+  {
+   "typ": "text",
+   "kicker": "Gefahr 1 · Plastik",
+   "bild": "img/mw_plastik.jpg",
+   "dim": 0.75,
+   "titel": "Plastik im Meer",
+   "chips": [
+    "jede Minute eine Lkw-Ladung",
+    "das meiste kommt vom Land",
+    "Müllstrudel im Pazifik: 4× Deutschland",
+    "Mikroplastik im Fisch und im Salz"
+   ],
+   "nacheinander": true,
+   "fuss": "Große Flüsse wie Jangtsekiang, Ganges und Mekong spülen viel Plastik ins Meer.",
+   "notiz": "Plastik kommt über Flüsse, Wind und offene Müllkippen ins Meer, vor allem dort, wo es keine Müllabfuhr gibt (Bezug Slums/Entwicklungsländer). Der Müllstrudel im Nordpazifik ist ca. 1,6 Mio. km² groß. Flüsse-Wiederholung: Wo liegen die drei Flüsse?"
+  },
+  {
+   "typ": "text",
+   "kicker": "Folgen für Tiere",
+   "bild": "img/mw_plastik.jpg",
+   "dim": 0.8,
+   "titel": "Plastik tötet",
+   "nacheinander": true,
+   "punkte": [
+    "Meeresschildkröten halten Plastiktüten für Quallen und fressen sie.",
+    "Seevögel haben den Magen voller Plastik und verhungern trotzdem.",
+    "Verlorene Fischernetze (Geisternetze) treiben jahrelang und fangen weiter Tiere.",
+    "Mikroplastik gelangt über Fische auch auf unseren Teller."
+   ],
+   "notiz": "Geisternetze verbinden mit Stunde 3 (Fischerei)."
+  },
+  {
+   "typ": "text",
+   "kicker": "Gefahr 2 · Öl",
+   "bild": "img/mw_energie.jpg",
+   "dim": 0.8,
+   "titel": "Öl im Meer",
+   "nacheinander": true,
+   "punkte": [
+    "Tanker verunglücken, Bohrinseln explodieren (Golf von Mexiko 2010).",
+    "Öl verklebt das Gefieder von Vögeln und das Fell von Robben.",
+    "Ganze Strände und Fischgründe werden verseucht.",
+    "Auch kleine Mengen beim Reinigen von Schiffen landen jeden Tag im Meer."
+   ],
+   "notiz": "Kurz halten. Bezug Stunde 4 (Bohrinseln)."
+  },
+  {
+   "typ": "text",
+   "kicker": "Gefahr 3 · Klimawandel",
+   "bild": "img/mw_bleiche.jpg",
+   "dim": 0.72,
+   "titel": "Das Meer wird wärmer und saurer",
+   "nacheinander": true,
+   "punkte": [
+    "Die Meere schlucken über 90 % der zusätzlichen Wärme durch den Klimawandel.",
+    "In zu warmem Wasser bleichen Korallen aus und sterben.",
+    "2023 bis 2025 waren über 80 % aller Korallenriffe betroffen.",
+    "Das Meer nimmt CO₂ auf und wird saurer. Muscheln und Korallen können ihre Kalkschalen schlechter bauen."
+   ],
+   "notiz": "Bild im Hintergrund: ausgebleichtes Riff. Größte Korallenbleiche seit Beginn der Messungen (NOAA). Riffe sind die „Kinderstube“ vieler Fische, sterben sie, gibt es auch weniger Fisch (Bezug Stunde 3)."
+  },
+  {
+   "typ": "text",
+   "kicker": "Gefahr 4 · Meeresspiegel",
+   "bild": "img/mw_titel.jpg",
+   "dim": 0.78,
+   "titel": "Der Meeresspiegel steigt",
+   "chips": [
+    "seit 1900 über 20 cm",
+    "Eis an Land schmilzt",
+    "warmes Wasser dehnt sich aus",
+    "Inseln und Küsten bedroht"
+   ],
+   "nacheinander": true,
+   "fuss": "Betroffen sind Inselstaaten wie die Malediven, Bangladesch am Golf von Bengalen, aber auch unsere Nordseeküste.",
+   "notiz": "Eis an Land: Grönland und Antarktis. Meereis (Nordpolarmeer) lässt den Spiegel kaum steigen, wie Eiswürfel im Glas. An der Nordsee werden Deiche erhöht. Golf von Bengalen = 13."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Arbeitsphase",
+   "frage": "Welches Problem steckt dahinter?",
+   "kategorien": [
+    [
+     "Plastik",
+     "Müll im Meer",
+     "pink"
+    ],
+    [
+     "Überfischung",
+     "zu viel gefangen",
+     "ora"
+    ],
+    [
+     "Klimawandel",
+     "wärmer, saurer, höher",
+     "teal"
+    ]
+   ],
+   "karten": [
+    [
+     "Eine Schildkröte frisst eine Tüte",
+     0
+    ],
+    [
+     "Mikroplastik im Speisesalz",
+     0
+    ],
+    [
+     "Flaschen und Tüten am Strand",
+     0
+    ],
+    [
+     "Ein Seevogel verhungert mit vollem Magen",
+     0
+    ],
+    [
+     "Der Dorsch in der Ostsee ist fast verschwunden",
+     1
+    ],
+    [
+     "Delfine sterben als Beifang",
+     1
+    ],
+    [
+     "Fischer in Westafrika fangen kaum noch etwas",
+     1
+    ],
+    [
+     "Korallen werden weiß",
+     2
+    ],
+    [
+     "Die Malediven drohen zu versinken",
+     2
+    ],
+    [
+     "Deiche an der Nordsee werden erhöht",
+     2
+    ],
+    [
+     "Muscheln bilden dünnere Schalen",
+     2
+    ]
+   ],
+   "notiz": "Alle ordnen am iPad (ca. 4 Minuten). Klick = Auflösung. Westafrika: große ausländische Fangflotten fischen vor der Küste, die einheimischen Fischer finden nichts mehr. Wiederholt auch Stunde 3."
+  },
+  {
+   "typ": "mindmap",
+   "kicker": "Tafelbild",
+   "heft": true,
+   "titel": "Meere in Gefahr",
+   "mitte": "Meere in Gefahr",
+   "aeste": [
+    [
+     "Plastik",
+     "kommt vom Land über Flüsse · Tiere fressen es · Mikroplastik im Essen",
+     "pink"
+    ],
+    [
+     "Öl",
+     "Tanker- und Bohrinselunfälle · Vögel und Strände verklebt",
+     "yel"
+    ],
+    [
+     "Überfischung",
+     "Fischbestände brechen zusammen · Beifang",
+     "ora"
+    ],
+    [
+     "Klimawandel",
+     "Korallenbleiche · Meer wird saurer · Meeresspiegel steigt",
+     "teal"
+    ]
+   ],
+   "notiz": "Ins Heft übernehmen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Partnerarbeit · Heft",
+   "heft": true,
+   "bild": "img/mw_plastik.jpg",
+   "dim": 0.84,
+   "titel": "Plastik-Check",
+   "kasten": "Was hattet ihr heute schon aus Plastik in der Hand? Schreibt zu zweit 5 Dinge auf und findet für jedes eine Alternative.",
+   "chips": [
+    "Trinkflasche",
+    "Brotdose",
+    "Tüte",
+    "Verpackung"
+   ],
+   "notiz": "Ca. 4 Minuten, dann 3–4 Paare vorlesen lassen. Ehrlich bleiben: Nicht alles lässt sich ersetzen (z. B. Handyhülle), wichtig ist, dass Plastik nicht in der Natur landet."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Meere in Gefahr",
+   "bild": "img/mw_plastik.jpg",
+   "heft": true,
+   "farbe": "teal",
+   "punkte": [
+    "Plastikmüll gelangt vor allem vom Land über Flüsse ins Meer. Tiere fressen es oder verfangen sich darin. Mikroplastik landet auch in unserem Essen.",
+    "Öl aus Unfällen verseucht Strände und tötet Vögel und Fische.",
+    "Durch den Klimawandel wird das Meer wärmer und saurer. Korallen sterben, der Meeresspiegel steigt und bedroht Inseln und Küsten."
+   ],
+   "notiz": "Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/mw_plastik.jpg",
+   "dim": 0.35,
+   "titel": "Mission geschafft!",
+   "unter": "+ Plastik  + Öl  + Klimawandel und Meeresspiegel",
+   "naechste": "Meere schützen: Was hilft, und was kann ich tun?",
+   "notiz": "Ausblick auf die nächste Stunde."
+  }
+ ]
+}

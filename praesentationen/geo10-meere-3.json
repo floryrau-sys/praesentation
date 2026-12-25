@@ -1,0 +1,251 @@
+{
+ "titel": "Weltmeere 3: Fischerei und Überfischung",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/mw_fisch.jpg",
+   "dim": 0.35,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Meere als Nahrungsquelle",
+   "unter": "Fischerei und Überfischung",
+   "notiz": "Überschrift ins Heft. Rückblick: Wodurch wird ein Containerschiff im Roten Meer für uns teuer?"
+  },
+  {
+   "typ": "abst",
+   "kicker": "Einstieg",
+   "frage": "Wie oft isst du Fisch? (auch Fischstäbchen, Thunfisch-Pizza, Sushi)",
+   "optionen": [
+    "fast nie",
+    "etwa einmal im Monat",
+    "etwa einmal pro Woche",
+    "öfter"
+   ],
+   "notiz": "Keine richtige Antwort, nur Umfrage. Klick zeigt das Ergebnis. Überleitung: Wer Fischstäbchen isst, isst Fisch aus einem Meer von unserer Karte. Welches? → nächste Folie."
+  },
+  {
+   "typ": "text",
+   "kicker": "Die Reise eines Fischstäbchens",
+   "bild": "img/mw_netz.jpg",
+   "dim": 0.78,
+   "titel": "Woher kommt das Fischstäbchen?",
+   "nacheinander": true,
+   "punkte": [
+    "Der Fisch (Alaska-Seelachs) wird im Beringmeer gefangen.",
+    "Auf dem Fabrikschiff wird er sofort zerlegt und tiefgefroren.",
+    "Per Containerschiff geht er nach Bremerhaven.",
+    "Dort wird er zu Fischstäbchen geschnitten, paniert und verpackt.",
+    "Mit dem Lkw kommt er in den Supermarkt in Schleiz."
+   ],
+   "fuss": "Ein Fischstäbchen reist um die halbe Welt.",
+   "notiz": "Beringmeer = Nr. 10 auf der Karte, zwischen Russland und Alaska. Verbindung zu Stunde 2: wieder Containerschiff. Bremerhaven: Deutschlands Fischstäbchen-Hauptstadt."
+  },
+  {
+   "typ": "text",
+   "kicker": "Fisch für die Welt",
+   "bild": "img/mw_fisch.jpg",
+   "dim": 0.75,
+   "titel": "Wie wichtig ist Fisch?",
+   "chips": [
+    "3 Mrd. Menschen brauchen Fisch als Eiweiß",
+    "235 Mio. Tonnen im Jahr",
+    "über die Hälfte aus Fischzucht",
+    "Fangschiffe bis 140 m lang"
+   ],
+   "nacheinander": true,
+   "fuss": "Moderne Fangschiffe finden Fischschwärme mit Echolot und fangen Tausende Tonnen auf einer Fahrt.",
+   "notiz": "Zahlen FAO-Bericht 2026 (Produktion 2024). Für 3,1 Mrd. Menschen ist Fisch eine der wichtigsten Eiweißquellen, vor allem in Asien und Afrika an der Küste. Fischzucht = Aquakultur (z. B. Lachs in Norwegen, Garnelen in Asien). Die Netze der größten Trawler sind so groß, dass mehrere Flugzeuge hineinpassen würden."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Immer weniger Fisch",
+   "bild": "img/d_fisch.jpg",
+   "fit": "contain",
+   "titel": "",
+   "notiz": "Diagramm lesen lassen: 1974 war jeder 10. Fischbestand überfischt, heute fast 4 von 10. Was bedeutet „überfischt“? Vermutungen sammeln → nächste Folie."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Ins Heft",
+   "heft": true,
+   "bild": "img/mw_netz.jpg",
+   "dim": 0.8,
+   "titel": "Zwei wichtige Begriffe",
+   "spalten": [
+    [
+     "Überfischung",
+     [
+      "Es wird mehr Fisch gefangen,",
+      "als nachwachsen kann.",
+      "Der Bestand wird immer kleiner."
+     ],
+     "pink"
+    ],
+    [
+     "Beifang",
+     [
+      "Tiere, die ungewollt im Netz landen",
+      "z. B. Delfine, Schildkröten, junge Fische",
+      "werden meist tot zurück ins Meer geworfen"
+     ],
+     "teal"
+    ]
+   ],
+   "notiz": "Abschreiben. Konkretes Bild: Wenn ihr jeden Tag mehr Äpfel vom Baum pflückt, als nachwachsen, ist der Baum irgendwann leer. Und wenn ihr die kleinen grünen Äpfel gleich mit abreißt, gibt es nächstes Jahr gar keine."
+  },
+  {
+   "typ": "text",
+   "kicker": "Beispiel · ganz nah",
+   "bild": "img/mw_netz.jpg",
+   "dim": 0.8,
+   "titel": "Der Dorsch in der Ostsee",
+   "nacheinander": true,
+   "punkte": [
+    "Der Dorsch (Kabeljau) war lange der wichtigste Fisch der Ostseefischer.",
+    "Jahrzehntelang wurde zu viel gefangen, dazu kamen warmes Wasser und Sauerstoffmangel.",
+    "Heute gibt es so wenig Dorsch, dass die gezielte Fischerei in der westlichen Ostsee verboten ist.",
+    "Viele Fischer an der Ostseeküste haben aufgegeben."
+   ],
+   "fuss": "Ähnlich vor Kanada (1992): Der Kabeljau brach zusammen, 40.000 Menschen verloren ihre Arbeit.",
+   "notiz": "Ostsee = Nr. 20. Das Verbot für den westlichen Dorsch gilt seit 2022. Neufundland 1992: Bestand bis heute nicht richtig erholt."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Arbeitsphase",
+   "frage": "Ursache, Folge oder Lösung der Überfischung?",
+   "kategorien": [
+    [
+     "Ursache",
+     "Warum passiert es?",
+     "pink"
+    ],
+    [
+     "Folge",
+     "Was passiert dann?",
+     "ora"
+    ],
+    [
+     "Lösung",
+     "Was hilft?",
+     "teal"
+    ]
+   ],
+   "karten": [
+    [
+     "Riesige Fabrikschiffe fangen ganze Schwärme",
+     0
+    ],
+    [
+     "Immer mehr Menschen wollen Fisch essen",
+     0
+    ],
+    [
+     "Manche fischen illegal ohne Erlaubnis",
+     0
+    ],
+    [
+     "Junge Fische landen im Netz, bevor sie Eier legen",
+     0
+    ],
+    [
+     "Fischer verlieren ihre Arbeit",
+     1
+    ],
+    [
+     "Fisch wird teurer",
+     1
+    ],
+    [
+     "Delfine sterben als Beifang",
+     1
+    ],
+    [
+     "Die Nahrungskette im Meer gerät durcheinander",
+     1
+    ],
+    [
+     "Höchstmengen festlegen (Fangquoten)",
+     2
+    ],
+    [
+     "Schutzgebiete, in denen niemand fischen darf",
+     2
+    ],
+    [
+     "Netze mit größeren Maschen",
+     2
+    ],
+    [
+     "Fisch mit Siegel kaufen",
+     2
+    ]
+   ],
+   "notiz": "Alle ordnen am iPad (ca. 4 Minuten). Klick = Auflösung mit Prozent richtig. Schwierige Karten besprechen (z. B. Nahrungskette: Fehlen die Fische, verhungern Robben und Seevögel)."
+  },
+  {
+   "typ": "mindmap",
+   "kicker": "Tafelbild",
+   "heft": true,
+   "titel": "Überfischung",
+   "mitte": "Überfischung",
+   "aeste": [
+    [
+     "Ursachen",
+     "riesige Fabrikschiffe · mehr Menschen wollen Fisch · illegale Fischerei",
+     "pink"
+    ],
+    [
+     "Folgen",
+     "Fischbestände brechen zusammen · Fischer arbeitslos · Beifang tötet Delfine und Schildkröten",
+     "ora"
+    ],
+    [
+     "Lösungen",
+     "Fangquoten · Schutzgebiete · größere Maschen · Fisch mit Siegel kaufen",
+     "teal"
+    ]
+   ],
+   "notiz": "Ins Heft übernehmen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Und du?",
+   "bild": "img/mw_fisch.jpg",
+   "dim": 0.78,
+   "titel": "Woran erkennst du besseren Fisch?",
+   "chips": [
+    "blaues MSC-Siegel (Wildfang)",
+    "ASC-Siegel (Fischzucht)",
+    "Bio-Siegel",
+    "Fischratgeber-App"
+   ],
+   "nacheinander": true,
+   "fuss": "Hausaufgabe: Schau zu Hause oder im Supermarkt auf eine Fischpackung. Welches Siegel und welches Meer steht drauf?",
+   "notiz": "Die Siegel sind nicht perfekt, aber besser als nichts. Auf jeder Packung steht das Fanggebiet (z. B. „Nordostpazifik“). Die Hausaufgabe greift die Topografie wieder auf."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Fischerei",
+   "bild": "img/mw_fisch.jpg",
+   "heft": true,
+   "farbe": "pink",
+   "punkte": [
+    "Fisch ist für Milliarden Menschen ein wichtiges Nahrungsmittel.",
+    "Überfischung bedeutet: Es wird mehr Fisch gefangen, als nachwachsen kann. Heute sind fast 4 von 10 Fischbeständen überfischt.",
+    "Folgen: Fischbestände brechen zusammen, Fischer verlieren ihre Arbeit, Beifang tötet Delfine und Schildkröten.",
+    "Fangquoten, Schutzgebiete und Fisch mit Siegel helfen gegen Überfischung."
+   ],
+   "notiz": "Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/mw_fisch.jpg",
+   "dim": 0.35,
+   "titel": "Mission geschafft!",
+   "unter": "+ Fischstäbchen-Reise  + Überfischung  + Beifang",
+   "naechste": "Schatzkammer Meer: Rohstoffe und Energie",
+   "notiz": "Ausblick auf die nächste Stunde."
+  }
+ ]
+}

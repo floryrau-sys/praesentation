@@ -1,0 +1,252 @@
+{
+ "titel": "Weltmeere 6: Meere schützen + Wiederholung",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/mw_riff.jpg",
+   "dim": 0.35,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Meere schützen",
+   "unter": "Was hilft, und was kann ich tun?",
+   "notiz": "Überschrift ins Heft. Letzte Stunde der Einheit, am Ende Wiederholung für die Prüfung."
+  },
+  {
+   "typ": "text",
+   "kicker": "Rückblick",
+   "bild": "img/mw_bleiche.jpg",
+   "dim": 0.75,
+   "titel": "Was bedroht die Meere?",
+   "chips": [
+    "Überfischung",
+    "Plastik",
+    "Öl",
+    "Klimawandel"
+   ],
+   "nacheinander": true,
+   "fuss": "Wer kann etwas dagegen tun: nur die Politik oder auch wir?",
+   "notiz": "Zuruf: Die Klasse nennt die Gefahren, Klick zeigt sie. Jeweils ein Beispiel nennen lassen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Lösung 1",
+   "bild": "img/mw_riff.jpg",
+   "dim": 0.8,
+   "titel": "Meeresschutzgebiete",
+   "nacheinander": true,
+   "punkte": [
+    "In Schutzgebieten darf nicht oder nur wenig gefischt und gebohrt werden.",
+    "Die Fische erholen sich und schwimmen auch in die Umgebung, davon haben sogar die Fischer etwas.",
+    "Heute sind weniger als 10 % der Meere geschützt. Ziel bis 2030: 30 %.",
+    "Bei uns: Nationalpark Wattenmeer an der Nordsee (UNESCO-Weltnaturerbe)."
+   ],
+   "notiz": "Viele Schutzgebiete sind nur auf dem Papier geschützt, gefischt wird trotzdem. Wattenmeer: Rastplatz für Millionen Zugvögel, Kinderstube für Fische und Seehunde."
+  },
+  {
+   "typ": "text",
+   "kicker": "Lösung 2",
+   "bild": "img/mw_riff.jpg",
+   "dim": 0.8,
+   "titel": "Das Hochseeabkommen",
+   "nacheinander": true,
+   "punkte": [
+    "Die Hohe See gehört niemandem. Deshalb hat sich lange auch niemand um ihren Schutz gekümmert.",
+    "Seit Januar 2026 gilt das Hochseeabkommen der Vereinten Nationen.",
+    "Jetzt können auch auf der Hohen See Schutzgebiete eingerichtet werden.",
+    "Vor neuen Projekten (z. B. Tiefseebergbau) muss geprüft werden, ob sie der Umwelt schaden."
+   ],
+   "notiz": "Bezug zu Stunde 4 (Seerecht, Manganknollen). Über 60 Staaten haben es beschlossen, Deutschland unterstützt das Abkommen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Weitere Lösungen",
+   "bild": "img/mw_riff.jpg",
+   "dim": 0.78,
+   "titel": "Was hilft noch?",
+   "chips": [
+    "Fangquoten",
+    "Verbot von Einwegplastik",
+    "Müllabfuhr und Kläranlagen",
+    "Klimaschutz"
+   ],
+   "nacheinander": true,
+   "fuss": "Seit 2021 sind in der EU z. B. Plastik-Strohhalme und Wattestäbchen aus Plastik verboten.",
+   "notiz": "Müllabfuhr und Kläranlagen fehlen in vielen Entwicklungsländern (Bezug Slums). Klimaschutz: weniger CO₂, damit das Meer nicht weiter wärmer und saurer wird."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Arbeitsphase",
+   "frage": "Wer kann das tun: die Politik oder ich?",
+   "kategorien": [
+    [
+     "Politik",
+     "Staaten und EU",
+     "pink"
+    ],
+    [
+     "Ich",
+     "jeder Einzelne",
+     "teal"
+    ]
+   ],
+   "karten": [
+    [
+     "Fangquoten festlegen",
+     0
+    ],
+    [
+     "Schutzgebiete einrichten",
+     0
+    ],
+    [
+     "Einwegplastik verbieten",
+     0
+    ],
+    [
+     "Kläranlagen bauen",
+     0
+    ],
+    [
+     "Tiefseebergbau erlauben oder verbieten",
+     0
+    ],
+    [
+     "Fisch mit Siegel kaufen",
+     1
+    ],
+    [
+     "Trinkflasche statt Einwegflasche",
+     1
+    ],
+    [
+     "Müll am Strand mitnehmen",
+     1
+    ],
+    [
+     "Altes Handy recyceln statt in die Schublade",
+     1
+    ],
+    [
+     "Kurze Wege mit dem Rad statt mit dem Auto",
+     1
+    ]
+   ],
+   "notiz": "Alle ordnen am iPad. Klick = Auflösung. Besprechen: Altes Handy recyceln hilft, weil dann weniger Metalle (auch aus dem Meer) gebraucht werden. Rad statt Auto = weniger CO₂ = Klimaschutz."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Tafelbild",
+   "heft": true,
+   "bild": "img/mw_riff.jpg",
+   "dim": 0.78,
+   "titel": "Meere schützen",
+   "spalten": [
+    [
+     "Die Politik kann …",
+     [
+      "Fangquoten und Schutzgebiete festlegen",
+      "Einwegplastik verbieten",
+      "Kläranlagen und Müllabfuhr bauen"
+     ],
+     "pink"
+    ],
+    [
+     "Ich kann …",
+     [
+      "Fisch mit Siegel kaufen",
+      "Plastik vermeiden, Müll richtig entsorgen",
+      "Handy recyceln, Rad fahren"
+     ],
+     "teal"
+    ]
+   ],
+   "notiz": "Ins Heft."
+  },
+  {
+   "typ": "text",
+   "kicker": "Wiederholung · Partnerarbeit",
+   "bild": "img/mw_titel.jpg",
+   "dim": 0.82,
+   "titel": "Erkläre deinem Partner",
+   "kasten": "Abwechselnd: Einer erklärt, der andere prüft im Heft. Dann wechseln.",
+   "chips": [
+    "Nebenmeer",
+    "Kanal",
+    "Überfischung",
+    "Beifang",
+    "Wirtschaftszone",
+    "Hohe See",
+    "Mikroplastik",
+    "Korallenbleiche"
+   ],
+   "notiz": "Ca. 6 Minuten, Prüfungsvorbereitung: Begriffe in eigenen Worten erklären. Wer fertig ist, zeigt sich gegenseitig die Meere 1–24 im Atlas."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Topo-Check",
+   "titel": "Wer kennt sie noch?",
+   "bild": "img/m_nm_asien.jpg",
+   "farbe": "pink",
+   "liste": [
+    "10 Beringmeer",
+    "11 Japanisches Meer",
+    "12 Südchinesisches Meer",
+    "13 Golf von Bengalen",
+    "14 Arabisches Meer",
+    "15 Persischer Golf",
+    "16 Rotes Meer",
+    "17 Tasmansee"
+   ],
+   "notiz": "Schnelle Abfrage: Nummer nennen, Schüler antworten, Klick zeigt alle Namen."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Topo-Check",
+   "titel": "Und in Europa?",
+   "bild": "img/m_europa.jpg",
+   "farbe": "ora",
+   "liste": [
+    "18 Europäisches Nordmeer",
+    "19 Nordsee",
+    "20 Ostsee",
+    "21 Mittelmeer",
+    "22 Adriatisches Meer",
+    "23 Ägäisches Meer",
+    "24 Schwarzes Meer"
+   ],
+   "notiz": "Schnelle Abfrage wie eben. Hinweis: Alle Meere 1–24 sind Prüfungsstoff."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Die Weltmeere auf einen Blick",
+   "bild": "img/mw_riff.jpg",
+   "heft": true,
+   "farbe": "teal",
+   "punkte": [
+    "Die Meere sind Lebensraum, Handelsweg, Nahrungsquelle und Rohstofflager.",
+    "Sie sind bedroht durch Überfischung, Plastik, Öl und den Klimawandel.",
+    "Schutzgebiete, Fangquoten, Plastikverbote und Klimaschutz helfen. Seit 2026 können auch auf der Hohen See Schutzgebiete entstehen.",
+    "Auch jeder Einzelne kann helfen, z. B. durch weniger Plastik und Fisch mit Siegel."
+   ],
+   "notiz": "Zusammenfassung der Einheit ins Heft."
+  },
+  {
+   "typ": "exit",
+   "kicker": "Exit-Ticket",
+   "bild": "img/mw_riff.jpg",
+   "frage": "Wie gut hast du das Thema Weltmeere verstanden?",
+   "satz": "Das Wichtigste aus der Einheit für mich:",
+   "notiz": "Zum Schluss (2 Min.). Am Beamer nur die Ampel, die Sätze mit Namen siehst du am Handy."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/mw_riff.jpg",
+   "dim": 0.35,
+   "titel": "Einheit geschafft!",
+   "unter": "+ Meere der Erde  + Handel  + Fischerei  + Rohstoffe  + Gefahren  + Schutz",
+   "naechste": "Europäische Union",
+   "notiz": "Ende der Einheit Weltmeere."
+  }
+ ]
+}
