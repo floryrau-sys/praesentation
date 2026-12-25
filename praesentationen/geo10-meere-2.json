@@ -13,17 +13,21 @@
    "notiz": "Überschrift ins Heft. Rückblick: Ozeane und Nebenmeere (kurz 3 Meere an der Karte zeigen lassen)."
   },
   {
-   "typ": "abst",
-   "kicker": "Einstieg",
-   "frage": "Dein Handy wurde in China gebaut. Wie kam es höchstwahrscheinlich nach Deutschland?",
-   "optionen": [
-    "Flugzeug",
-    "Containerschiff",
-    "Güterzug",
-    "Lkw"
+   "typ": "text",
+   "kicker": "Einstieg · Blick ins Kinderzimmer",
+   "bild": "img/mw_hafen.jpg",
+   "dim": 0.72,
+   "titel": "Was in deinem Zimmer kam mit dem Schiff?",
+   "kasten": "Schau auf dein Handy, deine Schuhe, deinen Pulli: Wo steht „Made in …“? Ruft es rein!",
+   "chips": [
+    "Handy",
+    "Turnschuhe",
+    "Kleidung",
+    "Spielkonsole"
    ],
-   "richtig": 1,
-   "notiz": "Klick löst auf. Die meisten Waren aus Asien kommen mit dem Containerschiff. Manche teuren, eiligen Geräte fliegen, ein kleiner Teil fährt mit dem Zug über Russland/Kasachstan. Frage: Was in eurem Zimmer kam wohl auch per Schiff? (Kleidung, Schuhe, Spielkonsole, Möbel, Bananen …)"
+   "fuss": "Fast alles davon kam aus Asien, und zwar mit dem Containerschiff.",
+   "nacheinander": true,
+   "notiz": "Schüler schauen auf Etiketten (Pulli, Schuhe, Federmappe) und rufen Länder rein: China, Vietnam, Bangladesch … Überleitung: Wie kommen die Sachen zu uns? Klick für Klick die Chips, dann die Auflösung."
   },
   {
    "typ": "text",

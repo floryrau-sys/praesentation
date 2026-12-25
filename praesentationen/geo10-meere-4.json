@@ -13,13 +13,13 @@
    "notiz": "Überschrift ins Heft. Rückblick: Was bedeutet Überfischung?"
   },
   {
-   "typ": "wolke",
-   "kicker": "Einstieg",
+   "typ": "text",
+   "kicker": "Einstieg · Stummer Impuls",
    "bild": "img/mw_energie.jpg",
-   "frage": "Was holen Menschen außer Fisch noch aus dem Meer?",
-   "max": 3,
-   "freigabe": true,
-   "notiz": "Jeder schickt bis zu 3 Wörter, du gibst sie am Handy frei. Erwartbar: Öl, Salz, Sand, Muscheln, Strom/Wind, Gas. Klick beendet die Eingabe."
+   "dim": 0.3,
+   "titel": "Was siehst du auf dem Meer?",
+   "kasten": "Schaut euch das Bild an. Was steht da im Wasser, und wozu ist das da?",
+   "notiz": "Bild 30 Sekunden still wirken lassen, dann Zuruf: Windräder (Strom) und Bohrinsel (Öl/Gas). Frage: Was holen Menschen sonst noch aus dem Meer? → nächste Folie."
   },
   {
    "typ": "text",
@@ -83,7 +83,7 @@
     "Die Tiere dort wachsen sehr langsam, der Boden bräuchte Hunderte Jahre zur Erholung."
    ],
    "fuss": "Ob abgebaut werden darf, ist weltweit umstritten.",
-   "notiz": "Bezug zur Lebenswelt: Akku im eigenen Handy. Bisher gibt es keinen großen Abbau, aber mehrere Länder und Firmen wollen anfangen. Später Waage dazu."
+   "notiz": "Bezug zur Lebenswelt: Akku im eigenen Handy. Bisher gibt es keinen großen Abbau, aber mehrere Länder und Firmen wollen anfangen. Später Meinungslinie dazu."
   },
   {
    "typ": "bild",
@@ -140,31 +140,19 @@
    "notiz": "Fall f ist die Falle: 300 km liegen noch innerhalb der 370 km."
   },
   {
-   "typ": "waage",
-   "kicker": "Arbeitsphase · Meinung",
+   "typ": "text",
+   "kicker": "Meinungslinie",
    "bild": "img/mw_fisch.jpg",
-   "dim": 0.82,
-   "frage": "Sollen Manganknollen in der Tiefsee abgebaut werden?",
-   "eigene": true,
-   "links": [
-    "Dafür",
-    "Gründe für den Abbau"
+   "dim": 0.84,
+   "titel": "Sollen Manganknollen abgebaut werden?",
+   "kasten": "Stellt euch im Raum auf eine Linie: Fenster = auf jeden Fall dafür, Tür = auf keinen Fall. Begründe deinen Platz mit einem Argument.",
+   "chips": [
+    "Akkus für Handys und E-Autos",
+    "Tiere am Meeresboden sterben",
+    "weniger Bergwerke an Land",
+    "Erholung dauert Hunderte Jahre"
    ],
-   "rechts": [
-    "Dagegen",
-    "Gründe gegen den Abbau"
-   ],
-   "args": [
-    "Metalle für Handy- und E-Auto-Akkus",
-    "Lebewesen am Meeresboden sterben",
-    "weniger Bergwerke an Land nötig",
-    "Schlamm verteilt sich kilometerweit",
-    "neue Arbeitsplätze",
-    "Erholung dauert Hunderte Jahre",
-    "Länder werden unabhängiger von China",
-    "Man kennt die Tiefsee noch kaum"
-   ],
-   "notiz": "Jeder entscheidet am iPad bei jedem Begriff: dafür oder dagegen und wie wichtig (1–3). Eigene Argumente nach Freigabe. Klick = Waage kippt. Gespräch: Wo war die Klasse uneinig? Gibt es Alternativen? (Recycling alter Handys!)"
+   "notiz": "Meinungslinie, ca. 6 Minuten: Alle stellen sich auf, 3–4 Schüler von beiden Enden und aus der Mitte begründen. Wer sich durch ein Argument umstimmen lässt, darf den Platz wechseln. Zum Schluss: Gibt es Alternativen? (Alte Handys recyceln!)"
   },
   {
    "typ": "merke",

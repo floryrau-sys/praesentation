@@ -75,64 +75,23 @@
    "notiz": "Müllabfuhr und Kläranlagen fehlen in vielen Entwicklungsländern (Bezug Slums). Klimaschutz: weniger CO₂, damit das Meer nicht weiter wärmer und saurer wird."
   },
   {
-   "typ": "zuord",
-   "kicker": "Arbeitsphase",
-   "frage": "Wer kann das tun: die Politik oder ich?",
-   "kategorien": [
-    [
-     "Politik",
-     "Staaten und EU",
-     "pink"
-    ],
-    [
-     "Ich",
-     "jeder Einzelne",
-     "teal"
-    ]
+   "typ": "text",
+   "kicker": "Partnerarbeit · Heft",
+   "bild": "img/mw_riff.jpg",
+   "dim": 0.84,
+   "titel": "Wer kann das tun: die Politik oder ich?",
+   "kasten": "Zwei Spalten ins Heft: „Die Politik kann …“ | „Ich kann …“. Sortiert zu zweit ein und ergänzt je eine eigene Idee.",
+   "chips": [
+    "Fangquoten festlegen",
+    "Fisch mit Siegel kaufen",
+    "Einwegplastik verbieten",
+    "Trinkflasche statt Einwegflasche",
+    "Schutzgebiete einrichten",
+    "Müll am Strand mitnehmen",
+    "Kläranlagen bauen",
+    "Altes Handy recyceln"
    ],
-   "karten": [
-    [
-     "Fangquoten festlegen",
-     0
-    ],
-    [
-     "Schutzgebiete einrichten",
-     0
-    ],
-    [
-     "Einwegplastik verbieten",
-     0
-    ],
-    [
-     "Kläranlagen bauen",
-     0
-    ],
-    [
-     "Tiefseebergbau erlauben oder verbieten",
-     0
-    ],
-    [
-     "Fisch mit Siegel kaufen",
-     1
-    ],
-    [
-     "Trinkflasche statt Einwegflasche",
-     1
-    ],
-    [
-     "Müll am Strand mitnehmen",
-     1
-    ],
-    [
-     "Altes Handy recyceln statt in die Schublade",
-     1
-    ],
-    [
-     "Kurze Wege mit dem Rad statt mit dem Auto",
-     1
-    ]
-   ],
-   "notiz": "Alle ordnen am iPad. Klick = Auflösung. Besprechen: Altes Handy recyceln hilft, weil dann weniger Metalle (auch aus dem Meer) gebraucht werden. Rad statt Auto = weniger CO₂ = Klimaschutz."
+   "notiz": "Zu zweit, ca. 4 Minuten. Das Tafelbild auf der nächsten Folie ist die Lösung. Eigene Ideen sammeln."
   },
   {
    "typ": "vergleich",
@@ -232,12 +191,18 @@
    "notiz": "Zusammenfassung der Einheit ins Heft."
   },
   {
-   "typ": "exit",
-   "kicker": "Exit-Ticket",
+   "typ": "text",
+   "kicker": "Zum Schluss · Blitzlicht",
    "bild": "img/mw_riff.jpg",
-   "frage": "Wie gut hast du das Thema Weltmeere verstanden?",
-   "satz": "Das Wichtigste aus der Einheit für mich:",
-   "notiz": "Zum Schluss (2 Min.). Am Beamer nur die Ampel, die Sätze mit Namen siehst du am Handy."
+   "dim": 0.78,
+   "titel": "Ein Satz zum Mitnehmen",
+   "kasten": "Reihum, jeder höchstens ein Satz:",
+   "chips": [
+    "Das Wichtigste für mich …",
+    "Überrascht hat mich …",
+    "Ich mache ab jetzt …"
+   ],
+   "notiz": "Blitzlicht reihum oder 5–6 Freiwillige, ohne Kommentar. Alternativ Daumen hoch/mittel/runter für „Wie gut hast du das Thema verstanden?“."
   },
   {
    "typ": "ende",

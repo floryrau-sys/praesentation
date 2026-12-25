@@ -13,16 +13,19 @@
    "notiz": "Überschrift ins Heft. Rückblick: Wodurch wird ein Containerschiff im Roten Meer für uns teuer?"
   },
   {
-   "typ": "abst",
-   "kicker": "Einstieg",
-   "frage": "Wie oft isst du Fisch? (auch Fischstäbchen, Thunfisch-Pizza, Sushi)",
-   "optionen": [
-    "fast nie",
-    "etwa einmal im Monat",
-    "etwa einmal pro Woche",
-    "öfter"
+   "typ": "text",
+   "kicker": "Einstieg · Aufstehen!",
+   "bild": "img/mw_fisch.jpg",
+   "dim": 0.75,
+   "titel": "Steh auf, wenn …",
+   "nacheinander": true,
+   "punkte": [
+    "… du schon mal Fischstäbchen gegessen hast.",
+    "… du Thunfisch auf Pizza oder im Brötchen magst.",
+    "… du schon mal Sushi probiert hast.",
+    "… du weißt, aus welchem Meer dein Fischstäbchen kommt."
    ],
-   "notiz": "Keine richtige Antwort, nur Umfrage. Klick zeigt das Ergebnis. Überleitung: Wer Fischstäbchen isst, isst Fisch aus einem Meer von unserer Karte. Welches? → nächste Folie."
+   "notiz": "Schnelle Bewegungsrunde: Wer zutrifft, steht kurz auf. Bei der letzten Frage bleiben fast alle sitzen, Überleitung zur nächsten Folie."
   },
   {
    "typ": "text",
@@ -111,77 +114,24 @@
    "notiz": "Ostsee = Nr. 20. Das Verbot für den westlichen Dorsch gilt seit 2022. Neufundland 1992: Bestand bis heute nicht richtig erholt."
   },
   {
-   "typ": "zuord",
-   "kicker": "Arbeitsphase",
-   "frage": "Ursache, Folge oder Lösung der Überfischung?",
-   "kategorien": [
-    [
-     "Ursache",
-     "Warum passiert es?",
-     "pink"
-    ],
-    [
-     "Folge",
-     "Was passiert dann?",
-     "ora"
-    ],
-    [
-     "Lösung",
-     "Was hilft?",
-     "teal"
-    ]
+   "typ": "text",
+   "kicker": "Partnerarbeit · Heft",
+   "heft": true,
+   "bild": "img/mw_netz.jpg",
+   "dim": 0.84,
+   "titel": "Ursache, Folge oder Lösung?",
+   "kasten": "Legt im Heft drei Spalten an: Ursache | Folge | Lösung. Sortiert die Sätze zu zweit ein.",
+   "chips": [
+    "Riesige Fabrikschiffe fangen ganze Schwärme",
+    "Fischer verlieren ihre Arbeit",
+    "Höchstmengen festlegen (Fangquoten)",
+    "Immer mehr Menschen wollen Fisch essen",
+    "Delfine sterben als Beifang",
+    "Schutzgebiete, in denen niemand fischen darf",
+    "Junge Fische landen im Netz",
+    "Fisch mit Siegel kaufen"
    ],
-   "karten": [
-    [
-     "Riesige Fabrikschiffe fangen ganze Schwärme",
-     0
-    ],
-    [
-     "Immer mehr Menschen wollen Fisch essen",
-     0
-    ],
-    [
-     "Manche fischen illegal ohne Erlaubnis",
-     0
-    ],
-    [
-     "Junge Fische landen im Netz, bevor sie Eier legen",
-     0
-    ],
-    [
-     "Fischer verlieren ihre Arbeit",
-     1
-    ],
-    [
-     "Fisch wird teurer",
-     1
-    ],
-    [
-     "Delfine sterben als Beifang",
-     1
-    ],
-    [
-     "Die Nahrungskette im Meer gerät durcheinander",
-     1
-    ],
-    [
-     "Höchstmengen festlegen (Fangquoten)",
-     2
-    ],
-    [
-     "Schutzgebiete, in denen niemand fischen darf",
-     2
-    ],
-    [
-     "Netze mit größeren Maschen",
-     2
-    ],
-    [
-     "Fisch mit Siegel kaufen",
-     2
-    ]
-   ],
-   "notiz": "Alle ordnen am iPad (ca. 4 Minuten). Klick = Auflösung mit Prozent richtig. Schwierige Karten besprechen (z. B. Nahrungskette: Fehlen die Fische, verhungern Robben und Seevögel)."
+   "notiz": "Zu zweit, ca. 5 Minuten. Die nächste Folie (Tafelbild) ist die Lösung."
   },
   {
    "typ": "mindmap",

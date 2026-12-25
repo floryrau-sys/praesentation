@@ -13,17 +13,21 @@
    "notiz": "Neue Einheit „Die Weltmeere“. Überschrift ins Heft. Plan der Einheit: Überblick (heute), Handelsweg, Fischerei, Rohstoffe und Energie, Meere in Gefahr, Meere schützen. Die Meere 1–24 heute stehen alle auf der Prüfungsliste für die mündliche Prüfung."
   },
   {
-   "typ": "abst",
-   "kicker": "Einstieg",
-   "frage": "Wie viel der Erdoberfläche ist von Meer bedeckt?",
-   "optionen": [
-    "etwa 30 %",
-    "etwa 50 %",
-    "etwa 70 %",
-    "etwa 90 %"
+   "typ": "text",
+   "kicker": "Einstieg · Schätzfrage",
+   "bild": "img/mw_titel.jpg",
+   "dim": 0.72,
+   "titel": "Wie viel der Erde ist von Meer bedeckt?",
+   "kasten": "Schätzt per Handzeichen: Wer ist für A, B, C oder D?",
+   "chips": [
+    "A  etwa 30 %",
+    "B  etwa 50 %",
+    "C  etwa 70 %",
+    "D  etwa 90 %"
    ],
-   "richtig": 2,
-   "notiz": "Alle tippen am iPad. Klick löst auf: 71 % der Erde sind Meer, deshalb „blauer Planet“. Wer vom Weltall auf die Erde schaut, sieht vor allem Wasser."
+   "fuss": "Lösung: gut 70 %! Die Erde ist ein blauer Planet.",
+   "nacheinander": true,
+   "notiz": "Handzeichen bei jeder Antwort, Stimmen grob an der Tafel notieren. Klick zeigt die Lösung. Wer lag richtig?"
   },
   {
    "typ": "text",
