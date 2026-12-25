@@ -1,0 +1,159 @@
+{
+ "titel": "EU 3: Der Euro und die EU in meinem Alltag",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/eu_euro.svg",
+   "dim": 0.55,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Der Euro und die EU in meinem Alltag",
+   "unter": "Stunde 3: Eurozone",
+   "notiz": "Überschrift ins Heft. Wiederholung auf Zuruf: Was ist der Binnenmarkt? Was ist der Schengen-Raum?"
+  },
+  {
+   "typ": "abst",
+   "kicker": "Einstieg",
+   "frage": "Mit welchem Geld bezahlst du im Urlaub in Polen?",
+   "optionen": [
+    "Euro",
+    "Złoty",
+    "Krone",
+    "Forint"
+   ],
+   "richtig": 1,
+   "notiz": "Auflösung: Polen ist in der EU, hat aber eigenes Geld, den Złoty. Forint = Ungarn, Krone = Tschechien, Dänemark, Schweden. Überleitung: Nicht alle EU-Länder haben den Euro."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Karte",
+   "bild": "img/eu_euro.svg",
+   "fit": "contain",
+   "titel": "Wer bezahlt mit Euro?",
+   "notiz": "Karte auswerten: 21 Staaten haben den Euro, 6 EU-Staaten haben eigenes Geld (Dänemark, Schweden, Polen, Tschechien, Ungarn, Rumänien). Neuestes Euro-Land: Bulgarien seit 1. Januar 2026. Dänemark will den Euro nicht, die anderen erfüllen die Bedingungen noch nicht oder wollen noch nicht. Auch einige Nicht-EU-Länder zahlen mit Euro, z. B. Montenegro und Kosovo."
+  },
+  {
+   "typ": "text",
+   "kicker": "Definition",
+   "heft": true,
+   "bild": "img/eu_euro.svg",
+   "dim": 0.85,
+   "titel": "Eurozone",
+   "kasten": "Die Eurozone sind die EU-Staaten, die den Euro als gemeinsame Währung haben. Seit 2026 sind es 21 Staaten.",
+   "chips": [
+    "1999: Euro als Buchgeld",
+    "2002: Euro-Scheine und Münzen",
+    "2026: Bulgarien ist Nr. 21"
+   ],
+   "notiz": "Definition und Zeitleiste ins Heft. Vor 2002 hatte Deutschland die D-Mark. Fragt mal eure Eltern, ob sie noch D-Mark kennen."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Tafelbild",
+   "heft": true,
+   "bild": "img/eu_euro.svg",
+   "dim": 0.75,
+   "titel": "Eine Währung für viele Länder",
+   "spalten": [
+    [
+     "Vorteile",
+     [
+      "kein Geldwechseln im Urlaub",
+      "Preise lassen sich leicht vergleichen",
+      "Handel zwischen Firmen wird einfacher"
+     ],
+     "teal"
+    ],
+    [
+     "Nachteile",
+     [
+      "ein Land kann den Zins nicht mehr selbst festlegen",
+      "hat ein Land Schulden, trifft es alle (Griechenland 2010)",
+      "Umstellung war teuer"
+     ],
+     "pink"
+    ]
+   ],
+   "notiz": "Erst Vorteile von den Schülern sammeln (fällt leicht), dann Nachteile erklären. Griechenland-Krise 2010: Griechenland hatte zu viele Schulden, die anderen Euro-Länder mussten mit Krediten helfen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Wo steckt die EU in deinem Alltag?",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.82,
+   "titel": "Das hat die EU bestimmt",
+   "chips": [
+    "Handy im EU-Ausland ohne Extrakosten (seit 2017)",
+    "ein Ladekabel für alle: USB-C (seit 2024)",
+    "Deckel bleibt an der Flasche (seit 2024)",
+    "Erasmus+: Austausch für Schüler und Azubis"
+   ],
+   "punkte": [
+    "Reisen in der EU mit dem Personalausweis",
+    "Allergene müssen auf Lebensmitteln stehen"
+   ],
+   "notiz": "Schüler sollen erst raten, was davon von der EU kommt. Roaming-Verordnung seit Juni 2017. USB-C-Pflicht für neue Handys seit 28.12.2024. Angebundene Deckel (tethered caps) seit 3.7.2024, Grund: weniger Plastikmüll in der Natur. Partnerfrage: Was davon findet ihr gut, was nervt euch?"
+  },
+  {
+   "typ": "waage",
+   "kicker": "Arbeitsphase",
+   "frage": "Ist die EU gut für mich?",
+   "links": [
+    "Dafür",
+    "spricht für die EU"
+   ],
+   "rechts": [
+    "Dagegen",
+    "spricht gegen die EU"
+   ],
+   "args": [
+    "kostenlos telefonieren im EU-Ausland",
+    "Reisen ohne Grenzkontrolle",
+    "ein Ladekabel für alle Handys",
+    "sehr viele Regeln und Vorschriften",
+    "Deutschland zahlt mehr ein, als es zurückbekommt",
+    "Deckel an der Flasche nervt",
+    "in einem anderen EU-Land arbeiten oder studieren",
+    "seit über 75 Jahren Frieden zwischen den Mitgliedern"
+   ],
+   "notiz": "Jeder Schüler entscheidet pro Begriff: dafür oder dagegen, und wie wichtig (1–3). Weiter-Klick: Begriffe wandern auf die Seite der Mehrheit, die Waage kippt. Danach kurz diskutieren: Wo seid ihr euch nicht einig?"
+  },
+  {
+   "typ": "text",
+   "kicker": "Heftauftrag",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85,
+   "titel": "Mein Urteil",
+   "kasten": "Schreibe zwei Sätze ins Heft: „Die EU ist für mich gut / nicht so gut, weil …“",
+   "punkte": [
+    "Nutze mindestens zwei Beispiele aus der Stunde.",
+    "Partnerarbeit: Lest euch eure Sätze gegenseitig vor."
+   ],
+   "notiz": "Das ist die Beurteilung, die der Lehrplan verlangt (Einfluss der EU auf die Lebenswelt beurteilen). 3 Minuten schreiben, 2–3 Schüler lesen vor."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Merke",
+   "bild": "img/eu_stumm_eu.svg",
+   "heft": true,
+   "farbe": "yel",
+   "punkte": [
+    "21 der 27 EU-Staaten bezahlen mit dem Euro, das ist die Eurozone.",
+    "Eine gemeinsame Währung macht Reisen und Handel einfacher.",
+    "Die EU bestimmt viele Regeln in unserem Alltag mit, z. B. Handykosten und Ladekabel."
+   ],
+   "notiz": "Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.5,
+   "titel": "Mission geschafft!",
+   "unter": "+ Eurozone  + EU im Alltag",
+   "naechste": "Just in Time: Ein Auto aus ganz Europa",
+   "notiz": "Ausblick: Nächste Stunde besuchen wir das Opel-Werk in Eisenach und sehen, warum ein Auto aus ganz Europa kommt."
+  }
+ ]
+}
