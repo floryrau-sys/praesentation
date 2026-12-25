@@ -3,5 +3,13 @@
  {"id": "geo10-slums-flucht", "titel": "Leben am Rand: Slums und Flucht", "fach": "Geographie · Klasse 10", "klassen": [10]},
  {"id": "geo7-oasen-gefahr", "titel": "Oasen in Gefahr: Versalzung + Oasen früher und heute", "fach": "Geographie · Klasse 7 und 8", "datum": "Di 15.12.", "klassen": [7, 8]},
  {"id": "nut7-fortbewegung-mobilitaet", "titel": "Stunde 1: Fortbewegung und Mobilität", "fach": "Natur und Technik · Klasse 7", "klassen": [7]},
- {"id": "nut7-verkehrsmittel-verkehrstraeger", "titel": "Stunde 2: Verkehrsmittel und Verkehrsträger", "fach": "Natur und Technik · Klasse 7", "klassen": [7]}
+ {"id": "nut7-verkehrsmittel-verkehrstraeger", "titel": "Stunde 2: Verkehrsmittel und Verkehrsträger", "fach": "Natur und Technik · Klasse 7", "klassen": [7]},
+ {"id": "geo10-eu-1-gemeinschaft", "titel": "EU 1: Die EU – 27 Staaten, eine Gemeinschaft", "fach": "Geographie · Klasse 10", "klassen": [10]},
+ {"id": "geo10-eu-2-binnenmarkt-schengen", "titel": "EU 2: Grenzenlos – Binnenmarkt und Schengen-Raum", "fach": "Geographie · Klasse 10", "klassen": [10]},
+ {"id": "geo10-eu-3-euro-alltag", "titel": "EU 3: Der Euro und die EU in meinem Alltag", "fach": "Geographie · Klasse 10", "klassen": [10]},
+ {"id": "geo10-eu-4-just-in-time", "titel": "EU 4: Just in Time – ein Auto aus ganz Europa", "fach": "Geographie · Klasse 10", "klassen": [10]},
+ {"id": "geo10-eu-5-disparitaeten", "titel": "EU 5: Arm und reich in Europa – räumliche Disparitäten", "fach": "Geographie · Klasse 10", "klassen": [10]},
+ {"id": "geo10-eu-6-foerderung", "titel": "EU 6: Die EU hilft – Regionalförderung", "fach": "Geographie · Klasse 10", "klassen": [10]},
+ {"id": "geo10-eu-7-strukturwandel-lausitz", "titel": "EU 7: Strukturwandel – die Lausitz nach der Kohle", "fach": "Geographie · Klasse 10", "klassen": [10]},
+ {"id": "geo10-eu-8-check", "titel": "EU 8: EU-Check – Wiederholung der Einheit", "fach": "Geographie · Klasse 10", "klassen": [10]}
 ]

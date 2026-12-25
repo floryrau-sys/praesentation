@@ -1,0 +1,186 @@
+{
+ "titel": "EU 1: Die EU – 27 Staaten, eine Gemeinschaft",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.45,
+   "kicker": "Neue Einheit",
+   "heft": true,
+   "titel": "Die Europäische Union",
+   "unter": "Stunde 1: 27 Staaten, eine Gemeinschaft",
+   "notiz": "Neue Einheit, neue große Überschrift ins Heft: „Die Europäische Union“. Darunter kleiner: „27 Staaten, eine Gemeinschaft“. Kurz sagen, worum es in den nächsten Wochen geht: Was ist die EU, offene Grenzen, Euro, wie Autos in ganz Europa gebaut werden, arm und reich in Europa, wie die EU hilft."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Einstieg",
+   "frage": "Wie viele Staaten gehören heute zur EU?",
+   "optionen": [
+    "12",
+    "19",
+    "27",
+    "44"
+   ],
+   "richtig": 2,
+   "notiz": "Schüler stimmen mit Handy/iPad ab (QR mit Q). Auflösung: 27 Staaten. 44 wäre ungefähr ganz Europa, 12 sind die Sterne auf der Flagge (die Zahl 12 steht für Vollständigkeit, nicht für Länder), 19 waren es beim Euro bis 2022."
+  },
+  {
+   "typ": "text",
+   "kicker": "Warum gibt es die EU?",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.82,
+   "titel": "Nie wieder Krieg",
+   "punkte": [
+    "1945: Europa liegt nach dem Zweiten Weltkrieg in Trümmern.",
+    "Idee: Wer zusammen Handel treibt, führt keinen Krieg gegeneinander.",
+    "1957: Sechs Staaten gründen die Europäische Wirtschaftsgemeinschaft (EWG).",
+    "1993: Aus der Gemeinschaft wird die Europäische Union (EU).",
+    "Seitdem kommen immer mehr Staaten dazu."
+   ],
+   "nacheinander": true,
+   "fuss": "2012 bekam die EU den Friedensnobelpreis.",
+   "notiz": "Punkte nacheinander aufdecken. Fragen: Wer von euren Großeltern hat noch Krieg erlebt? Zusammenhang deutlich machen: Länder, die voneinander abhängig sind (Handel), haben kein Interesse an Krieg. Gründer 1957: Deutschland (West), Frankreich, Italien, Belgien, Niederlande, Luxemburg (Römische Verträge)."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Karte",
+   "bild": "img/eu_erweiterung.svg",
+   "fit": "contain",
+   "titel": "Von 6 auf 27 Staaten",
+   "notiz": "Karte kurz gemeinsam lesen. Dunkelblau = Gründer 1957. 2004 die größte Erweiterung: 10 Staaten, vor allem aus dem ehemaligen Ostblock. Grau = Großbritannien, 2020 ausgetreten (Brexit). Hellgrün = Beitrittskandidaten. Nächste Folie: Partnerauftrag zur Karte."
+  },
+  {
+   "typ": "text",
+   "kicker": "Partnerarbeit · 3 Minuten",
+   "bild": "img/eu_erweiterung.svg",
+   "dim": 0.85,
+   "titel": "Lest die Karte zu zweit",
+   "punkte": [
+    "1. Welche sechs Staaten haben die EU gegründet?",
+    "2. In welchem Jahr kamen die meisten Staaten dazu?",
+    "3. Wann ist Deutschlands Nachbar Polen beigetreten?",
+    "4. Welches Land ist wieder ausgetreten?"
+   ],
+   "notiz": "Partnerarbeit mündlich, Ergebnisse auf Zuruf. Lösung: 1. Deutschland, Frankreich, Italien, Belgien, Niederlande, Luxemburg. 2. 2004 (10 Staaten). 3. 2004. 4. Großbritannien (2020, Brexit). Karte bei Bedarf mit Pfeil links zurück zeigen."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Topografie",
+   "titel": "Die 27 Mitgliedstaaten",
+   "bild": "img/eu_staaten.svg",
+   "farbe": "teal",
+   "liste": [
+    "1 Belgien",
+    "2 Bulgarien",
+    "3 Dänemark",
+    "4 Deutschland",
+    "5 Estland",
+    "6 Finnland",
+    "7 Frankreich",
+    "8 Griechenland",
+    "9 Irland",
+    "10 Italien",
+    "11 Kroatien",
+    "12 Lettland",
+    "13 Litauen",
+    "14 Luxemburg",
+    "15 Malta",
+    "16 Niederlande",
+    "17 Österreich",
+    "18 Polen",
+    "19 Portugal",
+    "20 Rumänien",
+    "21 Schweden",
+    "22 Slowakei",
+    "23 Slowenien",
+    "24 Spanien",
+    "25 Tschechien",
+    "26 Ungarn",
+    "27 Zypern"
+   ],
+   "notiz": "Erst nur die Karte zeigen: Partner raten mit dem Atlas, welches Land welche Nummer hat (Atlas: Europa politisch). Mit dem nächsten Klick kommen die Namen. Die Nummern sind alphabetisch. Wer will, schreibt die Liste ins Heft (prüfungsrelevant: Staaten Europas)."
+  },
+  {
+   "typ": "text",
+   "kicker": "Steckbrief",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.82,
+   "titel": "Die EU in Zahlen",
+   "chips": [
+    "27 Staaten",
+    "ca. 450 Mio. Einwohner",
+    "24 Amtssprachen",
+    "Hauptsitz: Brüssel"
+   ],
+   "punkte": [
+    "Flagge: 12 goldene Sterne auf Blau",
+    "Europatag: 9. Mai"
+   ],
+   "notiz": "Steckbrief ins Heft. Zahl: Eurostat 1.1.2026 rund 452 Mio. Einwohner, zum Vergleich Deutschland 83 Mio. Die 12 Sterne stehen für Einheit und Vollständigkeit, nicht für die Zahl der Länder. Brüssel ist Sitz der EU-Kommission, das Parlament tagt auch in Straßburg."
+  },
+  {
+   "typ": "tipp",
+   "kicker": "Arbeitsphase",
+   "frage": "Wo liegt Brüssel, der Hauptsitz der EU?",
+   "bild": "img/eu_stumm.svg",
+   "ratio": 1.003,
+   "ziel": [
+    34.93,
+    54.5
+   ],
+   "radius": 4,
+   "name": "Brüssel",
+   "info": "Brüssel ist die Hauptstadt von Belgien. Hier sitzen die EU-Kommission und der Rat der EU.",
+   "notiz": "Schüler tippen auf ihrem Gerät auf die Karte (ohne Namen). Erst nur die Anzahl, mit Weiter-Klick alle Punkte und die Lösung. Wer nah dran war?"
+  },
+  {
+   "typ": "text",
+   "kicker": "Nicht dabei",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.82,
+   "titel": "Wer gehört (noch) nicht zur EU?",
+   "punkte": [
+    "Norwegen, die Schweiz und Island wollen nicht beitreten, arbeiten aber eng mit der EU zusammen.",
+    "Großbritannien ist 2020 ausgetreten (Brexit).",
+    "Beitrittskandidaten: z. B. Montenegro, Albanien, Serbien, die Ukraine, Moldau, die Türkei.",
+    "Montenegro könnte als Nächstes beitreten, vielleicht 2028."
+   ],
+   "nacheinander": true,
+   "notiz": "Stand Dezember 2026: 9 offizielle Beitrittskandidaten (Albanien, Bosnien und Herzegowina, Georgien, Moldau, Montenegro, Nordmazedonien, Serbien, Ukraine, Türkei), Kosovo möglicher Kandidat. Montenegro ist am weitesten, Ziel Beitritt 2028. Seit Kroatien 2013 ist kein Land dazugekommen. Island hat 2026 über die Wiederaufnahme der Gespräche abgestimmt."
+  },
+  {
+   "typ": "text",
+   "kicker": "Definition",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85,
+   "titel": "Europäische Union (EU)",
+   "kasten": "Die Europäische Union ist ein Zusammenschluss von 27 europäischen Staaten. Sie arbeiten in Wirtschaft und Politik eng zusammen, damit es in Europa Frieden und Wohlstand gibt.",
+   "notiz": "Definition ins Heft. Langsam vorlesen, abschreiben lassen."
+  },
+  {
+   "typ": "merke",
+   "kicker": "Merke",
+   "bild": "img/eu_stumm_eu.svg",
+   "heft": true,
+   "farbe": "teal",
+   "punkte": [
+    "Die EU wurde gegründet, damit es in Europa keinen Krieg mehr gibt.",
+    "Aus 6 Gründerstaaten (1957) sind 27 Mitgliedstaaten geworden.",
+    "Wer eng zusammenarbeitet und handelt, braucht einander und hält Frieden."
+   ],
+   "notiz": "Merksätze vorlesen lassen, ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.5,
+   "titel": "Mission geschafft!",
+   "unter": "+ Was ist die EU?  + 27 Staaten",
+   "naechste": "Grenzenlos: Binnenmarkt und Schengen-Raum",
+   "notiz": "Ausblick: Nächste Stunde fahren wir mit Familie Müller aus Schleiz in den Urlaub, ganz ohne Grenzkontrolle."
+  }
+ ]
+}

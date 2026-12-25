@@ -1,0 +1,217 @@
+{
+ "titel": "EU 2: Grenzenlos – Binnenmarkt und Schengen-Raum",
+ "fach": "Geographie · Klasse 10",
+ "folien": [
+  {
+   "typ": "titel",
+   "bild": "img/eu_schengen.svg",
+   "dim": 0.55,
+   "kicker": "Neue Überschrift",
+   "heft": true,
+   "titel": "Grenzenlos in Europa",
+   "unter": "Stunde 2: Binnenmarkt und Schengen-Raum",
+   "notiz": "Überschrift ins Heft: „Grenzenlos in Europa: Binnenmarkt und Schengen-Raum“. Kurze Wiederholung: Warum wurde die EU gegründet? Wie viele Staaten?"
+  },
+  {
+   "typ": "text",
+   "kicker": "Einstieg",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.8,
+   "titel": "Familie Müller fährt nach Kroatien",
+   "punkte": [
+    "Von Schleiz geht es über Bayern, Österreich und Slowenien bis ans Meer.",
+    "An keiner Grenze muss das Auto anhalten.",
+    "Unterwegs bezahlen sie überall mit Euro.",
+    "Tochter Lea telefoniert mit dem Handy so günstig wie zu Hause.",
+    "Im Kofferraum: Wein aus Österreich, ohne Zoll."
+   ],
+   "nacheinander": true,
+   "fuss": "Die Großeltern erzählen: „Früher standen wir an jeder Grenze im Stau!“",
+   "notiz": "Geschichte vorlesen, Punkte nacheinander. Frage: Was davon wäre ohne EU anders? Danach Abstimmung."
+  },
+  {
+   "typ": "abst",
+   "kicker": "Einstieg",
+   "frage": "Was braucht Familie Müller an der Grenze zu Österreich?",
+   "optionen": [
+    "Reisepass und Visum",
+    "Nichts, es gibt meist keine Kontrolle (Ausweis aber dabeihaben)",
+    "Eine Zollerklärung für das Gepäck"
+   ],
+   "richtig": 1,
+   "notiz": "Auflösung: Im Schengen-Raum gibt es meist keine Kontrolle. Den Personalausweis muss man trotzdem dabeihaben, weil es Stichproben gibt. Deutschland kontrolliert seit 2024 zeitweise wieder an seinen Grenzen, das ist aber eine Ausnahme."
+  },
+  {
+   "typ": "mindmap",
+   "kicker": "Tafelbild",
+   "heft": true,
+   "titel": "Die vier Freiheiten im Binnenmarkt",
+   "mitte": "EU-Binnenmarkt",
+   "aeste": [
+    [
+     "Personen",
+     "wohnen, arbeiten und studieren in jedem EU-Land",
+     "pink"
+    ],
+    [
+     "Waren",
+     "ohne Zoll und Grenzkontrolle von Land zu Land",
+     "ora"
+    ],
+    [
+     "Dienstleistungen",
+     "Firmen arbeiten auch in anderen EU-Ländern",
+     "teal"
+    ],
+    [
+     "Kapital",
+     "Geld überweisen und anlegen in der ganzen EU",
+     "yel"
+    ]
+   ],
+   "notiz": "Tafelbild ins Heft, Ast für Ast. Zu jedem Ast ein Beispiel aus dem Alltag erfragen: Personen = polnische Pflegekraft im Altenheim in Schleiz; Waren = Paprika aus Spanien im Supermarkt; Dienstleistungen = tschechische Baufirma baut in Bayern; Kapital = Oma überweist Geld nach Italien ohne Gebühren."
+  },
+  {
+   "typ": "zuord",
+   "kicker": "Arbeitsphase",
+   "frage": "Welche Freiheit steckt dahinter?",
+   "kategorien": [
+    [
+     "Personen",
+     "wohnen, arbeiten",
+     "pink"
+    ],
+    [
+     "Waren",
+     "Dinge kaufen",
+     "ora"
+    ],
+    [
+     "Dienstleistungen",
+     "Arbeit von Firmen",
+     "teal"
+    ],
+    [
+     "Kapital",
+     "Geld",
+     "yel"
+    ]
+   ],
+   "karten": [
+    [
+     "Max macht ein Praktikum in Österreich",
+     0
+    ],
+    [
+     "Eine Ärztin aus Rumänien arbeitet in Gera",
+     0
+    ],
+    [
+     "Der Supermarkt verkauft Tomaten aus Spanien",
+     1
+    ],
+    [
+     "Ein Thüringer Betrieb liefert Fenster nach Frankreich",
+     1
+    ],
+    [
+     "Eine polnische Spedition fährt Pakete in Deutschland aus",
+     2
+    ],
+    [
+     "Ein Handwerker aus Tschechien repariert ein Dach in Plauen",
+     2
+    ],
+    [
+     "Ein Rentner überweist Geld auf sein Konto in Spanien",
+     3
+    ],
+    [
+     "Eine deutsche Firma kauft Anteile an einer Fabrik in Polen",
+     3
+    ]
+   ],
+   "notiz": "Partner sortieren auf einem Gerät. Auflösung zeigt Prozent richtig je Karte. Schwierige Karten besprechen: Spedition und Handwerker = Dienstleistung, weil sie eine Arbeit erledigen und keine Ware verkaufen."
+  },
+  {
+   "typ": "text",
+   "kicker": "Definition",
+   "heft": true,
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.85,
+   "titel": "Binnenmarkt",
+   "kasten": "Der EU-Binnenmarkt ist ein gemeinsamer Markt ohne Zölle und Grenzen. Menschen, Waren, Dienstleistungen und Geld können sich frei zwischen den EU-Staaten bewegen.",
+   "notiz": "Definition ins Heft. Merkhilfe: „Binnen“ heißt „innen“, also ein Markt innerhalb der EU-Grenzen."
+  },
+  {
+   "typ": "bild",
+   "kicker": "Karte",
+   "bild": "img/eu_schengen.svg",
+   "fit": "contain",
+   "titel": "Der Schengen-Raum",
+   "notiz": "Karte auswerten: Was fällt auf? Norwegen, die Schweiz, Island und Liechtenstein sind dabei, obwohl sie nicht in der EU sind. Irland und Zypern sind in der EU, aber nicht im Schengen-Raum (Irland hat eine gemeinsame Reisezone mit Großbritannien, Zypern ist geteilt). Seit 2025 sind auch Bulgarien und Rumänien voll dabei. Island liegt oben links. Der Name kommt vom Dorf Schengen in Luxemburg, wo der Vertrag 1985 unterschrieben wurde."
+  },
+  {
+   "typ": "text",
+   "kicker": "Definition",
+   "heft": true,
+   "bild": "img/eu_schengen.svg",
+   "dim": 0.85,
+   "titel": "Schengen-Raum",
+   "kasten": "Im Schengen-Raum gibt es an den Grenzen normalerweise keine Personenkontrollen. Dazu gehören 29 Staaten: 25 EU-Staaten sowie Norwegen, Island, die Schweiz und Liechtenstein.",
+   "notiz": "Definition ins Heft. Wichtig: Dafür werden die Außengrenzen (z. B. Griechenland, Polen, Spanien) besonders kontrolliert."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Zusammenhang",
+   "heft": true,
+   "bild": "img/eu_schengen.svg",
+   "dim": 0.75,
+   "titel": "Offene Grenzen: gut oder schlecht?",
+   "spalten": [
+    [
+     "Vorteile",
+     [
+      "Reisen ohne Warten",
+      "Pendler kommen schnell zur Arbeit",
+      "Waren kommen schneller und billiger an"
+     ],
+     "teal"
+    ],
+    [
+     "Probleme",
+     [
+      "Auch Kriminelle kommen leichter über die Grenze",
+      "Außengrenzen müssen streng kontrolliert werden",
+      "manche Länder kontrollieren zeitweise wieder"
+     ],
+     "pink"
+    ]
+   ],
+   "kasten": "Partnerarbeit: Findet zuerst selbst je einen Punkt, dann vergleichen.",
+   "notiz": "Erst 2 Minuten Partnerarbeit, dann aufdecken und ins Heft. Lebensweltbezug: Wer war schon in Tschechien oder Österreich? Musstet ihr anhalten?"
+  },
+  {
+   "typ": "merke",
+   "kicker": "Merke",
+   "bild": "img/eu_stumm_eu.svg",
+   "heft": true,
+   "farbe": "ora",
+   "punkte": [
+    "Im Binnenmarkt gibt es keine Zölle: Waren, Menschen, Dienstleistungen und Geld bewegen sich frei.",
+    "Im Schengen-Raum gibt es meist keine Grenzkontrollen.",
+    "Deshalb ist Handel in der EU schnell und billig, und die Wirtschaft wächst."
+   ],
+   "notiz": "Merksätze ins Heft."
+  },
+  {
+   "typ": "ende",
+   "bild": "img/eu_stumm_eu.svg",
+   "dim": 0.5,
+   "titel": "Mission geschafft!",
+   "unter": "+ Binnenmarkt  + Schengen-Raum",
+   "naechste": "Der Euro und die EU in meinem Alltag",
+   "notiz": "Ausblick: Nächste Stunde geht es um das Geld in der Tasche, den Euro, und darum, wo die EU in eurem Alltag steckt."
+  }
+ ]
+}
