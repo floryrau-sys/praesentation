@@ -67,7 +67,7 @@
   {
    "typ": "karte",
    "kicker": "Topografie",
-   "titel": "Die 27 Mitgliedstaaten",
+   "titel": "EU-Staaten 1–14",
    "bild": "img/eu_staaten.svg",
    "farbe": "teal",
    "liste": [
@@ -84,7 +84,17 @@
     "11 Kroatien",
     "12 Lettland",
     "13 Litauen",
-    "14 Luxemburg",
+    "14 Luxemburg"
+   ],
+   "notiz": "Teil 1 der Liste."
+  },
+  {
+   "typ": "karte",
+   "kicker": "Topografie",
+   "titel": "EU-Staaten 15–27",
+   "bild": "img/eu_staaten.svg",
+   "farbe": "pink",
+   "liste": [
     "15 Malta",
     "16 Niederlande",
     "17 Österreich",
