@@ -10,7 +10,46 @@
    "heft": true,
    "titel": "Die Weltmeere",
    "unter": "Neue Einheit · Stunde 1: Die Meere der Erde im Überblick",
-   "notiz": "Neue Einheit „Die Weltmeere“. Überschrift ins Heft. Plan der Einheit: Überblick (heute), Handelsweg, Fischerei, Rohstoffe und Energie, Meere in Gefahr, Meere schützen. Die Meere 1–24 heute stehen alle auf der Prüfungsliste für die mündliche Prüfung."
+   "notiz": "Neue Einheit „Die Weltmeere“. Überschrift ins Heft. Zuerst Brainstorming zur Bedeutung des Wassers. Plan der Einheit: Überblick (heute), Handelsweg, Fischerei, Rohstoffe und Energie, Meere in Gefahr, Meere schützen. Die Meere 1–24 heute stehen alle auf der Prüfungsliste für die mündliche Prüfung."
+  },
+  {
+   "typ": "text",
+   "kicker": "Einstieg · Brainstorming",
+   "bild": "img/mw_titel.jpg",
+   "dim": 0.7,
+   "titel": "Welche Bedeutung hat Wasser für uns?",
+   "kasten": "Sammelt an der Tafel: Wofür brauchen wir Wasser? Was machen wir damit, im Meer, im Fluss, zu Hause?",
+   "notiz": "Brainstorming an der Tafel (Wasser in die Mitte, Zurufe drumherum schreiben), ca. 5 Minuten. Erwartbar: trinken, baden, schwimmen, duschen, Transport, Fische, Urlaub am Meer, Strom … Danach gemeinsam ordnen, nächste Folie zeigt die Ordnung als Tafelbild. Achtung: Trinken geht nur mit Süßwasser, Meerwasser ist salzig."
+  },
+  {
+   "typ": "mindmap",
+   "kicker": "Tafelbild",
+   "heft": true,
+   "titel": "Die Bedeutung des Wassers",
+   "mitte": "Wasser",
+   "aeste": [
+    [
+     "Leben",
+     "trinken · kochen · waschen · Felder bewässern (Süßwasser!)",
+     "teal"
+    ],
+    [
+     "Freizeit",
+     "baden · schwimmen · segeln · Urlaub am Meer",
+     "yel"
+    ],
+    [
+     "Transport",
+     "Schiffe · Häfen · Welthandel",
+     "pink"
+    ],
+    [
+     "Nahrung und Rohstoffe",
+     "Fisch · Salz · Erdöl · Strom aus Wind",
+     "ora"
+    ]
+   ],
+   "notiz": "Ins Heft als Mindmap. Ausblick: Transport, Fisch und Rohstoffe aus dem Meer kommen in den nächsten Stunden genauer. Zusatz für Schnelle: Das Meer beeinflusst auch das Klima (Golfstrom, Regen)."
   },
   {
    "typ": "text",
@@ -74,6 +113,36 @@
    ],
    "kasten": "Merke: Jedes Nebenmeer gehört zu einem Ozean. Die Nordsee gehört zum Atlantik.",
    "notiz": "Abschreiben lassen. Konkret: Die Nordsee ist wie ein Zimmer im großen Haus Atlantik, mit offener Tür nach Norden."
+  },
+  {
+   "typ": "vergleich",
+   "kicker": "Ins Heft",
+   "heft": true,
+   "bild": "img/mw_titel.jpg",
+   "dim": 0.78,
+   "titel": "Zwei Arten von Nebenmeeren",
+   "spalten": [
+    [
+     "Randmeer",
+     [
+      "liegt am Rand eines Kontinents",
+      "zum Ozean hin weit offen",
+      "z. B. Nordsee, Arabisches Meer, Beringmeer"
+     ],
+     "teal"
+    ],
+    [
+     "Binnenmeer",
+     [
+      "fast ganz von Land umschlossen",
+      "nur durch eine schmale Meerenge mit dem Ozean verbunden",
+      "z. B. Ostsee, Mittelmeer, Schwarzes Meer"
+     ],
+     "ora"
+    ]
+   ],
+   "kasten": "Nebenmeere = Randmeere + Binnenmeere",
+   "notiz": "Atlas: Nordsee (breite Öffnung zum Atlantik) mit Ostsee (nur durch die schmalen Meerengen bei Dänemark) vergleichen. Mittelmeer: Straße von Gibraltar. Weitere Binnenmeere der Liste: Rotes Meer, Persischer Golf, Hudson Bay. Weitere Randmeere: Europäisches Nordmeer, Südchinesisches Meer, Japanisches Meer, Tasmansee. Fachsprache nennt Binnenmeere manchmal auch „Mittelmeere“."
   },
   {
    "typ": "text",
@@ -204,7 +273,7 @@
    "punkte": [
     "Gut 70 % der Erdoberfläche sind von Meer bedeckt.",
     "Es gibt 5 Ozeane: Pazifik, Atlantik, Indischer Ozean, Nordpolarmeer und Südpolarmeer. Der Pazifik ist der größte.",
-    "Nebenmeere sind Teile eines Ozeans, die teilweise von Land umgeben sind, z. B. Nordsee, Mittelmeer, Rotes Meer.",
+    "Nebenmeere sind Teile eines Ozeans. Ein Randmeer liegt am Rand eines Kontinents und ist zum Ozean weit offen (z. B. Nordsee). Ein Binnenmeer ist fast ganz von Land umschlossen und nur durch eine Meerenge mit dem Ozean verbunden (z. B. Ostsee, Mittelmeer).",
     "Deutschland grenzt an die Nordsee und die Ostsee."
    ],
    "notiz": "Merksätze ins Heft. Hausaufgabe/Üben: Meere 1–24 lernen (Prüfungsliste Nr. 1–25)."
