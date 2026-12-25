@@ -13,17 +13,15 @@
    "notiz": "Überschrift ins Heft. Rückblick: Wem gehört die Hohe See?"
   },
   {
-   "typ": "abst",
-   "kicker": "Einstieg",
-   "frage": "Wie lange braucht eine Plastikflasche im Meer, bis sie zerfallen ist?",
-   "optionen": [
-    "etwa 5 Jahre",
-    "etwa 50 Jahre",
-    "etwa 450 Jahre",
-    "sie verschwindet nie ganz"
-   ],
-   "richtig": 2,
-   "notiz": "Klick löst auf: etwa 450 Jahre. Aber: Sie zerfällt nur in immer kleinere Stücke. Diese Krümel (Mikroplastik) bleiben. Antwort 4 ist also auch nicht falsch, gut zur Diskussion."
+   "typ": "text",
+   "kicker": "Einstieg · Mitgebracht",
+   "bild": "img/mw_plastik.jpg",
+   "dim": 0.72,
+   "titel": "Wie lange hält diese Flasche im Meer?",
+   "kasten": "Lehrkraft hält eine leere Plastikflasche hoch. Schätzt: 5, 50 oder 450 Jahre?",
+   "fuss": "Etwa 450 Jahre, und dann zerfällt sie nur in winzige Krümel: Mikroplastik.",
+   "nacheinander": true,
+   "notiz": "Leere Plastikflasche mitbringen und hochhalten. Schätzungen per Zuruf, dann Klick. Rechnen lassen: Wer hätte die Flasche 1576 weggeworfen, wäre sie heute erst zerfallen."
   },
   {
    "typ": "text",
@@ -103,73 +101,38 @@
    "notiz": "Eis an Land: Grönland und Antarktis. Meereis (Nordpolarmeer) lässt den Spiegel kaum steigen, wie Eiswürfel im Glas. An der Nordsee werden Deiche erhöht. Golf von Bengalen = 13."
   },
   {
-   "typ": "zuord",
-   "kicker": "Arbeitsphase",
-   "frage": "Welches Problem steckt dahinter?",
-   "kategorien": [
-    [
-     "Plastik",
-     "Müll im Meer",
-     "pink"
-    ],
-    [
-     "Überfischung",
-     "zu viel gefangen",
-     "ora"
-    ],
-    [
-     "Klimawandel",
-     "wärmer, saurer, höher",
-     "teal"
-    ]
+   "typ": "text",
+   "kicker": "Partnerarbeit · Heft",
+   "heft": true,
+   "bild": "img/mw_plastik.jpg",
+   "dim": 0.84,
+   "titel": "Detektive: Welches Problem steckt dahinter?",
+   "kasten": "Schreibt zu jedem Fall den Buchstaben und P (Plastik), Ü (Überfischung) oder K (Klimawandel) ins Heft.",
+   "chips": [
+    "a Schildkröte frisst Tüte",
+    "b Korallen werden weiß",
+    "c Dorsch in der Ostsee fast weg",
+    "d Mikroplastik im Salz",
+    "e Malediven drohen zu versinken",
+    "f Fischer in Westafrika fangen kaum etwas",
+    "g Deiche an der Nordsee werden erhöht",
+    "h Seevogel verhungert mit vollem Magen"
    ],
-   "karten": [
-    [
-     "Eine Schildkröte frisst eine Tüte",
-     0
-    ],
-    [
-     "Mikroplastik im Speisesalz",
-     0
-    ],
-    [
-     "Flaschen und Tüten am Strand",
-     0
-    ],
-    [
-     "Ein Seevogel verhungert mit vollem Magen",
-     0
-    ],
-    [
-     "Der Dorsch in der Ostsee ist fast verschwunden",
-     1
-    ],
-    [
-     "Delfine sterben als Beifang",
-     1
-    ],
-    [
-     "Fischer in Westafrika fangen kaum noch etwas",
-     1
-    ],
-    [
-     "Korallen werden weiß",
-     2
-    ],
-    [
-     "Die Malediven drohen zu versinken",
-     2
-    ],
-    [
-     "Deiche an der Nordsee werden erhöht",
-     2
-    ],
-    [
-     "Muscheln bilden dünnere Schalen",
-     2
-    ]
+   "notiz": "Zu zweit, ca. 4 Minuten. Lösung auf der nächsten Folie."
+  },
+  {
+   "typ": "text",
+   "kicker": "Lösung",
+   "bild": "img/mw_plastik.jpg",
+   "dim": 0.82,
+   "titel": "Lösung: Detektive",
+   "chips": [
+    "P: a, d, h",
+    "Ü: c, f",
+    "K: b, e, g"
    ],
-   "notiz": "Alle ordnen am iPad (ca. 4 Minuten). Klick = Auflösung. Westafrika: große ausländische Fangflotten fischen vor der Küste, die einheimischen Fischer finden nichts mehr. Wiederholt auch Stunde 3."
+   "fuss": "f: Große ausländische Fangflotten fischen vor Westafrika, die einheimischen Fischer finden kaum noch etwas.",
+   "notiz": "Vergleichen, verbessern."
   },
   {
    "typ": "mindmap",
